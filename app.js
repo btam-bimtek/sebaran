@@ -145,10 +145,8 @@
   }
 
   function buildMap() {
-    map = L.map('map', { zoomSnap: 0.25, minZoom: 4, attributionControl: true }).setView([-2.5, 118], 5);
-    L.tileLayer('https://{s}.basemaps.cartocdn.com/light_nolabels/{z}/{x}/{y}{r}.png', {
-      attribution: '&copy; OpenStreetMap, &copy; CARTO', subdomains: 'abcd', maxZoom: 12
-    }).addTo(map);
+    map = L.map('map', { zoomSnap: 0.25, minZoom: 4, attributionControl: false }).setView([-2.5, 118], 5);
+    // Tanpa peta dasar (tile) sengaja: tidak bergantung layanan luar yang butuh API key; laut = warna latar #map.
     layer = L.geoJSON({ type: 'FeatureCollection', features }, {
       style: () => ({ weight: 0.6, color: '#ffffff', fillOpacity: 0.9 }),
       onEachFeature: (f, l) => {
