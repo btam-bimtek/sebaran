@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Peta Sebaran Peserta Bimtek per Kabupaten/Kota</title>
+<meta name="claude:search" content="Dashboard peta interaktif sebaran peserta bimbingan teknis per kabupaten/kota di Indonesia. Pengguna mencentang tahun, memilih provinsi, dan melihat daerah yang belum pernah ikut, ikut sekali, dua kali, atau lebih, beserta jumlah peserta. Berisi peta choropleth, ringkasan angka, dan tabel yang bisa diunduh.">
+<link rel="stylesheet" href="vendor/leaflet.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div>
+    <h1>Peta Sebaran Peserta Bimtek</h1>
+    <p class="sub">Sebaran keikutsertaan 514 kabupaten/kota sebagai dasar perencanaan Bimtek. Data tersedia: <span id="data-range">memuat…</span></p>
+  </div>
+</header>
+
+<section class="filters" aria-label="Filter">
+  <div class="filter-group">
+    <span class="label">Tahun</span>
+    <div class="quick" role="group" aria-label="Pilihan cepat tahun">
+      <button type="button" data-last="5">5 tahun terakhir</button>
+      <button type="button" data-last="10">10 tahun terakhir</button>
+      <button type="button" data-last="15">15 tahun terakhir</button>
+      <button type="button" data-last="all">Semua</button>
+      <button type="button" data-last="0">Kosongkan</button>
+    </div>
+    <div id="years" class="years"></div>
+  </div>
+  <div class="filter-row">
+    <label class="filter-group">
+      <span class="label">Provinsi</span>
+      <select id="prov"><option value="">Semua provinsi</option></select>
+    </label>
+    <div class="filter-group">
+      <span class="label">Warnai peta menurut</span>
+      <div class="seg" role="radiogroup">
+        <label><input type="radio" name="mode" value="freq" checked> Seberapa sering ikut</label>
+        <label><input type="radio" name="mode" value="peserta"> Jumlah peserta</label>
+      </div>
+    </div>
+  </div>
+  <p id="warn" class="warn" hidden></p>
+</section>
+
+<section class="tiles" id="tiles" aria-live="polite"></section>
+
+<main class="layout">
+  <div class="map-wrap">
+    <div id="map" role="img" aria-label="Peta kabupaten/kota"></div>
+    <div id="legend" class="legend"></div>
+  </div>
+  <aside class="side">
+    <div class="side-head">
+      <h2 id="tbl-title">Daftar daerah</h2>
+      <div class="side-tools">
+        <select id="cat">
+          <option value="0">Belum pernah ikut</option>
+          <option value="5">Tidak ada instansi air minum tercatat</option>
+          <option value="1">Jarang (1–25% tahun)</option>
+          <option value="2">Kadang (26–50% tahun)</option>
+          <option value="3">Sering (51–75% tahun)</option>
+          <option value="4">Hampir selalu (76–100% tahun)</option>
+          <option value="all">Semua daerah</option>
+        </select>
+        <input id="q" type="search" placeholder="Cari daerah…">
+        <button type="button" id="dl">Unduh CSV</button>
+      </div>
+    </div>
+    <div class="tbl-scroll">
+      <table id="tbl">
+        <thead><tr>
+          <th data-k="nama">Daerah</th><th data-k="prov">Provinsi</th>
+          <th data-k="freq" class="num" title="Jumlah tahun ikut">Thn ikut</th><th data-k="share" class="num" title="Persentase tahun ikut dari tahun terpilih">% thn</th><th data-k="peserta" class="num">Peserta</th>
+          <th data-k="last" class="num" title="Tahun terakhir ikut, dari seluruh data">Terakhir</th>
+        </tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </aside>
+</main>
+
+<footer class="notes">
+  <h2>Cara membaca</h2>
+  <ul>
+    <li><b>Seberapa sering ikut</b> = persentase tahun ikut dari tahun yang dipilih. Contoh: ikut di 3 dari 5 tahun terpilih = 60% (sering). Ukuran ini tetap sebanding berapa pun banyaknya tahun yang dicentang.</li>
+    <li><b>Tahun ikut</b> = jumlah tahun saat daerah mengirim minimal satu peserta. Dua angkatan dalam satu tahun dihitung satu tahun.</li>
+    <li><b>Peserta</b> = jumlah kehadiran. Orang yang ikut dua kali tercatat dua kali.</li>
+    <li><b>Tidak ada instansi air minum tercatat</b> (abu-abu) = daerah yang belum pernah ikut pada tahun terpilih dan tidak memiliki instansi air minum dalam daftar. Bisa jadi wilayah itu dilayani instansi daerah lain atau instansi regional, jadi perlu dicek sebelum dicoret dari sasaran. Daerah tanpa instansi tercatat yang tetap mengirim peserta diwarnai sesuai frekuensinya.</li>
+    <li>Peserta dari unit Pusat dan Regional tidak dipetakan karena bukan kabupaten/kota: <span id="nonkk">-</span>.</li>
+    <li>Batas wilayah: data batas administrasi 514 kab/kota (pembaruan Juni 2023) dari repositori Alf-Anas/batas-administrasi-indonesia, disederhanakan untuk web.</li>
+  </ul>
+  <p id="data-issues" class="warn" hidden></p>
+</footer>
+
+<script src="vendor/leaflet.js"></script>
+<script src="vendor/topojson-client.min.js"></script>
+<script src="vendor/papaparse.min.js"></script>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

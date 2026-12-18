@@ -1,0 +1,515 @@
+jenis,daerah,nama_daerah,provinsi
+Kota,Banda Aceh,Kota Banda Aceh,Aceh
+Kota,Sabang,Kota Sabang,Aceh
+Kota,Lhokseumawe,Kota Lhokseumawe,Aceh
+Kota,Langsa,Kota Langsa,Aceh
+Kota,Subulussalam,Kota Subulussalam,Aceh
+Kota,Medan,Kota Medan,Sumatera Utara
+Kota,Pematangsiantar,Kota Pematangsiantar,Sumatera Utara
+Kota,Sibolga,Kota Sibolga,Sumatera Utara
+Kota,Tanjung Balai,Kota Tanjung Balai,Sumatera Utara
+Kota,Binjai,Kota Binjai,Sumatera Utara
+Kota,Tebing Tinggi,Kota Tebing Tinggi,Sumatera Utara
+Kota,Padangsidimpuan,Kota Padangsidimpuan,Sumatera Utara
+Kota,Gunungsitoli,Kota Gunungsitoli,Sumatera Utara
+Kota,Padang,Kota Padang,Sumatera Barat
+Kota,Solok,Kota Solok,Sumatera Barat
+Kota,Sawahlunto,Kota Sawahlunto,Sumatera Barat
+Kota,Padang Panjang,Kota Padang Panjang,Sumatera Barat
+Kota,Bukittinggi,Kota Bukittinggi,Sumatera Barat
+Kota,Payakumbuh,Kota Payakumbuh,Sumatera Barat
+Kota,Pariaman,Kota Pariaman,Sumatera Barat
+Kota,Pekanbaru,Kota Pekanbaru,Riau
+Kota,Dumai,Kota Dumai,Riau
+Kota,Jambi,Kota Jambi,Jambi
+Kota,Sungai Penuh,Kota Sungai Penuh,Jambi
+Kota,Palembang,Kota Palembang,Sumatera Selatan
+Kota,Pagar Alam,Kota Pagar Alam,Sumatera Selatan
+Kota,Lubuk Linggau,Kota Lubuk Linggau,Sumatera Selatan
+Kota,Prabumulih,Kota Prabumulih,Sumatera Selatan
+Kota,Bengkulu,Kota Bengkulu,Bengkulu
+Kota,Bandar Lampung,Kota Bandar Lampung,Lampung
+Kota,Metro,Kota Metro,Lampung
+Kota,Pangkal Pinang,Kota Pangkal Pinang,Kepulauan Bangka Belitung
+Kota,Batam,Kota Batam,Kepulauan Riau
+Kota,Tanjung Pinang,Kota Tanjung Pinang,Kepulauan Riau
+Kota,Jakarta Pusat,Kota Jakarta Pusat,DKI Jakarta
+Kota,Jakarta Utara,Kota Jakarta Utara,DKI Jakarta
+Kota,Jakarta Barat,Kota Jakarta Barat,DKI Jakarta
+Kota,Jakarta Selatan,Kota Jakarta Selatan,DKI Jakarta
+Kota,Jakarta Timur,Kota Jakarta Timur,DKI Jakarta
+Kota,Bogor,Kota Bogor,Jawa Barat
+Kota,Sukabumi,Kota Sukabumi,Jawa Barat
+Kota,Bandung,Kota Bandung,Jawa Barat
+Kota,Cirebon,Kota Cirebon,Jawa Barat
+Kota,Bekasi,Kota Bekasi,Jawa Barat
+Kota,Depok,Kota Depok,Jawa Barat
+Kota,Cimahi,Kota Cimahi,Jawa Barat
+Kota,Tasikmalaya,Kota Tasikmalaya,Jawa Barat
+Kota,Banjar,Kota Banjar,Jawa Barat
+Kota,Magelang,Kota Magelang,Jawa Tengah
+Kota,Surakarta,Kota Surakarta,Jawa Tengah
+Kota,Salatiga,Kota Salatiga,Jawa Tengah
+Kota,Semarang,Kota Semarang,Jawa Tengah
+Kota,Pekalongan,Kota Pekalongan,Jawa Tengah
+Kota,Tegal,Kota Tegal,Jawa Tengah
+Kota,Yogyakarta,Kota Yogyakarta,Daerah Istimewa Yogyakarta
+Kota,Kediri,Kota Kediri,Jawa Timur
+Kota,Blitar,Kota Blitar,Jawa Timur
+Kota,Malang,Kota Malang,Jawa Timur
+Kota,Probolinggo,Kota Probolinggo,Jawa Timur
+Kota,Pasuruan,Kota Pasuruan,Jawa Timur
+Kota,Mojokerto,Kota Mojokerto,Jawa Timur
+Kota,Madiun,Kota Madiun,Jawa Timur
+Kota,Surabaya,Kota Surabaya,Jawa Timur
+Kota,Batu,Kota Batu,Jawa Timur
+Kota,Tangerang,Kota Tangerang,Banten
+Kota,Cilegon,Kota Cilegon,Banten
+Kota,Serang,Kota Serang,Banten
+Kota,Tangerang Selatan,Kota Tangerang Selatan,Banten
+Kota,Denpasar,Kota Denpasar,Bali
+Kota,Mataram,Kota Mataram,Nusa Tenggara Barat
+Kota,Bima,Kota Bima,Nusa Tenggara Barat
+Kota,Kupang,Kota Kupang,Nusa Tenggara Timur
+Kota,Pontianak,Kota Pontianak,Kalimantan Barat
+Kota,Singkawang,Kota Singkawang,Kalimantan Barat
+Kota,Palangkaraya,Kota Palangkaraya,Kalimantan Tengah
+Kota,Banjarmasin,Kota Banjarmasin,Kalimantan Selatan
+Kota,Banjarbaru,Kota Banjarbaru,Kalimantan Selatan
+Kota,Balikpapan,Kota Balikpapan,Kalimantan Timur
+Kota,Samarinda,Kota Samarinda,Kalimantan Timur
+Kota,Bontang,Kota Bontang,Kalimantan Timur
+Kota,Tarakan,Kota Tarakan,Kalimantan Utara
+Kota,Manado,Kota Manado,Sulawesi Utara
+Kota,Bitung,Kota Bitung,Sulawesi Utara
+Kota,Tomohon,Kota Tomohon,Sulawesi Utara
+Kota,Kotamobagu,Kota Kotamobagu,Sulawesi Utara
+Kota,Palu,Kota Palu,Sulawesi Tengah
+Kota,Makassar,Kota Makassar,Sulawesi Selatan
+Kota,Pare Pare,Kota Pare Pare,Sulawesi Selatan
+Kota,Palopo,Kota Palopo,Sulawesi Selatan
+Kota,Kendari,Kota Kendari,Sulawesi Tenggara
+Kota,Bau Bau,Kota Bau Bau,Sulawesi Tenggara
+Kota,Gorontalo,Kota Gorontalo,Gorontalo
+Kota,Ambon,Kota Ambon,Maluku
+Kota,Tual,Kota Tual,Maluku
+Kota,Ternate,Kota Ternate,Maluku Utara
+Kota,Tidore Kepulauan,Kota Tidore Kepulauan,Maluku Utara
+Kota,Jayapura,Kota Jayapura,Papua
+Kota,Sorong,Kota Sorong,Papua Barat Daya
+Kabupaten,Aceh Selatan,Kab. Aceh Selatan,Aceh
+Kabupaten,Aceh Tenggara,Kab. Aceh Tenggara,Aceh
+Kabupaten,Aceh Timur,Kab. Aceh Timur,Aceh
+Kabupaten,Aceh Tengah,Kab. Aceh Tengah,Aceh
+Kabupaten,Aceh Barat,Kab. Aceh Barat,Aceh
+Kabupaten,Aceh Besar,Kab. Aceh Besar,Aceh
+Kabupaten,Pidie,Kab. Pidie,Aceh
+Kabupaten,Aceh Utara,Kab. Aceh Utara,Aceh
+Kabupaten,Simeulue,Kab. Simeulue,Aceh
+Kabupaten,Aceh Singkil,Kab. Aceh Singkil,Aceh
+Kabupaten,Bireuen,Kab. Bireuen,Aceh
+Kabupaten,Aceh Barat Daya,Kab. Aceh Barat Daya,Aceh
+Kabupaten,Gayo Lues,Kab. Gayo Lues,Aceh
+Kabupaten,Aceh Jaya,Kab. Aceh Jaya,Aceh
+Kabupaten,Nagan Raya,Kab. Nagan Raya,Aceh
+Kabupaten,Aceh Tamiang,Kab. Aceh Tamiang,Aceh
+Kabupaten,Bener Meriah,Kab. Bener Meriah,Aceh
+Kabupaten,Pidie Jaya,Kab. Pidie Jaya,Aceh
+Kabupaten,Tapanuli Tengah,Kab. Tapanuli Tengah,Sumatera Utara
+Kabupaten,Tapanuli Utara,Kab. Tapanuli Utara,Sumatera Utara
+Kabupaten,Tapanuli Selatan,Kab. Tapanuli Selatan,Sumatera Utara
+Kabupaten,Nias,Kab. Nias,Sumatera Utara
+Kabupaten,Langkat,Kab. Langkat,Sumatera Utara
+Kabupaten,Karo,Kab. Karo,Sumatera Utara
+Kabupaten,Deli Serdang,Kab. Deli Serdang,Sumatera Utara
+Kabupaten,Simalungun,Kab. Simalungun,Sumatera Utara
+Kabupaten,Asahan,Kab. Asahan,Sumatera Utara
+Kabupaten,Labuhanbatu,Kab. Labuhanbatu,Sumatera Utara
+Kabupaten,Dairi,Kab. Dairi,Sumatera Utara
+Kabupaten,Toba,Kab. Toba,Sumatera Utara
+Kabupaten,Mandailing Natal,Kab. Mandailing Natal,Sumatera Utara
+Kabupaten,Nias Selatan,Kab. Nias Selatan,Sumatera Utara
+Kabupaten,Pakpak Bharat,Kab. Pakpak Bharat,Sumatera Utara
+Kabupaten,Humbang Hasundutan,Kab. Humbang Hasundutan,Sumatera Utara
+Kabupaten,Samosir,Kab. Samosir,Sumatera Utara
+Kabupaten,Serdang Bedagai,Kab. Serdang Bedagai,Sumatera Utara
+Kabupaten,Batu Bara,Kab. Batu Bara,Sumatera Utara
+Kabupaten,Padang Lawas Utara,Kab. Padang Lawas Utara,Sumatera Utara
+Kabupaten,Padang Lawas,Kab. Padang Lawas,Sumatera Utara
+Kabupaten,Labuhanbatu Selatan,Kab. Labuhanbatu Selatan,Sumatera Utara
+Kabupaten,Labuhanbatu Utara,Kab. Labuhanbatu Utara,Sumatera Utara
+Kabupaten,Nias Utara,Kab. Nias Utara,Sumatera Utara
+Kabupaten,Nias Barat,Kab. Nias Barat,Sumatera Utara
+Kabupaten,Pesisir Selatan,Kab. Pesisir Selatan,Sumatera Barat
+Kabupaten,Solok,Kab. Solok,Sumatera Barat
+Kabupaten,Sijunjung,Kab. Sijunjung,Sumatera Barat
+Kabupaten,Tanah Datar,Kab. Tanah Datar,Sumatera Barat
+Kabupaten,Padang Pariaman,Kab. Padang Pariaman,Sumatera Barat
+Kabupaten,Agam,Kab. Agam,Sumatera Barat
+Kabupaten,Lima Puluh Kota,Kab. Lima Puluh Kota,Sumatera Barat
+Kabupaten,Pasaman,Kab. Pasaman,Sumatera Barat
+Kabupaten,Kepulauan Mentawai,Kab. Kepulauan Mentawai,Sumatera Barat
+Kabupaten,Dharmasraya,Kab. Dharmasraya,Sumatera Barat
+Kabupaten,Solok Selatan,Kab. Solok Selatan,Sumatera Barat
+Kabupaten,Pasaman Barat,Kab. Pasaman Barat,Sumatera Barat
+Kabupaten,Kampar,Kab. Kampar,Riau
+Kabupaten,Indragiri Hulu,Kab. Indragiri Hulu,Riau
+Kabupaten,Bengkalis,Kab. Bengkalis,Riau
+Kabupaten,Indragiri Hilir,Kab. Indragiri Hilir,Riau
+Kabupaten,Pelalawan,Kab. Pelalawan,Riau
+Kabupaten,Rokan Hulu,Kab. Rokan Hulu,Riau
+Kabupaten,Rokan Hilir,Kab. Rokan Hilir,Riau
+Kabupaten,Siak,Kab. Siak,Riau
+Kabupaten,Kuantan Singingi,Kab. Kuantan Singingi,Riau
+Kabupaten,Kepulauan Meranti,Kab. Kepulauan Meranti,Riau
+Kabupaten,Kerinci,Kab. Kerinci,Jambi
+Kabupaten,Merangin,Kab. Merangin,Jambi
+Kabupaten,Sarolangun,Kab. Sarolangun,Jambi
+Kabupaten,Batanghari,Kab. Batanghari,Jambi
+Kabupaten,Muaro Jambi,Kab. Muaro Jambi,Jambi
+Kabupaten,Tanjung Jabung Barat,Kab. Tanjung Jabung Barat,Jambi
+Kabupaten,Tanjung Jabung Timur,Kab. Tanjung Jabung Timur,Jambi
+Kabupaten,Bungo,Kab. Bungo,Jambi
+Kabupaten,Tebo,Kab. Tebo,Jambi
+Kabupaten,Ogan Komering Ulu,Kab. Ogan Komering Ulu,Sumatera Selatan
+Kabupaten,Ogan Komering Ilir,Kab. Ogan Komering Ilir,Sumatera Selatan
+Kabupaten,Muara Enim,Kab. Muara Enim,Sumatera Selatan
+Kabupaten,Lahat,Kab. Lahat,Sumatera Selatan
+Kabupaten,Musi Rawas,Kab. Musi Rawas,Sumatera Selatan
+Kabupaten,Musi Banyuasin,Kab. Musi Banyuasin,Sumatera Selatan
+Kabupaten,Banyuasin,Kab. Banyuasin,Sumatera Selatan
+Kabupaten,Ogan Komering Ulu Timur,Kab. Ogan Komering Ulu Timur,Sumatera Selatan
+Kabupaten,Ogan Komering Ulu Selatan,Kab. Ogan Komering Ulu Selatan,Sumatera Selatan
+Kabupaten,Ogan Ilir,Kab. Ogan Ilir,Sumatera Selatan
+Kabupaten,Empat Lawang,Kab. Empat Lawang,Sumatera Selatan
+Kabupaten,Penukal Abab Lematang Ilir,Kab. Penukal Abab Lematang Ilir,Sumatera Selatan
+Kabupaten,Musi Rawas Utara,Kab. Musi Rawas Utara,Sumatera Selatan
+Kabupaten,Bengkulu Selatan,Kab. Bengkulu Selatan,Bengkulu
+Kabupaten,Rejang Lebong,Kab. Rejang Lebong,Bengkulu
+Kabupaten,Bengkulu Utara,Kab. Bengkulu Utara,Bengkulu
+Kabupaten,Kaur,Kab. Kaur,Bengkulu
+Kabupaten,Seluma,Kab. Seluma,Bengkulu
+Kabupaten,Muko Muko,Kab. Muko Muko,Bengkulu
+Kabupaten,Lebong,Kab. Lebong,Bengkulu
+Kabupaten,Kepahiang,Kab. Kepahiang,Bengkulu
+Kabupaten,Bengkulu Tengah,Kab. Bengkulu Tengah,Bengkulu
+Kabupaten,Lampung Selatan,Kab. Lampung Selatan,Lampung
+Kabupaten,Lampung Tengah,Kab. Lampung Tengah,Lampung
+Kabupaten,Lampung Utara,Kab. Lampung Utara,Lampung
+Kabupaten,Lampung Barat,Kab. Lampung Barat,Lampung
+Kabupaten,Tulang Bawang,Kab. Tulang Bawang,Lampung
+Kabupaten,Tanggamus,Kab. Tanggamus,Lampung
+Kabupaten,Lampung Timur,Kab. Lampung Timur,Lampung
+Kabupaten,Way Kanan,Kab. Way Kanan,Lampung
+Kabupaten,Pesawaran,Kab. Pesawaran,Lampung
+Kabupaten,Pringsewu,Kab. Pringsewu,Lampung
+Kabupaten,Mesuji,Kab. Mesuji,Lampung
+Kabupaten,Tulang Bawang Barat,Kab. Tulang Bawang Barat,Lampung
+Kabupaten,Pesisir Barat,Kab. Pesisir Barat,Lampung
+Kabupaten,Bangka,Kab. Bangka,Kepulauan Bangka Belitung
+Kabupaten,Belitung,Kab. Belitung,Kepulauan Bangka Belitung
+Kabupaten,Bangka Selatan,Kab. Bangka Selatan,Kepulauan Bangka Belitung
+Kabupaten,Bangka Tengah,Kab. Bangka Tengah,Kepulauan Bangka Belitung
+Kabupaten,Bangka Barat,Kab. Bangka Barat,Kepulauan Bangka Belitung
+Kabupaten,Belitung Timur,Kab. Belitung Timur,Kepulauan Bangka Belitung
+Kabupaten,Bintan,Kab. Bintan,Kepulauan Riau
+Kabupaten,Karimun,Kab. Karimun,Kepulauan Riau
+Kabupaten,Natuna,Kab. Natuna,Kepulauan Riau
+Kabupaten,Lingga,Kab. Lingga,Kepulauan Riau
+Kabupaten,Kepulauan Anambas,Kab. Kepulauan Anambas,Kepulauan Riau
+Kabupaten,Kepulauan Seribu,Kab. Kepulauan Seribu,DKI Jakarta
+Kabupaten,Bogor,Kab. Bogor,Jawa Barat
+Kabupaten,Sukabumi,Kab. Sukabumi,Jawa Barat
+Kabupaten,Cianjur,Kab. Cianjur,Jawa Barat
+Kabupaten,Bandung,Kab. Bandung,Jawa Barat
+Kabupaten,Garut,Kab. Garut,Jawa Barat
+Kabupaten,Tasikmalaya,Kab. Tasikmalaya,Jawa Barat
+Kabupaten,Ciamis,Kab. Ciamis,Jawa Barat
+Kabupaten,Kuningan,Kab. Kuningan,Jawa Barat
+Kabupaten,Cirebon,Kab. Cirebon,Jawa Barat
+Kabupaten,Majalengka,Kab. Majalengka,Jawa Barat
+Kabupaten,Sumedang,Kab. Sumedang,Jawa Barat
+Kabupaten,Indramayu,Kab. Indramayu,Jawa Barat
+Kabupaten,Subang,Kab. Subang,Jawa Barat
+Kabupaten,Purwakarta,Kab. Purwakarta,Jawa Barat
+Kabupaten,Karawang,Kab. Karawang,Jawa Barat
+Kabupaten,Bekasi,Kab. Bekasi,Jawa Barat
+Kabupaten,Bandung Barat,Kab. Bandung Barat,Jawa Barat
+Kabupaten,Pangandaran,Kab. Pangandaran,Jawa Barat
+Kabupaten,Cilacap,Kab. Cilacap,Jawa Tengah
+Kabupaten,Banyumas,Kab. Banyumas,Jawa Tengah
+Kabupaten,Purbalingga,Kab. Purbalingga,Jawa Tengah
+Kabupaten,Banjarnegara,Kab. Banjarnegara,Jawa Tengah
+Kabupaten,Kebumen,Kab. Kebumen,Jawa Tengah
+Kabupaten,Purworejo,Kab. Purworejo,Jawa Tengah
+Kabupaten,Wonosobo,Kab. Wonosobo,Jawa Tengah
+Kabupaten,Magelang,Kab. Magelang,Jawa Tengah
+Kabupaten,Boyolali,Kab. Boyolali,Jawa Tengah
+Kabupaten,Klaten,Kab. Klaten,Jawa Tengah
+Kabupaten,Sukoharjo,Kab. Sukoharjo,Jawa Tengah
+Kabupaten,Wonogiri,Kab. Wonogiri,Jawa Tengah
+Kabupaten,Karanganyar,Kab. Karanganyar,Jawa Tengah
+Kabupaten,Sragen,Kab. Sragen,Jawa Tengah
+Kabupaten,Grobogan,Kab. Grobogan,Jawa Tengah
+Kabupaten,Blora,Kab. Blora,Jawa Tengah
+Kabupaten,Rembang,Kab. Rembang,Jawa Tengah
+Kabupaten,Pati,Kab. Pati,Jawa Tengah
+Kabupaten,Kudus,Kab. Kudus,Jawa Tengah
+Kabupaten,Jepara,Kab. Jepara,Jawa Tengah
+Kabupaten,Demak,Kab. Demak,Jawa Tengah
+Kabupaten,Semarang,Kab. Semarang,Jawa Tengah
+Kabupaten,Temanggung,Kab. Temanggung,Jawa Tengah
+Kabupaten,Kendal,Kab. Kendal,Jawa Tengah
+Kabupaten,Batang,Kab. Batang,Jawa Tengah
+Kabupaten,Pekalongan,Kab. Pekalongan,Jawa Tengah
+Kabupaten,Pemalang,Kab. Pemalang,Jawa Tengah
+Kabupaten,Tegal,Kab. Tegal,Jawa Tengah
+Kabupaten,Brebes,Kab. Brebes,Jawa Tengah
+Kabupaten,Kulon Progo,Kab. Kulon Progo,Daerah Istimewa Yogyakarta
+Kabupaten,Bantul,Kab. Bantul,Daerah Istimewa Yogyakarta
+Kabupaten,Gunungkidul,Kab. Gunungkidul,Daerah Istimewa Yogyakarta
+Kabupaten,Sleman,Kab. Sleman,Daerah Istimewa Yogyakarta
+Kabupaten,Pacitan,Kab. Pacitan,Jawa Timur
+Kabupaten,Ponorogo,Kab. Ponorogo,Jawa Timur
+Kabupaten,Trenggalek,Kab. Trenggalek,Jawa Timur
+Kabupaten,Tulungagung,Kab. Tulungagung,Jawa Timur
+Kabupaten,Blitar,Kab. Blitar,Jawa Timur
+Kabupaten,Kediri,Kab. Kediri,Jawa Timur
+Kabupaten,Malang,Kab. Malang,Jawa Timur
+Kabupaten,Lumajang,Kab. Lumajang,Jawa Timur
+Kabupaten,Jember,Kab. Jember,Jawa Timur
+Kabupaten,Banyuwangi,Kab. Banyuwangi,Jawa Timur
+Kabupaten,Bondowoso,Kab. Bondowoso,Jawa Timur
+Kabupaten,Situbondo,Kab. Situbondo,Jawa Timur
+Kabupaten,Probolinggo,Kab. Probolinggo,Jawa Timur
+Kabupaten,Pasuruan,Kab. Pasuruan,Jawa Timur
+Kabupaten,Sidoarjo,Kab. Sidoarjo,Jawa Timur
+Kabupaten,Mojokerto,Kab. Mojokerto,Jawa Timur
+Kabupaten,Jombang,Kab. Jombang,Jawa Timur
+Kabupaten,Nganjuk,Kab. Nganjuk,Jawa Timur
+Kabupaten,Madiun,Kab. Madiun,Jawa Timur
+Kabupaten,Magetan,Kab. Magetan,Jawa Timur
+Kabupaten,Ngawi,Kab. Ngawi,Jawa Timur
+Kabupaten,Bojonegoro,Kab. Bojonegoro,Jawa Timur
+Kabupaten,Tuban,Kab. Tuban,Jawa Timur
+Kabupaten,Lamongan,Kab. Lamongan,Jawa Timur
+Kabupaten,Gresik,Kab. Gresik,Jawa Timur
+Kabupaten,Bangkalan,Kab. Bangkalan,Jawa Timur
+Kabupaten,Sampang,Kab. Sampang,Jawa Timur
+Kabupaten,Pamekasan,Kab. Pamekasan,Jawa Timur
+Kabupaten,Sumenep,Kab. Sumenep,Jawa Timur
+Kabupaten,Pandeglang,Kab. Pandeglang,Banten
+Kabupaten,Lebak,Kab. Lebak,Banten
+Kabupaten,Tangerang,Kab. Tangerang,Banten
+Kabupaten,Serang,Kab. Serang,Banten
+Kabupaten,Jembrana,Kab. Jembrana,Bali
+Kabupaten,Tabanan,Kab. Tabanan,Bali
+Kabupaten,Badung,Kab. Badung,Bali
+Kabupaten,Gianyar,Kab. Gianyar,Bali
+Kabupaten,Klungkung,Kab. Klungkung,Bali
+Kabupaten,Bangli,Kab. Bangli,Bali
+Kabupaten,Karangasem,Kab. Karangasem,Bali
+Kabupaten,Buleleng,Kab. Buleleng,Bali
+Kabupaten,Lombok Barat,Kab. Lombok Barat,Nusa Tenggara Barat
+Kabupaten,Lombok Tengah,Kab. Lombok Tengah,Nusa Tenggara Barat
+Kabupaten,Lombok Timur,Kab. Lombok Timur,Nusa Tenggara Barat
+Kabupaten,Sumbawa,Kab. Sumbawa,Nusa Tenggara Barat
+Kabupaten,Dompu,Kab. Dompu,Nusa Tenggara Barat
+Kabupaten,Bima,Kab. Bima,Nusa Tenggara Barat
+Kabupaten,Sumbawa Barat,Kab. Sumbawa Barat,Nusa Tenggara Barat
+Kabupaten,Lombok Utara,Kab. Lombok Utara,Nusa Tenggara Barat
+Kabupaten,Kupang,Kab. Kupang,Nusa Tenggara Timur
+Kabupaten,Timor Tengah Selatan,Kab. Timor Tengah Selatan,Nusa Tenggara Timur
+Kabupaten,Timor Tengah Utara,Kab. Timor Tengah Utara,Nusa Tenggara Timur
+Kabupaten,Belu,Kab. Belu,Nusa Tenggara Timur
+Kabupaten,Alor,Kab. Alor,Nusa Tenggara Timur
+Kabupaten,Flores Timur,Kab. Flores Timur,Nusa Tenggara Timur
+Kabupaten,Sikka,Kab. Sikka,Nusa Tenggara Timur
+Kabupaten,Ende,Kab. Ende,Nusa Tenggara Timur
+Kabupaten,Ngada,Kab. Ngada,Nusa Tenggara Timur
+Kabupaten,Manggarai,Kab. Manggarai,Nusa Tenggara Timur
+Kabupaten,Sumba Timur,Kab. Sumba Timur,Nusa Tenggara Timur
+Kabupaten,Sumba Barat,Kab. Sumba Barat,Nusa Tenggara Timur
+Kabupaten,Lembata,Kab. Lembata,Nusa Tenggara Timur
+Kabupaten,Rote Ndao,Kab. Rote Ndao,Nusa Tenggara Timur
+Kabupaten,Manggarai Barat,Kab. Manggarai Barat,Nusa Tenggara Timur
+Kabupaten,Nagekeo,Kab. Nagekeo,Nusa Tenggara Timur
+Kabupaten,Sumba Tengah,Kab. Sumba Tengah,Nusa Tenggara Timur
+Kabupaten,Sumba Barat Daya,Kab. Sumba Barat Daya,Nusa Tenggara Timur
+Kabupaten,Manggarai Timur,Kab. Manggarai Timur,Nusa Tenggara Timur
+Kabupaten,Sabu Raijua,Kab. Sabu Raijua,Nusa Tenggara Timur
+Kabupaten,Malaka,Kab. Malaka,Nusa Tenggara Timur
+Kabupaten,Sambas,Kab. Sambas,Kalimantan Barat
+Kabupaten,Mempawah,Kab. Mempawah,Kalimantan Barat
+Kabupaten,Sanggau,Kab. Sanggau,Kalimantan Barat
+Kabupaten,Ketapang,Kab. Ketapang,Kalimantan Barat
+Kabupaten,Sintang,Kab. Sintang,Kalimantan Barat
+Kabupaten,Kapuas Hulu,Kab. Kapuas Hulu,Kalimantan Barat
+Kabupaten,Bengkayang,Kab. Bengkayang,Kalimantan Barat
+Kabupaten,Landak,Kab. Landak,Kalimantan Barat
+Kabupaten,Sekadau,Kab. Sekadau,Kalimantan Barat
+Kabupaten,Melawi,Kab. Melawi,Kalimantan Barat
+Kabupaten,Kayong Utara,Kab. Kayong Utara,Kalimantan Barat
+Kabupaten,Kubu Raya,Kab. Kubu Raya,Kalimantan Barat
+Kabupaten,Kotawaringin Barat,Kab. Kotawaringin Barat,Kalimantan Tengah
+Kabupaten,Kotawaringin Timur,Kab. Kotawaringin Timur,Kalimantan Tengah
+Kabupaten,Kapuas,Kab. Kapuas,Kalimantan Tengah
+Kabupaten,Barito Selatan,Kab. Barito Selatan,Kalimantan Tengah
+Kabupaten,Barito Utara,Kab. Barito Utara,Kalimantan Tengah
+Kabupaten,Katingan,Kab. Katingan,Kalimantan Tengah
+Kabupaten,Seruyan,Kab. Seruyan,Kalimantan Tengah
+Kabupaten,Sukamara,Kab. Sukamara,Kalimantan Tengah
+Kabupaten,Lamandau,Kab. Lamandau,Kalimantan Tengah
+Kabupaten,Gunung Mas,Kab. Gunung Mas,Kalimantan Tengah
+Kabupaten,Pulang Pisau,Kab. Pulang Pisau,Kalimantan Tengah
+Kabupaten,Murung Raya,Kab. Murung Raya,Kalimantan Tengah
+Kabupaten,Barito Timur,Kab. Barito Timur,Kalimantan Tengah
+Kabupaten,Tanah Laut,Kab. Tanah Laut,Kalimantan Selatan
+Kabupaten,Kotabaru,Kab. Kotabaru,Kalimantan Selatan
+Kabupaten,Banjar,Kab. Banjar,Kalimantan Selatan
+Kabupaten,Barito Kuala,Kab. Barito Kuala,Kalimantan Selatan
+Kabupaten,Tapin,Kab. Tapin,Kalimantan Selatan
+Kabupaten,Hulu Sungai Selatan,Kab. Hulu Sungai Selatan,Kalimantan Selatan
+Kabupaten,Hulu Sungai Tengah,Kab. Hulu Sungai Tengah,Kalimantan Selatan
+Kabupaten,Hulu Sungai Utara,Kab. Hulu Sungai Utara,Kalimantan Selatan
+Kabupaten,Tabalong,Kab. Tabalong,Kalimantan Selatan
+Kabupaten,Tanah Bumbu,Kab. Tanah Bumbu,Kalimantan Selatan
+Kabupaten,Balangan,Kab. Balangan,Kalimantan Selatan
+Kabupaten,Paser,Kab. Paser,Kalimantan Timur
+Kabupaten,Kutai Kartanegara,Kab. Kutai Kartanegara,Kalimantan Timur
+Kabupaten,Berau,Kab. Berau,Kalimantan Timur
+Kabupaten,Kutai Barat,Kab. Kutai Barat,Kalimantan Timur
+Kabupaten,Kutai Timur,Kab. Kutai Timur,Kalimantan Timur
+Kabupaten,Penajam Paser Utara,Kab. Penajam Paser Utara,Kalimantan Timur
+Kabupaten,Mahakam Ulu,Kab. Mahakam Ulu,Kalimantan Timur
+Kabupaten,Bulungan,Kab. Bulungan,Kalimantan Utara
+Kabupaten,Malinau,Kab. Malinau,Kalimantan Utara
+Kabupaten,Nunukan,Kab. Nunukan,Kalimantan Utara
+Kabupaten,Tana Tidung,Kab. Tana Tidung,Kalimantan Utara
+Kabupaten,Bolaang Mongondow,Kab. Bolaang Mongondow,Sulawesi Utara
+Kabupaten,Minahasa,Kab. Minahasa,Sulawesi Utara
+Kabupaten,Kepulauan Sangihe,Kab. Kepulauan Sangihe,Sulawesi Utara
+Kabupaten,Kepulauan Talaud,Kab. Kepulauan Talaud,Sulawesi Utara
+Kabupaten,Minahasa Selatan,Kab. Minahasa Selatan,Sulawesi Utara
+Kabupaten,Minahasa Utara,Kab. Minahasa Utara,Sulawesi Utara
+Kabupaten,Minahasa Tenggara,Kab. Minahasa Tenggara,Sulawesi Utara
+Kabupaten,Bolaang Mongondow Utara,Kab. Bolaang Mongondow Utara,Sulawesi Utara
+Kabupaten,Kepulauan Siau Tagulandang Biaro,Kab. Kepulauan Siau Tagulandang Biaro,Sulawesi Utara
+Kabupaten,Bolaang Mongondow Timur,Kab. Bolaang Mongondow Timur,Sulawesi Utara
+Kabupaten,Bolaang Mongondow Selatan,Kab. Bolaang Mongondow Selatan,Sulawesi Utara
+Kabupaten,Banggai,Kab. Banggai,Sulawesi Tengah
+Kabupaten,Poso,Kab. Poso,Sulawesi Tengah
+Kabupaten,Donggala,Kab. Donggala,Sulawesi Tengah
+Kabupaten,Toli Toli,Kab. Toli Toli,Sulawesi Tengah
+Kabupaten,Buol,Kab. Buol,Sulawesi Tengah
+Kabupaten,Morowali,Kab. Morowali,Sulawesi Tengah
+Kabupaten,Banggai Kepulauan,Kab. Banggai Kepulauan,Sulawesi Tengah
+Kabupaten,Parigi Moutong,Kab. Parigi Moutong,Sulawesi Tengah
+Kabupaten,Tojo Una Una,Kab. Tojo Una Una,Sulawesi Tengah
+Kabupaten,Sigi,Kab. Sigi,Sulawesi Tengah
+Kabupaten,Banggai Laut,Kab. Banggai Laut,Sulawesi Tengah
+Kabupaten,Morowali Utara,Kab. Morowali Utara,Sulawesi Tengah
+Kabupaten,Kepulauan Selayar,Kab. Kepulauan Selayar,Sulawesi Selatan
+Kabupaten,Bulukumba,Kab. Bulukumba,Sulawesi Selatan
+Kabupaten,Bantaeng,Kab. Bantaeng,Sulawesi Selatan
+Kabupaten,Jeneponto,Kab. Jeneponto,Sulawesi Selatan
+Kabupaten,Takalar,Kab. Takalar,Sulawesi Selatan
+Kabupaten,Gowa,Kab. Gowa,Sulawesi Selatan
+Kabupaten,Sinjai,Kab. Sinjai,Sulawesi Selatan
+Kabupaten,Bone,Kab. Bone,Sulawesi Selatan
+Kabupaten,Maros,Kab. Maros,Sulawesi Selatan
+Kabupaten,Pangkajene Dan Kepulauan,Kab. Pangkajene Dan Kepulauan,Sulawesi Selatan
+Kabupaten,Barru,Kab. Barru,Sulawesi Selatan
+Kabupaten,Soppeng,Kab. Soppeng,Sulawesi Selatan
+Kabupaten,Wajo,Kab. Wajo,Sulawesi Selatan
+Kabupaten,Sidenreng Rappang,Kab. Sidenreng Rappang,Sulawesi Selatan
+Kabupaten,Pinrang,Kab. Pinrang,Sulawesi Selatan
+Kabupaten,Enrekang,Kab. Enrekang,Sulawesi Selatan
+Kabupaten,Luwu,Kab. Luwu,Sulawesi Selatan
+Kabupaten,Tana Toraja,Kab. Tana Toraja,Sulawesi Selatan
+Kabupaten,Luwu Utara,Kab. Luwu Utara,Sulawesi Selatan
+Kabupaten,Luwu Timur,Kab. Luwu Timur,Sulawesi Selatan
+Kabupaten,Toraja Utara,Kab. Toraja Utara,Sulawesi Selatan
+Kabupaten,Kolaka,Kab. Kolaka,Sulawesi Tenggara
+Kabupaten,Konawe,Kab. Konawe,Sulawesi Tenggara
+Kabupaten,Muna,Kab. Muna,Sulawesi Tenggara
+Kabupaten,Buton,Kab. Buton,Sulawesi Tenggara
+Kabupaten,Konawe Selatan,Kab. Konawe Selatan,Sulawesi Tenggara
+Kabupaten,Bombana,Kab. Bombana,Sulawesi Tenggara
+Kabupaten,Wakatobi,Kab. Wakatobi,Sulawesi Tenggara
+Kabupaten,Kolaka Utara,Kab. Kolaka Utara,Sulawesi Tenggara
+Kabupaten,Konawe Utara,Kab. Konawe Utara,Sulawesi Tenggara
+Kabupaten,Buton Utara,Kab. Buton Utara,Sulawesi Tenggara
+Kabupaten,Kolaka Timur,Kab. Kolaka Timur,Sulawesi Tenggara
+Kabupaten,Konawe Kepulauan,Kab. Konawe Kepulauan,Sulawesi Tenggara
+Kabupaten,Muna Barat,Kab. Muna Barat,Sulawesi Tenggara
+Kabupaten,Buton Tengah,Kab. Buton Tengah,Sulawesi Tenggara
+Kabupaten,Buton Selatan,Kab. Buton Selatan,Sulawesi Tenggara
+Kabupaten,Gorontalo,Kab. Gorontalo,Gorontalo
+Kabupaten,Boalemo,Kab. Boalemo,Gorontalo
+Kabupaten,Bone Bolango,Kab. Bone Bolango,Gorontalo
+Kabupaten,Pahuwato,Kab. Pahuwato,Gorontalo
+Kabupaten,Gorontalo Utara,Kab. Gorontalo Utara,Gorontalo
+Kabupaten,Mamuju Utara,Kab. Mamuju Utara,Sulawesi Barat
+Kabupaten,Mamuju,Kab. Mamuju,Sulawesi Barat
+Kabupaten,Mamasa,Kab. Mamasa,Sulawesi Barat
+Kabupaten,Polewali Mandar,Kab. Polewali Mandar,Sulawesi Barat
+Kabupaten,Majene,Kab. Majene,Sulawesi Barat
+Kabupaten,Mamuju Tengah,Kab. Mamuju Tengah,Sulawesi Barat
+Kabupaten,Maluku Tengah,Kab. Maluku Tengah,Maluku
+Kabupaten,Maluku Tenggara,Kab. Maluku Tenggara,Maluku
+Kabupaten,Maluku Tenggara Barat,Kab. Maluku Tenggara Barat,Maluku
+Kabupaten,Buru,Kab. Buru,Maluku
+Kabupaten,Seram Bagian Timur,Kab. Seram Bagian Timur,Maluku
+Kabupaten,Seram Bagian Barat,Kab. Seram Bagian Barat,Maluku
+Kabupaten,Kepulauan Aru,Kab. Kepulauan Aru,Maluku
+Kabupaten,Maluku Barat Daya,Kab. Maluku Barat Daya,Maluku
+Kabupaten,Buru Selatan,Kab. Buru Selatan,Maluku
+Kabupaten,Halmahera Barat,Kab. Halmahera Barat,Maluku Utara
+Kabupaten,Halmahera Tengah,Kab. Halmahera Tengah,Maluku Utara
+Kabupaten,Halmahera Utara,Kab. Halmahera Utara,Maluku Utara
+Kabupaten,Halmahera Selatan,Kab. Halmahera Selatan,Maluku Utara
+Kabupaten,Kepulauan Sula,Kab. Kepulauan Sula,Maluku Utara
+Kabupaten,Halmahera Timur,Kab. Halmahera Timur,Maluku Utara
+Kabupaten,Pulau Morotai,Kab. Pulau Morotai,Maluku Utara
+Kabupaten,Pulau Taliabu,Kab. Pulau Taliabu,Maluku Utara
+Kabupaten,Jayapura,Kab. Jayapura,Papua
+Kabupaten,Kepulauan Yapen,Kab. Kepulauan Yapen,Papua
+Kabupaten,Biak Numfor,Kab. Biak Numfor,Papua
+Kabupaten,Sarmi,Kab. Sarmi,Papua
+Kabupaten,Keerom,Kab. Keerom,Papua
+Kabupaten,Waropen,Kab. Waropen,Papua
+Kabupaten,Supiori,Kab. Supiori,Papua
+Kabupaten,Mamberamo Raya,Kab. Mamberamo Raya,Papua
+Kabupaten,Manokwari,Kab. Manokwari,Papua Barat
+Kabupaten,Fak Fak,Kab. Fak Fak,Papua Barat
+Kabupaten,Teluk Bintuni,Kab. Teluk Bintuni,Papua Barat
+Kabupaten,Teluk Wondama,Kab. Teluk Wondama,Papua Barat
+Kabupaten,Kaimana,Kab. Kaimana,Papua Barat
+Kabupaten,Manokwari Selatan,Kab. Manokwari Selatan,Papua Barat
+Kabupaten,Pegunungan Arfak,Kab. Pegunungan Arfak,Papua Barat
+Kabupaten,Merauke,Kab. Merauke,Papua Selatan
+Kabupaten,Boven Digoel,Kab. Boven Digoel,Papua Selatan
+Kabupaten,Mappi,Kab. Mappi,Papua Selatan
+Kabupaten,Asmat,Kab. Asmat,Papua Selatan
+Kabupaten,Nabire,Kab. Nabire,Papua Tengah
+Kabupaten,Puncak Jaya,Kab. Puncak Jaya,Papua Tengah
+Kabupaten,Paniai,Kab. Paniai,Papua Tengah
+Kabupaten,Mimika,Kab. Mimika,Papua Tengah
+Kabupaten,Puncak,Kab. Puncak,Papua Tengah
+Kabupaten,Dogiyai,Kab. Dogiyai,Papua Tengah
+Kabupaten,Intan Jaya,Kab. Intan Jaya,Papua Tengah
+Kabupaten,Deiyai,Kab. Deiyai,Papua Tengah
+Kabupaten,Jayawijaya,Kab. Jayawijaya,Papua Pegunungan
+Kabupaten,Pegunungan Bintang,Kab. Pegunungan Bintang,Papua Pegunungan
+Kabupaten,Yahukimo,Kab. Yahukimo,Papua Pegunungan
+Kabupaten,Tolikara,Kab. Tolikara,Papua Pegunungan
+Kabupaten,Mamberamo Tengah,Kab. Mamberamo Tengah,Papua Pegunungan
+Kabupaten,Yalimo,Kab. Yalimo,Papua Pegunungan
+Kabupaten,Lanny Jaya,Kab. Lanny Jaya,Papua Pegunungan
+Kabupaten,Nduga,Kab. Nduga,Papua Pegunungan
+Kabupaten,Sorong,Kab. Sorong,Papua Barat Daya
+Kabupaten,Sorong Selatan,Kab. Sorong Selatan,Papua Barat Daya
+Kabupaten,Raja Ampat,Kab. Raja Ampat,Papua Barat Daya
+Kabupaten,Tambrauw,Kab. Tambrauw,Papua Barat Daya
+Kabupaten,Maybrat,Kab. Maybrat,Papua Barat Daya

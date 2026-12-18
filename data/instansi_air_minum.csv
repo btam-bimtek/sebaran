@@ -1,0 +1,518 @@
+provinsi,nama_daerah,nama_instansi
+Aceh,Kota Banda Aceh,PERUMDAM Tirta Daroy
+Aceh,Kota Sabang,PERUMDA Tirta Aneuk Laot
+Aceh,Kota Lhokseumawe,PDAM Ie Beusaree Rata
+Aceh,Kota Langsa,PERUMDAM Tirta Keumueneng
+Aceh,Kota Subulussalam,UPTD Air Bersih Kab. Subulussalam
+Sumatera Utara,Kota Medan,PERUMDA Tirtanadi
+Sumatera Utara,Kota Pematangsiantar,PERUMDA Tirta Uli
+Sumatera Utara,Kota Sibolga,PERUMDAM Tirta Nauli
+Sumatera Utara,Kota Tanjung Balai,PDAM Tirta Kualo
+Sumatera Utara,Kota Binjai,PDAM Tirta Sari
+Sumatera Utara,Kota Tebing Tinggi,PERUMDAM Tirta Bulian
+Sumatera Utara,Kota Padangsidimpuan,PDAM Tirta Ayumi
+Sumatera Utara,Kota Gunungsitoli,UPTD Pengelola SPAM Kota Gunungsitoli
+Sumatera Barat,Kota Padang,PERUMDA Kota Padang
+Sumatera Barat,Kota Solok,PERUMDAM Pincuran Gadang
+Sumatera Barat,Kota Sawahlunto,PERUMDAM Kota Sawahlunto
+Sumatera Barat,Kota Padang Panjang,PERUMDAM Tirta Serambi
+Sumatera Barat,Kota Bukittinggi,PERUMDAM Tirta Jam Gadang
+Sumatera Barat,Kota Payakumbuh,PERUMDAM Tirta Sago
+Sumatera Barat,Kota Pariaman,UPTD BLUD Pengelola Air Bersih Kota Pariaman
+Riau,Kota Pekanbaru,PERUMDAM Tirta Siak
+Riau,Kota Dumai,PERUMDAM Tirta Dumai Bersemai
+Jambi,Kota Jambi,PERUMDAM Tirta Mayang
+Jambi,Kota Sungai Penuh,PERUMDAM Tirta Khayangan
+Sumatera Selatan,Kota Palembang,PERUMDA Tirta Musi
+Sumatera Selatan,Kota Pagar Alam,UPTD SPAM Kota Pagar Alam
+Sumatera Selatan,Kota Lubuk Linggau,PDAM Tirta Bukit Sulap
+Sumatera Selatan,Kota Prabumulih,PDAM Tirta Prabujaya
+Bengkulu,Kota Bengkulu,UPTD SPAM Regional KOBEMA Dinas Pekerjaan Umum dan Penataan Ruang
+Bengkulu,Kota Bengkulu,PERUMDA Tirta Hidayah
+Lampung,Kota Bandar Lampung,PERUMDA AM Way Rilau
+Lampung,Kota Metro,UPTD PAM Kota Metro
+Kepulauan Bangka Belitung,Kota Pangkal Pinang,PERUMDAM Tirta Pinang
+Kepulauan Riau,Kota Batam,BLUD UPT Pengelolaan Air Bersih
+Kepulauan Riau,Kota Tanjung Pinang,BLUD UPTD SPAM DINAS PUPR
+DKI Jakarta,Kota Jakarta Pusat,PAM Jaya
+DKI Jakarta,Kota Jakarta Utara,PAM Jaya
+DKI Jakarta,Kota Jakarta Barat,PAM Jaya
+DKI Jakarta,Kota Jakarta Selatan,PAM Jaya
+DKI Jakarta,Kota Jakarta Timur,PAM Jaya
+Jawa Barat,Kota Bogor,Perumda Tirta Pakuan
+Jawa Barat,Kota Sukabumi,Perumdam Tirta Bumi Wibawa
+Jawa Barat,Kota Bandung,Perumda Tirtawening
+Jawa Barat,Kota Cirebon,PERUMDAM Tirta Giri Nata
+Jawa Barat,Kota Bekasi,PERUMDAM Tirta Patriot
+Jawa Barat,Kota Depok,PT. Tirta Asasta (Perseroda)
+Jawa Barat,Kota Cimahi,BLUD Air Minum Pemerintah Daerah
+Jawa Barat,Kota Tasikmalaya,
+Jawa Barat,Kota Banjar,PERUMDAM Tirta Anom
+Jawa Tengah,Kota Magelang,PERUMDAM Kota Magelang
+Jawa Tengah,Kota Surakarta,PERUMDAM Toyo Wening
+Jawa Tengah,Kota Salatiga,PERUMDAM Kota Salatiga
+Jawa Tengah,Kota Semarang,PERUMDAM Tirta Moedal
+Jawa Tengah,Kota Pekalongan,PERUMDAM Tirtayasa
+Jawa Tengah,Kota Tegal,PERUMDAM Tirta Bahari
+Daerah Istimewa Yogyakarta,Kota Yogyakarta,PERUMDAM Tirtamarta
+Jawa Timur,Kota Kediri,PERUMDAM Tirta Dhaha
+Jawa Timur,Kota Blitar,PERUMDAM Tirta Patria
+Jawa Timur,Kota Malang,PERUMDAM Tugu Tirta
+Jawa Timur,Kota Probolinggo,PERUMDAM Bayuangga
+Jawa Timur,Kota Pasuruan,PERUMDA Tirta Umbulan
+Jawa Timur,Kota Mojokerto,PERUMDAM Maja Tirta
+Jawa Timur,Kota Madiun,PERUMDAM Tirta Taman Sari
+Jawa Timur,Kota Surabaya,PDAM Surya Sembada
+Jawa Timur,Kota Batu,PERUMDAM Among Tirto
+Banten,Kota Tangerang,Perumda Tirta Benteng
+Banten,Kota Cilegon,Perumda Cilegon Mandiri
+Banten,Kota Serang,Perumda Air Minum Tirta Albantani
+Banten,Kota Tangerang Selatan,
+Bali,Kota Denpasar,Perumda Air Minum Tirta Sewakadarma
+Nusa Tenggara Barat,Kota Mataram,PT Air Minum Giri Menang (Perseroda)
+Nusa Tenggara Barat,Kota Bima,UPT Air Minum Dinas PU Kota Bima
+Nusa Tenggara Timur,Kota Kupang,PERUMDAM Kota Kupang
+Kalimantan Barat,Kota Pontianak,PERUMDAM Tirta Khatulistiwa
+Kalimantan Barat,Kota Singkawang,PERUMDAM Gunung Poteng
+Kalimantan Tengah,Kota Palangkaraya,PERUMDAM Palangka Raya
+Kalimantan Selatan,Kota Banjarmasin,PT. Air Minum Bandarmasih (PERSERODA)
+Kalimantan Selatan,Kota Banjarbaru,PT. Air Minum Intan Banjar (PERSERODA)
+Kalimantan Timur,Kota Balikpapan,PERUMDA Tirta Manuntung
+Kalimantan Timur,Kota Samarinda,PERUMDAM Tirta Kencana
+Kalimantan Timur,Kota Bontang,PERUMDAM Tirta Taman
+Kalimantan Utara,Kota Tarakan,PERUMDAM Tirta Alam
+Sulawesi Utara,Kota Manado,PERUMDAM Wanua Wenang
+Sulawesi Utara,Kota Bitung,PERUMDAM Duasudara
+Sulawesi Utara,Kota Tomohon,PDAM Kota Tomohon
+Sulawesi Utara,Kota Kotamobagu,
+Sulawesi Tengah,Kota Palu,Dinas Cipta Karya dan Sumber Daya Air
+Sulawesi Tengah,Kota Palu,PERUMDAM AVO
+Sulawesi Selatan,Kota Makassar,PERUMDAM Kota Makassar
+Sulawesi Selatan,Kota Pare Pare,PERUMDAM Tirta Karajae
+Sulawesi Selatan,Kota Palopo,PERUMDA Tirta Mangkaluku
+Sulawesi Tenggara,Kota Kendari,PERUMDAM Tirta Anoa
+Sulawesi Tenggara,Kota Bau Bau,PDAM Tirta Semerbak
+Gorontalo,Kota Gorontalo,Perumda Muara Tirta
+Maluku,Kota Ambon,PERUMDAM Tirta Yapono
+Maluku,Kota Tual,PERUMDAM Maren
+Maluku Utara,Kota Ternate,PERUMDA Ake Gaale
+Maluku Utara,Kota Tidore Kepulauan,PERUMDAM Ake Mayora
+Papua,Kota Jayapura,PT Air Minum Jayapura Robongholo Nanwani (Perseroda)
+Papua Barat Daya,Kota Sorong,PT. Tirta Remu Sorong (Perseroda)
+Aceh,Kab. Aceh Selatan,PDAM Tirta Naga
+Aceh,Kab. Aceh Tenggara,PDAM Tirta Agara
+Aceh,Kab. Aceh Timur,PERUMDAM Tirta Peusada
+Aceh,Kab. Aceh Tengah,PDAM Tirta Tawar
+Aceh,Kab. Aceh Barat,PERUMDAM Tirta Meulaboh
+Aceh,Kab. Aceh Besar,PERUMDAM Tirta Mountala
+Aceh,Kab. Pidie,PERUMDAM Tirta Mon Krueng Baro
+Aceh,Kab. Aceh Utara,PERUMDAM Tirta Pase
+Aceh,Kab. Simeulue,PDAM Tirta Fulawan
+Aceh,Kab. Aceh Singkil,PDAM Tirta Singkil
+Aceh,Kab. Bireuen,PDAM Tirta Krueng Peusangan
+Aceh,Kab. Aceh Barat Daya,PERUMDAM Tirta Abdya
+Aceh,Kab. Gayo Lues,PERUMDAM Tirta Sejuk
+Aceh,Kab. Aceh Jaya,PERUMDAM Tirta Mon Mata
+Aceh,Kab. Nagan Raya,UPTD Air Bersih Kab. Nagan Raya
+Aceh,Kab. Aceh Tamiang,PERUMDAM Tirta Tamiang
+Aceh,Kab. Bener Meriah,PDAM Tirta Bengi
+Aceh,Kab. Pidie Jaya,PERUMDAM Tirta Krueng Meureudu
+Sumatera Utara,Kab. Tapanuli Tengah,PDAM Mual Nauli
+Sumatera Utara,Kab. Tapanuli Utara,PERUMDA Mual Na Tio
+Sumatera Utara,Kab. Tapanuli Selatan,
+Sumatera Utara,Kab. Nias,PERUMDAM Tirta Umbu
+Sumatera Utara,Kab. Langkat,PDAM Tirta Wampu
+Sumatera Utara,Kab. Karo,PERUMDAM Tirta Malem
+Sumatera Utara,Kab. Deli Serdang,PERUMDAM Tirta Deli
+Sumatera Utara,Kab. Simalungun,PDAM Tirta Lihou
+Sumatera Utara,Kab. Asahan,PERUMDAM Tirta Silaupiasa
+Sumatera Utara,Kab. Labuhanbatu,PERUMDAM Tirta Bina
+Sumatera Utara,Kab. Dairi,PERUMDAM Lae Nciho
+Sumatera Utara,Kab. Toba,
+Sumatera Utara,Kab. Mandailing Natal,PDAM Tirta Madina
+Sumatera Utara,Kab. Nias Selatan,
+Sumatera Utara,Kab. Pakpak Bharat,
+Sumatera Utara,Kab. Humbang Hasundutan,
+Sumatera Utara,Kab. Samosir,
+Sumatera Utara,Kab. Serdang Bedagai,UPTD Pelayanan Air Minum
+Sumatera Utara,Kab. Batu Bara,PERUMDAM Tirta Tanjung
+Sumatera Utara,Kab. Padang Lawas Utara,UPTD SPAM
+Sumatera Utara,Kab. Padang Lawas,UPTD Air Minum Kab. Padang Lawas
+Sumatera Utara,Kab. Labuhanbatu Selatan,
+Sumatera Utara,Kab. Labuhanbatu Utara,PDAM Lae Nicho
+Sumatera Utara,Kab. Nias Utara,
+Sumatera Utara,Kab. Nias Barat,
+Sumatera Barat,Kab. Pesisir Selatan,PERUMDAM Tirta Langkisau
+Sumatera Barat,Kab. Solok,PDAM Tirta Dharma
+Sumatera Barat,Kab. Sijunjung,PERUMDAM Tirta Sanjung Buana
+Sumatera Barat,Kab. Tanah Datar,PERUMDAM Tirta Alami
+Sumatera Barat,Kab. Padang Pariaman,PERUMDAM Tirta Anai
+Sumatera Barat,Kab. Agam,PDAM Tirta Antokan
+Sumatera Barat,Kab. Lima Puluh Kota,PERUMDAM Tirta Luak Nan Bungsu
+Sumatera Barat,Kab. Pasaman,PERUMDAM Tirta Saiyo
+Sumatera Barat,Kab. Kepulauan Mentawai,UPT SPAM Dinas Pekerjaan Umum dan Penataan Ruang Kab. Kepulauan Mentawai
+Sumatera Barat,Kab. Dharmasraya,
+Sumatera Barat,Kab. Solok Selatan,PERUMDAM Tirta Saribu Sungai
+Sumatera Barat,Kab. Pasaman Barat,PERUMDAM Tirta Gemilang
+Riau,Kab. Kampar,PERUMDAM Tirta Kampar
+Riau,Kab. Indragiri Hulu,PERUMDAM Tirta Indra
+Riau,Kab. Bengkalis,PERUMDAM Tirta Terubuk
+Riau,Kab. Indragiri Hilir,PERUMDAM Tirta Indragiri
+Riau,Kab. Pelalawan,UPTD SPAM Sri Indra Pura
+Riau,Kab. Rokan Hulu,
+Riau,Kab. Rokan Hilir,UPT SPAM Dinas Pekerjaan Umum dan Penataan Ruang Kab. Rokan Hilir
+Riau,Kab. Siak,UPTD SPAM Kab. Siak
+Riau,Kab. Kuantan Singingi,
+Riau,Kab. Kepulauan Meranti,Dinas Pekerjaan Umum dan Penataan Ruang Kab. Kepulauan Meranti
+Jambi,Kab. Kerinci,PERUMDAM Tirta Sakti
+Jambi,Kab. Merangin,PERUMDAM Tirta Merangin
+Jambi,Kab. Sarolangun,PERUMDAM Tirta Sako Batuah
+Jambi,Kab. Batanghari,PERUMDAM Tirta Batang Hari
+Jambi,Kab. Muaro Jambi,PERUMDAM Tirta Muaro Jambi
+Jambi,Kab. Tanjung Jabung Barat,PERUMDAM Tirta Pengabuan
+Jambi,Kab. Tanjung Jabung Timur,UPTD Kab. Tanjung Jabung Timur
+Jambi,Kab. Bungo,PERUMDAM Pancuran Telago
+Jambi,Kab. Tebo,PERUMDAM Tirta Muaro
+Sumatera Selatan,Kab. Ogan Komering Ulu,PERUMDAM Tirta Raja
+Sumatera Selatan,Kab. Ogan Komering Ilir,PERUMDAM Tirta Agung
+Sumatera Selatan,Kab. Muara Enim,PDAM Lematang Enim
+Sumatera Selatan,Kab. Lahat,PERUMDAM Tirta Lematang
+Sumatera Selatan,Kab. Musi Rawas,BLUD UPT SPAM Kab. Musi Rawas
+Sumatera Selatan,Kab. Musi Banyuasin,PERUMDA AM Tirta Randik
+Sumatera Selatan,Kab. Banyuasin,PDAM Tirta Betuah
+Sumatera Selatan,Kab. Ogan Komering Ulu Timur,PERUMDAM Way Komering
+Sumatera Selatan,Kab. Ogan Komering Ulu Selatan,PDAM Tirta Saka Selabung
+Sumatera Selatan,Kab. Ogan Ilir,PERUMDAM Tirta Ogan
+Sumatera Selatan,Kab. Empat Lawang,PERUMDAM Tirta Seguring Betung
+Sumatera Selatan,Kab. Penukal Abab Lematang Ilir,PERUMDAM Tirta PALI Anugerah
+Sumatera Selatan,Kab. Musi Rawas Utara,PDAM Kab. Musi Rawas Utara
+Bengkulu,Kab. Bengkulu Selatan,PDAM Tirta Manna
+Bengkulu,Kab. Rejang Lebong,PERUMDAM Tirta Bukit Kaba
+Bengkulu,Kab. Bengkulu Utara,PERUMDAM Tirta Ratu Samban
+Bengkulu,Kab. Kaur,UPTD Pengelolaan Air Minum Dinas PUPR Kab. Kaur
+Bengkulu,Kab. Seluma,PDAM Tirta Seluma Berkah
+Bengkulu,Kab. Muko Muko,PDAM Tirta Selagan
+Bengkulu,Kab. Lebong,PDAM Tirta Tebo Emas
+Bengkulu,Kab. Kepahiang,PDAM Tirta Alami
+Bengkulu,Kab. Bengkulu Tengah,PERUMDAM Tirta Rafllesia
+Lampung,Kab. Lampung Selatan,PERUMDA Tirta Jasa
+Lampung,Kab. Lampung Tengah,PRKP/ PAM Air Bersih Kab. Lampung Tengah
+Lampung,Kab. Lampung Utara,PDAM Way Bumi
+Lampung,Kab. Lampung Barat,PERUMDA AM Limau Kunci
+Lampung,Kab. Tulang Bawang,PDAM Way Tulang Bawang
+Lampung,Kab. Tanggamus,PDAM Way Agung
+Lampung,Kab. Lampung Timur,PERUMDAM Way Guruh
+Lampung,Kab. Way Kanan,
+Lampung,Kab. Pesawaran,PERUMDA AM Pesawaran
+Lampung,Kab. Pringsewu,PDAM Way Sekampung
+Lampung,Kab. Mesuji,DPUPR Kab. Mesuji
+Lampung,Kab. Tulang Bawang Barat,
+Lampung,Kab. Pesisir Barat,
+Kepulauan Bangka Belitung,Kab. Bangka,PERUMDA Tirta Bangka
+Kepulauan Bangka Belitung,Kab. Belitung,PERUMDA AM Tirta Batu Mentas
+Kepulauan Bangka Belitung,Kab. Bangka Selatan,UPTD Kab. Bangka Selatan
+Kepulauan Bangka Belitung,Kab. Bangka Tengah,PERUMDAM Tirta Bangka Tengah
+Kepulauan Bangka Belitung,Kab. Bangka Barat,PERUMDA AM Tirta Sejiran Setason
+Kepulauan Bangka Belitung,Kab. Belitung Timur,PERUMDAM Pelangi Timur
+Kepulauan Riau,Kab. Bintan,UPT Air Minum Dinas PUPR Kab. Bintan
+Kepulauan Riau,Kab. Karimun,PERUMDA Tirta Mulia Karimun
+Kepulauan Riau,Kab. Natuna,PERUMDA AM Tirta Nusa
+Kepulauan Riau,Kab. Lingga,Dinas Pekerjaan Umum dan Tata Ruang
+Kepulauan Riau,Kab. Lingga,PERUMDA AM Tirta Lingga
+Kepulauan Riau,Kab. Kepulauan Anambas,
+DKI Jakarta,Kab. Kepulauan Seribu,PAM Jaya
+Jawa Barat,Kab. Bogor,PERUMDAM Tirta Kahuripan
+Jawa Barat,Kab. Sukabumi,PERUMDAM Tirta Jaya Mandiri
+Jawa Barat,Kab. Cianjur,PERUMDAM Tirta Mukti
+Jawa Barat,Kab. Bandung,PERUMDAM Tirta Raharja
+Jawa Barat,Kab. Garut,PERUMDAM Tirta Intan
+Jawa Barat,Kab. Tasikmalaya,PERUMDAM Tirta Sukapura
+Jawa Barat,Kab. Ciamis,PERUMDAM Tirta Galuh
+Jawa Barat,Kab. Kuningan,PERUMDAM Tirta Kamuning
+Jawa Barat,Kab. Cirebon,PERUMDAM Tirta Jati
+Jawa Barat,Kab. Majalengka,PERUMDAM Tirta Bhakti Raharja
+Jawa Barat,Kab. Sumedang,PERUMDAM Tirta Medal
+Jawa Barat,Kab. Indramayu,PERUMDAM Tirta Darma Ayu
+Jawa Barat,Kab. Subang,PERUMDAM Tirta Rangga
+Jawa Barat,Kab. Purwakarta,PERUMDAM Gapura Tirta Rahayu
+Jawa Barat,Kab. Karawang,PERUMDAM Tirta Tarum
+Jawa Barat,Kab. Bekasi,PERUMDA Tirta Bhagasasi
+Jawa Barat,Kab. Bandung Barat,PERUMDAM Tirta Wibawa Mukti
+Jawa Barat,Kab. Pangandaran,PERUMDAM Tirta Prabawa Mukti
+Jawa Tengah,Kab. Cilacap,PERUMDAM Tirta Wijaya
+Jawa Tengah,Kab. Banyumas,PERUMDAM Tirta Satria
+Jawa Tengah,Kab. Purbalingga,PERUMDAM Tirta Perwira
+Jawa Tengah,Kab. Banjarnegara,PERUMDAM Tirta Serayu
+Jawa Tengah,Kab. Kebumen,PERUMDAM Tirta Bumi Sentosa
+Jawa Tengah,Kab. Purworejo,PERUMDAM Tirta Perwitasari
+Jawa Tengah,Kab. Wonosobo,PERUMDAM Tirta Aji
+Jawa Tengah,Kab. Magelang,PERUMDAM Tirta Gemilang
+Jawa Tengah,Kab. Boyolali,PERUMDAM Tirta Ampera
+Jawa Tengah,Kab. Klaten,PERUMDAM PDAM Tirta Merapi
+Jawa Tengah,Kab. Sukoharjo,PERUMDAM Tirta Makmur
+Jawa Tengah,Kab. Wonogiri,PERUMDAM Giri Tirta Sari
+Jawa Tengah,Kab. Karanganyar,PUDAM Tirta Lawu
+Jawa Tengah,Kab. Sragen,PERUMDAM Tirto Negoro
+Jawa Tengah,Kab. Grobogan,PERUMDAM Purwa Tirta Dharma
+Jawa Tengah,Kab. Blora,PERUMDAM Tirta Amerta
+Jawa Tengah,Kab. Rembang,PERUMDAM Banyumili
+Jawa Tengah,Kab. Pati,PERUMDAM Tirta Bening
+Jawa Tengah,Kab. Kudus,PERUMDAM Tirta Muria
+Jawa Tengah,Kab. Jepara,PERUMDAM Tirta Jungporo
+Jawa Tengah,Kab. Demak,PERUMDAM Kabupaten Demak
+Jawa Tengah,Kab. Semarang,PERUMDAM Tirta Bumi Serasi
+Jawa Tengah,Kab. Temanggung,PERUMDAM Tirta Agung
+Jawa Tengah,Kab. Kendal,PERUMDAM Tirto Panguripan
+Jawa Tengah,Kab. Batang,PERUMDAM Sendang Kamulyan
+Jawa Tengah,Kab. Pekalongan,PERUMDAM Tirta Kajen
+Jawa Tengah,Kab. Pemalang,PERUMDAM Tirta Mulia
+Jawa Tengah,Kab. Tegal,PERUMDAM Tirta Ayu
+Jawa Tengah,Kab. Brebes,PERUMDAM Tirta Baribis
+Daerah Istimewa Yogyakarta,Kab. Kulon Progo,PERUMDAM Tirta Binangun
+Daerah Istimewa Yogyakarta,Kab. Bantul,PERUMDAM Tirta Projotamansari
+Daerah Istimewa Yogyakarta,Kab. Gunungkidul,PERUMDAM Tirta Handayani
+Daerah Istimewa Yogyakarta,Kab. Sleman,PUDAM Tirta Sembada
+Jawa Timur,Kab. Pacitan,PERUMDAM Kabupaten Pacitan
+Jawa Timur,Kab. Ponorogo,PUDAM Tirta Katong
+Jawa Timur,Kab. Trenggalek,PERUMDAM Tirta Wening
+Jawa Timur,Kab. Tulungagung,PERUMDAM Tirta Cahya Agung
+Jawa Timur,Kab. Blitar,PERUMDAM Tirta Penataran
+Jawa Timur,Kab. Kediri,PDAM Kabupaten Kediri
+Jawa Timur,Kab. Malang,PERUMDA Tirta Kanjuruhan
+Jawa Timur,Kab. Lumajang,PERUMDAM Tirta Mahameru
+Jawa Timur,Kab. Jember,PERUMDAM Tirta Pandalungan
+Jawa Timur,Kab. Banyuwangi,PUDAM Kabupaten Banyuwangi
+Jawa Timur,Kab. Bondowoso,PDAM Kabupaten Bondowoso
+Jawa Timur,Kab. Situbondo,PERUMDAM Tirta Baluran
+Jawa Timur,Kab. Probolinggo,PERUMDA Tirta Argapura
+Jawa Timur,Kab. Pasuruan,PERUMDAM Giri Nawa Tirta
+Jawa Timur,Kab. Sidoarjo,PERUMDA Delta Tirta
+Jawa Timur,Kab. Mojokerto,PERUMDAM Mojopahit
+Jawa Timur,Kab. Jombang,PERUMDAM Tirta Kencana
+Jawa Timur,Kab. Nganjuk,PDAM Kabupaten Nganjuk
+Jawa Timur,Kab. Madiun,PERUMDAM Tirta Dharma Purabaya
+Jawa Timur,Kab. Magetan,PERUMDAM Lawu Tirta
+Jawa Timur,Kab. Ngawi,PERUMDAM Kabupaten Ngawi
+Jawa Timur,Kab. Bojonegoro,PERUMDAM Tirta Buana
+Jawa Timur,Kab. Tuban,PERUMDAM Tirta Lestari
+Jawa Timur,Kab. Lamongan,PERUMDAM Kabupaten Lamongan
+Jawa Timur,Kab. Gresik,PERUMDAM Giri Tirta
+Jawa Timur,Kab. Bangkalan,PERUMDA Sumber Sejahtera
+Jawa Timur,Kab. Sampang,PERUMDAM Trunojoyo
+Jawa Timur,Kab. Pamekasan,PERUMDAM Tirta Jaya
+Jawa Timur,Kab. Sumenep,PERUMDAM Sumekar
+Banten,Kab. Pandeglang,PERUMDAM Tirta Berkah
+Banten,Kab. Lebak,PDAM Kabupaten Lebak
+Banten,Kab. Tangerang,PERUMDAM Tirta Kerta Raharja
+Banten,Kab. Serang,Perumda Tirta Albantani
+Bali,Kab. Jembrana,PERUMDAM Tirta Amertha Jati
+Bali,Kab. Tabanan,PERUMDAM Tirta Amertha Buana
+Bali,Kab. Badung,PERUMDAM Tirta Mangutama
+Bali,Kab. Gianyar,PERUMDAM Tirta Sanjiwani
+Bali,Kab. Klungkung,PERUMDAM Panca Mahottama
+Bali,Kab. Bangli,PERUMDAM Tirta Danu Arta
+Bali,Kab. Karangasem,PERUMDA Tirta Tohlangkir
+Bali,Kab. Buleleng,PERUMDAM Tirta Hita Buleleng
+Nusa Tenggara Barat,Kab. Lombok Barat,PT Air Minum Giri Menang (Perseroda)
+Nusa Tenggara Barat,Kab. Lombok Tengah,PERUMDAM Tirta Ardhia Rinjani
+Nusa Tenggara Barat,Kab. Lombok Timur,PDAM Kabupaten Lombok Timur
+Nusa Tenggara Barat,Kab. Sumbawa,PERUMDAM Batulanteh
+Nusa Tenggara Barat,Kab. Dompu,PERUMDAM Tirta Rora
+Nusa Tenggara Barat,Kab. Bima,PDAM Kabupaten Bima
+Nusa Tenggara Barat,Kab. Sumbawa Barat,PERUMDAM Bintang Bano
+Nusa Tenggara Barat,Kab. Lombok Utara,PERUMDAM Amerta Dayan Gunung
+Nusa Tenggara Timur,Kab. Kupang,PERUMDAM Kabupaten Kupang
+Nusa Tenggara Timur,Kab. Timor Tengah Selatan,PERUMDAM Timor Tengah Selatan
+Nusa Tenggara Timur,Kab. Timor Tengah Utara,PERUMDAM Tirta Cendana
+Nusa Tenggara Timur,Kab. Belu,PDAM Kabupaten Belu
+Nusa Tenggara Timur,Kab. Alor,PERUMDAM Nusa Kenari
+Nusa Tenggara Timur,Kab. Flores Timur,PERUMDAM Ina Gelekat
+Nusa Tenggara Timur,Kab. Sikka,PERUMDAM Wair Pu'an
+Nusa Tenggara Timur,Kab. Ende,PERUMDAM Tirta Kelimutu
+Nusa Tenggara Timur,Kab. Ngada,PERUMDAM Kabupaten Ngada
+Nusa Tenggara Timur,Kab. Manggarai,PERUMDAM Tirta Komodo
+Nusa Tenggara Timur,Kab. Sumba Timur,PERUMDAM Matawai Amahu
+Nusa Tenggara Timur,Kab. Sumba Barat,
+Nusa Tenggara Timur,Kab. Lembata,PDAM Kabupaten Lembata
+Nusa Tenggara Timur,Kab. Rote Ndao,PDAM Kabupaten Rote Ndao
+Nusa Tenggara Timur,Kab. Manggarai Barat,PERUMDAM Wae Mbeliling
+Nusa Tenggara Timur,Kab. Nagekeo,BLUD – SPAM Kab. Nagekeo
+Nusa Tenggara Timur,Kab. Sumba Tengah,
+Nusa Tenggara Timur,Kab. Sumba Barat Daya,BLUD SPAM Nagekeo
+Nusa Tenggara Timur,Kab. Manggarai Timur,UPTD SPAM Kab. Manggarai Timur
+Nusa Tenggara Timur,Kab. Sabu Raijua,Dinas PUPR Kab. Sabu Raijua
+Nusa Tenggara Timur,Kab. Malaka,
+Kalimantan Barat,Kab. Sambas,PERUMDAM Tirta Muare Ulakan
+Kalimantan Barat,Kab. Mempawah,Perumdam Tirta Galaherang
+Kalimantan Barat,Kab. Sanggau,PERUMDA Tirta Pancur Aji
+Kalimantan Barat,Kab. Ketapang,PERUMDAM Tirta Pawan
+Kalimantan Barat,Kab. Sintang,PERUMDAM Tirta Senentang
+Kalimantan Barat,Kab. Kapuas Hulu,PERUMDA Tirta Uncak Kapuas
+Kalimantan Barat,Kab. Bengkayang,PERUMDAM Tirta Bengkayang
+Kalimantan Barat,Kab. Landak,PERUMDAM Tirta Landak
+Kalimantan Barat,Kab. Sekadau,PERUMDA Sirin Meragun
+Kalimantan Barat,Kab. Melawi,PERUMDAM Tirta Melawi
+Kalimantan Barat,Kab. Kayong Utara,UPTD Kab. Kayong Utara
+Kalimantan Barat,Kab. Kubu Raya,PERUMDAM Tirta Raya
+Kalimantan Tengah,Kab. Kotawaringin Barat,PERUMDAM Tirta Arut
+Kalimantan Tengah,Kab. Kotawaringin Timur,PERUMDAM Tirta Mentaya
+Kalimantan Tengah,Kab. Kapuas,PERUMDAM Tirta Pambelom
+Kalimantan Tengah,Kab. Barito Selatan,PERUMDAM Tirta Barito
+Kalimantan Tengah,Kab. Barito Utara,PDAM Kabupaten Barito Utara
+Kalimantan Tengah,Kab. Katingan,PDAM Kabupaten Katingan
+Kalimantan Tengah,Kab. Seruyan,PERUMDAM Tirta Seruyan
+Kalimantan Tengah,Kab. Sukamara,PERUMDAM Tirta Sukma
+Kalimantan Tengah,Kab. Lamandau,PERUMDAM Tirta Lamandau
+Kalimantan Tengah,Kab. Gunung Mas,PDAM Kabupaten Gunung Mas
+Kalimantan Tengah,Kab. Pulang Pisau,PERUMDAM Danum Barasih
+Kalimantan Tengah,Kab. Murung Raya,PERUMDA Danum Pomolum
+Kalimantan Tengah,Kab. Barito Timur,PERUMDAM Tirta Janang
+Kalimantan Selatan,Kab. Tanah Laut,PT. Air Minum Berkah Banua (PERSERODA)
+Kalimantan Selatan,Kab. Kotabaru,PDAM Kotabaru
+Kalimantan Selatan,Kab. Banjar,PT. Air Minum Intan Banjar (PERSERODA)
+Kalimantan Selatan,Kab. Barito Kuala,PDAM Kabupaten Barito Kuala
+Kalimantan Selatan,Kab. Tapin,PT Bastari Maju Tapin (PERSERODA)
+Kalimantan Selatan,Kab. Hulu Sungai Selatan,PT. Tirta Amandit (PERSERODA)
+Kalimantan Selatan,Kab. Hulu Sungai Tengah,PT. Air Minum Murakata Lestari (PERSERODA)
+Kalimantan Selatan,Kab. Hulu Sungai Utara,PDAM Kabupaten Hulu Sungai Utara
+Kalimantan Selatan,Kab. Tabalong,PT. Air Minum Tabalong Bersinar (PERSERODA)
+Kalimantan Selatan,Kab. Tanah Bumbu,PT. Air Minum Bersujud (Perseroda)
+Kalimantan Selatan,Kab. Balangan,PT. Air Minum Sanggam Balangan (PERSERODA)
+Kalimantan Timur,Kab. Paser,PERUMDAM Tirta Kandilo
+Kalimantan Timur,Kab. Kutai Kartanegara,PERUMDA Tirta Mahakam
+Kalimantan Timur,Kab. Berau,PERUMDAM Batiwakkal
+Kalimantan Timur,Kab. Kutai Barat,PERUMDAM Tirta Sendawar
+Kalimantan Timur,Kab. Kutai Timur,PERUMDAM Tirta Tuah Benua
+Kalimantan Timur,Kab. Penajam Paser Utara,PERUMDAM Danum Taka
+Kalimantan Timur,Kab. Mahakam Ulu,
+Kalimantan Utara,Kab. Bulungan,PERUMDAM Danum Benuanta
+Kalimantan Utara,Kab. Malinau,PERUMDAM Apa’ Mening
+Kalimantan Utara,Kab. Nunukan,PERUMDAM Tirta Taka
+Kalimantan Utara,Kab. Tana Tidung,PERUMDAM Tirta Sungoi Sesayap
+Sulawesi Utara,Kab. Bolaang Mongondow,PDAM Kabupaten Bolaang Mongondow
+Sulawesi Utara,Kab. Minahasa,PDAM Kabupaten Minahasa
+Sulawesi Utara,Kab. Kepulauan Sangihe,PUDAM Ake’u Banua
+Sulawesi Utara,Kab. Kepulauan Talaud,PDAM Kabupaten Kepulauan Talaud
+Sulawesi Utara,Kab. Minahasa Selatan,PDAM Kabupaten Minahasa Selatan
+Sulawesi Utara,Kab. Minahasa Utara,PDAM Kabupaten Minahasa Utara
+Sulawesi Utara,Kab. Minahasa Tenggara,PDAM Kabupaten Minahasa Tenggara
+Sulawesi Utara,Kab. Bolaang Mongondow Utara,Dinas PUPR Kab. Bolaang Mongondow Utara
+Sulawesi Utara,Kab. Kepulauan Siau Tagulandang Biaro,PDAM Kabupaten Kepulauan Siau Tagulandang Biaro
+Sulawesi Utara,Kab. Bolaang Mongondow Timur,UPTD SPAM Kab. Bolaang Mongondow Timur
+Sulawesi Utara,Kab. Bolaang Mongondow Selatan,UPTD Air Minum Kab. Bolaang Mongondow Selatan
+Sulawesi Tengah,Kab. Banggai,PERUMDAM Kabupaten Banggai
+Sulawesi Tengah,Kab. Poso,Perumda Air Minum Uemalino
+Sulawesi Tengah,Kab. Donggala,PERUMDAM Uwe Lino
+Sulawesi Tengah,Kab. Toli Toli,PDAM Ogo Malane
+Sulawesi Tengah,Kab. Buol,PERUMDAM Motanang
+Sulawesi Tengah,Kab. Morowali,PDAM Kabupaten Morowali
+Sulawesi Tengah,Kab. Banggai Kepulauan,PDAM Paisu Molino Kepulauan
+Sulawesi Tengah,Kab. Parigi Moutong,Dinas Pekerjaan Umum Penataan Ruang dan Pertanahan Kab. Parigi Moutong
+Sulawesi Tengah,Kab. Tojo Una Una,PDAM Ue’ Tanah
+Sulawesi Tengah,Kab. Sigi,UPTD/SPAM Kab. Sigi
+Sulawesi Tengah,Kab. Banggai Laut,PERUMDAM Paisu Moute
+Sulawesi Tengah,Kab. Morowali Utara,UPTD SPAM Kab. Morowali Utara
+Sulawesi Selatan,Kab. Kepulauan Selayar,PERUMDAM Tirta Tanadong
+Sulawesi Selatan,Kab. Bulukumba,PDAM Kabupaten Bulukumba
+Sulawesi Selatan,Kab. Bantaeng,PERUMDAM Tirta Eremerasa
+Sulawesi Selatan,Kab. Jeneponto,PDAM Kabupaten Jeneponto
+Sulawesi Selatan,Kab. Takalar,PERUMDAM Tirta Panrannuangku
+Sulawesi Selatan,Kab. Gowa,PERUMDAM Tirta Jeneberang
+Sulawesi Selatan,Kab. Sinjai,PERUMDAM Tirta Sinjai Bersatu
+Sulawesi Selatan,Kab. Bone,PERUMDAM Wae Manurung
+Sulawesi Selatan,Kab. Maros,PERUMDAM Tirta Bantimurung
+Sulawesi Selatan,Kab. Pangkajene Dan Kepulauan,PERUMDAM Je’ne Tagari
+Sulawesi Selatan,Kab. Barru,PERUMDAM Tirta Waesai
+Sulawesi Selatan,Kab. Soppeng,PERUMDAM Tirta Ompo
+Sulawesi Selatan,Kab. Wajo,PERUMDAM Tirta Danau Tempe
+Sulawesi Selatan,Kab. Sidenreng Rappang,PDAM Tirta Nene Mallomo
+Sulawesi Selatan,Kab. Pinrang,PDAM Tirta Sawitto
+Sulawesi Selatan,Kab. Enrekang,PERUMDAM Tirta Massenrempulu
+Sulawesi Selatan,Kab. Luwu,PERUMDAM Tirta Latimojong
+Sulawesi Selatan,Kab. Tana Toraja,PERUMDAM Tirta Buisun
+Sulawesi Selatan,Kab. Luwu Utara,PERUMDA Tirta Bukae
+Sulawesi Selatan,Kab. Luwu Timur,PERUMDAM Waemami
+Sulawesi Selatan,Kab. Toraja Utara,PDAM Kabupaten Toraja Utara
+Sulawesi Tenggara,Kab. Kolaka,PERUMDAM Tirta Sorume
+Sulawesi Tenggara,Kab. Konawe,PDAM Kabupaten Konawe
+Sulawesi Tenggara,Kab. Muna,PERUMDAM Tirta Sugi Laende
+Sulawesi Tenggara,Kab. Buton,PERUMDAM Tirta Takawa
+Sulawesi Tenggara,Kab. Konawe Selatan,PERUMDAM Mata Iwoi
+Sulawesi Tenggara,Kab. Bombana,PERUMDAM Tirta Moico
+Sulawesi Tenggara,Kab. Wakatobi,PERUMDAM Tirta Wakatobi
+Sulawesi Tenggara,Kab. Kolaka Utara,PERUMDAM Tirta Tampanama
+Sulawesi Tenggara,Kab. Konawe Utara,Dinas PUPR Kab. Konawe Utara
+Sulawesi Tenggara,Kab. Buton Utara,UPTD SPAM Dinas PUPR Kab. Buton Utara
+Sulawesi Tenggara,Kab. Kolaka Timur,PERUMDAM Tirta Simbune
+Sulawesi Tenggara,Kab. Konawe Kepulauan,
+Sulawesi Tenggara,Kab. Muna Barat,
+Sulawesi Tenggara,Kab. Buton Tengah,PERUMDAM Oeno Lia
+Sulawesi Tenggara,Kab. Buton Selatan,PERUMDAM Tirta Lamaindo
+Gorontalo,Kab. Gorontalo,PERUMDAM Tirta Limutu
+Gorontalo,Kab. Boalemo,PERUMDAM Tirta Boalemo
+Gorontalo,Kab. Bone Bolango,PERUMDAM Tirta Bolango
+Gorontalo,Kab. Pahuwato,PERUMDAM Tirta Moolango
+Gorontalo,Kab. Gorontalo Utara,PERUMDAM Tirta Gerbang Emas
+Sulawesi Barat,Kab. Mamuju Utara,
+Sulawesi Barat,Kab. Mamuju,PDAM Tirta Manakarra
+Sulawesi Barat,Kab. Mamasa,PDAM Kabupaten Mamasa
+Sulawesi Barat,Kab. Polewali Mandar,PERUMDAM Wai Tipalayo
+Sulawesi Barat,Kab. Majene,PERUMDAM Tirta Mandar
+Sulawesi Barat,Kab. Mamuju Tengah,UPTD Pengelolaan Air Bersih Kab. Mamuju Tengah
+Maluku,Kab. Maluku Tengah,PERUMDAM Tirta Nusa Ina
+Maluku,Kab. Maluku Tenggara,PERUMDAM Tirta Evav Sejahtera
+Maluku,Kab. Maluku Tenggara Barat,PDAM Kabupaten Maluku Tenggara Barat
+Maluku,Kab. Buru,PERUMDAM Azwa Bupolo
+Maluku,Kab. Seram Bagian Timur,
+Maluku,Kab. Seram Bagian Barat,Dinas Pekerjaan Umum dan Penataan Ruang Kab. Seram Bagian Barat
+Maluku,Kab. Kepulauan Aru,PDAM Gwar Gwamar
+Maluku,Kab. Maluku Barat Daya,PERUMDAM Tirta Kalwedo
+Maluku,Kab. Buru Selatan,PDAM Kab. Buru Selatan
+Maluku Utara,Kab. Halmahera Barat,PDAM Kabupaten Halmahera Barat
+Maluku Utara,Kab. Halmahera Tengah,PERUMDAM Kabupaten Halmahera Tengah
+Maluku Utara,Kab. Halmahera Utara,PDAM Kabupaten Halmahera Utara
+Maluku Utara,Kab. Halmahera Selatan,PDAM Kabupaten Halmahera Selatan
+Maluku Utara,Kab. Kepulauan Sula,PDAM Kabupaten Kepulauan Sula
+Maluku Utara,Kab. Halmahera Timur,PDAM Kab. Halmahera Timur
+Maluku Utara,Kab. Pulau Morotai,PDAM Kabupaten Pulau Morotai
+Maluku Utara,Kab. Pulau Taliabu,PDAM Tirta Dharma
+Papua,Kab. Jayapura,PT Air Minum Jayapura Robongholo Nanwani (Perseroda)
+Papua,Kab. Kepulauan Yapen,PERUMDAM Kab. Kepulauan Yapen
+Papua,Kab. Biak Numfor,PDAM Biak Numfor
+Papua,Kab. Sarmi,
+Papua,Kab. Keerom,UPTD SPAM Kab. Keerom
+Papua,Kab. Waropen,
+Papua,Kab. Supiori,
+Papua,Kab. Mamberamo Raya,
+Papua Barat,Kab. Manokwari,PERUMDAM Minyei Arfak
+Papua Barat,Kab. Fak Fak,PERUMDAM Tirta Pala
+Papua Barat,Kab. Teluk Bintuni,
+Papua Barat,Kab. Teluk Wondama,Dinas PUPR
+Papua Barat,Kab. Kaimana,UPTD Kab. Kaimana
+Papua Barat,Kab. Manokwari Selatan,
+Papua Barat,Kab. Pegunungan Arfak,
+Papua Selatan,Kab. Merauke,PERUMDAM Jereukom
+Papua Selatan,Kab. Boven Digoel,
+Papua Selatan,Kab. Mappi,
+Papua Selatan,Kab. Asmat,UPTD SPAM Kab. Asmat
+Papua Tengah,Kab. Nabire,PDAM Tirta Adrian
+Papua Tengah,Kab. Puncak Jaya,
+Papua Tengah,Kab. Paniai,
+Papua Tengah,Kab. Mimika,UPTD SPAM Kab. Mimika
+Papua Tengah,Kab. Puncak,
+Papua Tengah,Kab. Dogiyai,
+Papua Tengah,Kab. Intan Jaya,UPTD Air Minum Dinas PUPR Kab. Intan Jaya
+Papua Tengah,Kab. Deiyai,
+Papua Pegunungan,Kab. Jayawijaya,
+Papua Pegunungan,Kab. Pegunungan Bintang,UPTD Air Minum Dinas PUPR Kab. Pegunungan Bintang
+Papua Pegunungan,Kab. Yahukimo,
+Papua Pegunungan,Kab. Tolikara,
+Papua Pegunungan,Kab. Mamberamo Tengah,
+Papua Pegunungan,Kab. Yalimo,
+Papua Pegunungan,Kab. Lanny Jaya,
+Papua Pegunungan,Kab. Nduga,
+Papua Barat Daya,Kab. Sorong,UPTD Air Minum Kab. Sorong
+Papua Barat Daya,Kab. Sorong Selatan,
+Papua Barat Daya,Kab. Raja Ampat,
+Papua Barat Daya,Kab. Tambrauw,
+Papua Barat Daya,Kab. Maybrat,
