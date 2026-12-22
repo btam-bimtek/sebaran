@@ -21,8 +21,12 @@ Tanpa Python: CSV juga bisa diedit langsung. Kolomnya `provinsi, nama_daerah, ta
 
 ## Lapisan status kesehatan PDAM
 
-Pilih "Status kesehatan PDAM" pada "Warnai peta menurut", atau tekan tombol "Tampilkan PDAM sakit/kurang sehat yang belum atau jarang ikut".
-Tombol itu menyaring daftar (0–25% tahun terpilih), mengurutkannya dari nilai kinerja terendah, dan menyorot daerahnya di peta.
+Pilih "Status kesehatan PDAM" pada "Warnai peta menurut" untuk mewarnai peta menurut status.
+
+Filter provinsi, keikutsertaan, dan status PDAM bisa dikombinasikan, apa pun pilihan warnanya. Bawaannya "Semua".
+Contoh: "Belum pernah ikut" + "Sakit" menampilkan daerah dengan PDAM sakit yang tidak ikut pada tahun terpilih.
+Peta (daerah di luar filter diredupkan), ringkasan angka, daftar, dan unduhan CSV mengikuti filter yang sama.
+Klik judul kolom "Status PDAM" untuk mengurutkan dari nilai kinerja terendah.
 
 - Sumber: Buku Kinerja BUMD Air Minum 2024 (Kementerian PU), evaluasi BPKP tahun buku 2023, 394 BUMD. Karena satu BUMD bisa melayani beberapa daerah, hasilnya 402 daerah berstatus.
 - `data/status_pdam.csv`: `provinsi, nama_daerah, nama_bumd, tahun_buku, kategori, nilai`. Data keuangan di sumber sengaja tidak disalin.

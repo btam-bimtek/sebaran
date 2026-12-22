@@ -33,10 +33,11 @@ h2 { font-size: 15px; margin: 0; }
 
 .filters { margin: 8px 24px; padding: 12px 16px; background: var(--surface-1); border: 1px solid var(--border); border-radius: 8px; display: grid; gap: 10px; }
 .filter-group { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
-.filter-row { display: flex; flex-wrap: wrap; gap: 24px; }
+.filter-row { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 24px; }
+.filter-row select { max-width: 100%; }
 .label { font-weight: 600; color: var(--text-secondary); font-size: 12px; text-transform: uppercase; letter-spacing: .03em; margin-right: 4px; }
-.quick button, .side-tools button { border: 1px solid var(--border); background: var(--surface-1); border-radius: 6px; padding: 5px 10px; cursor: pointer; font: inherit; }
-.quick button:hover, .side-tools button:hover { border-color: var(--accent); color: var(--accent); }
+.quick button, .side-tools button, #reset { border: 1px solid var(--border); background: var(--surface-1); border-radius: 6px; padding: 5px 10px; cursor: pointer; font: inherit; }
+.quick button:hover, .side-tools button:hover, #reset:hover { border-color: var(--accent); color: var(--accent); }
 .quick button.active { background: var(--accent); border-color: var(--accent); color: #fff; }
 .years { display: flex; flex-wrap: wrap; gap: 4px; width: 100%; }
 .years label { display: inline-flex; align-items: center; gap: 3px; padding: 3px 7px; border: 1px solid var(--border); border-radius: 14px; cursor: pointer; font-size: 12px; user-select: none; }
@@ -45,20 +46,19 @@ h2 { font-size: 15px; margin: 0; }
 .years input { margin: 0; }
 select, input[type=search] { font: inherit; padding: 5px 8px; border: 1px solid var(--border); border-radius: 6px; background: var(--surface-1); }
 .seg { display: inline-flex; flex-wrap: wrap; gap: 6px 12px; }
-.prio { border: 1px solid var(--s-sakit); background: var(--s-sakit); color: #fff; border-radius: 6px; padding: 6px 12px; cursor: pointer; font: inherit; }
-.prio:hover { filter: brightness(1.15); }
 .st { white-space: nowrap; }
 .st .sw { margin-right: 5px; vertical-align: -1px; }
 .warn { margin: 0; padding: 8px 12px; background: var(--warn-bg); border-left: 4px solid var(--warn-border); border-radius: 4px; }
 
 .tiles { margin: 8px 24px; display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 8px; }
 .tile { background: var(--surface-1); border: 1px solid var(--border); border-radius: 8px; padding: 10px 14px; cursor: pointer; text-align: left; font: inherit; color: inherit; }
+.tile.on { border-color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent); }
 .tile:hover { border-color: var(--accent); }
 .tile .v { font-size: 26px; font-weight: 700; font-variant-numeric: tabular-nums; }
 .tile .k { color: var(--text-secondary); font-size: 12px; display: flex; align-items: center; gap: 6px; }
 .sw { display: inline-block; width: 12px; height: 12px; border-radius: 3px; flex: none; box-shadow: inset 0 0 0 1px rgba(0,0,0,.18); }
 
-.layout { margin: 8px 24px; display: grid; grid-template-columns: minmax(0, 1fr) 560px; gap: 8px; }
+.layout { margin: 8px 24px; display: grid; grid-template-columns: minmax(0, 1fr) 590px; gap: 8px; }
 .map-wrap { position: relative; background: var(--surface-1); border: 1px solid var(--border); border-radius: 8px; overflow: hidden; }
 #map { height: 600px; background: #c9d8e4; }
 .legend { position: absolute; left: 10px; bottom: 10px; z-index: 500; background: rgba(255,255,255,.95); border: 1px solid var(--border); border-radius: 6px; padding: 8px 10px; font-size: 12px; }
@@ -71,7 +71,7 @@ select, input[type=search] { font: inherit; padding: 5px 8px; border: 1px solid 
 .side-tools input { flex: 1; min-width: 100px; }
 .tbl-scroll { overflow: auto; flex: 1; }
 table { width: 100%; border-collapse: collapse; font-size: 12.5px; }
-th, td { padding: 5px 6px; border-bottom: 1px solid #eee; text-align: left; }
+th, td { padding: 5px; border-bottom: 1px solid #eee; text-align: left; }
 th { position: sticky; top: 0; background: var(--surface-1); cursor: pointer; font-size: 12px; color: var(--text-secondary); white-space: nowrap; }
 th.sorted::after { content: " ▾"; }
 th.sorted.asc::after { content: " ▴"; }

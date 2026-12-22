@@ -22,7 +22,7 @@
   const fmt = new Intl.NumberFormat('id-ID');
   const pct = (x) => `${Math.round(x * 100)}%`;
 
-  const state = { years: new Set(), prov: '', mode: 'freq', cat: '0', status: '', hl: false, q: '', sortK: 'nama', sortAsc: true };
+  const state = { years: new Set(), prov: '', mode: 'freq', cat: 'all', status: '', q: '', sortK: 'nama', sortAsc: true };
   let features = [], byName = new Map(), instansi = new Map(), statusPdam = new Map(), nonKK = [], allYears = [], minYear, maxYear, layer, map, stats = new Map();
 
   const $ = (s) => document.querySelector(s);
@@ -124,19 +124,14 @@
     });
     $('#prov').addEventListener('change', (e) => { state.prov = e.target.value; update(); zoomProv(); });
     document.querySelectorAll('input[name=mode]').forEach((r) => r.addEventListener('change', (e) => { state.mode = e.target.value; update(); }));
-    $('#cat').addEventListener('change', (e) => { state.cat = e.target.value; refreshList(); });
-    $('#status').addEventListener('change', (e) => { state.status = e.target.value; refreshList(); });
-    $('#hl').addEventListener('change', (e) => { state.hl = e.target.checked; paint(); });
-    $('#prio').addEventListener('click', () => {
-      showList('buruk', 'low');
-      state.mode = 'status'; document.querySelector('input[name=mode][value=status]').checked = true;
-      state.hl = true; $('#hl').checked = true;
+    $('#cat').addEventListener('change', (e) => setFilter({ cat: e.target.value }));
+    $('#status').addEventListener('change', (e) => setFilter({ status: e.target.value }));
+    $('#reset').addEventListener('click', () => {
+      state.prov = ''; $('#prov').value = '';
       state.q = ''; $('#q').value = '';
-      state.sortK = 'nilai'; state.sortAsc = true;
-      map.closePopup();
-      update(); zoomProv();
+      setFilter({ cat: 'all', status: '' }); zoomProv();
     });
-    $('#q').addEventListener('input', (e) => { state.q = norm(e.target.value); refreshList(); });
+    $('#q').addEventListener('input', (e) => { state.q = norm(e.target.value); refresh(); });
     $('#dl').addEventListener('click', downloadCsv);
     document.querySelectorAll('#tbl th').forEach((th) => th.addEventListener('click', () => {
       const k = th.dataset.k;
@@ -211,30 +206,29 @@
 
   function inProv(s) { return !state.prov || s.prov === state.prov; }
 
-  // Daerah yang ada di daftar (tabel) menurut filter provinsi, frekuensi, status, dan pencarian
-  function inList(s) {
-    if (!inProv(s)) return false;
-    if (state.cat === 'low' ? s.cat > 1 : state.cat !== 'all' && s.cat !== +state.cat) return false;
-    if (state.status === 'buruk' ? !['SAKIT', 'KURANG SEHAT'].includes(s.status) : state.status && s.status !== state.status) return false;
-    return !state.q || norm(s.nama).includes(state.q) || norm(s.prov).includes(state.q);
+  // Filter yang sama dipakai peta, ringkasan, daftar, dan unduhan
+  function matchCat(s) { return state.cat === 'all' || (state.cat === 'low' ? s.cat <= 1 : s.cat === +state.cat); }
+  function matchStatus(s) { return !state.status || (state.status === 'buruk' ? ['SAKIT', 'KURANG SEHAT'].includes(s.status) : s.status === state.status); }
+  function matchQ(s) { return !state.q || norm(s.nama).includes(state.q) || norm(s.prov).includes(state.q); }
+  function inFilter(s) { return inProv(s) && matchCat(s) && matchStatus(s) && matchQ(s); }
+  function setFilter(f) {
+    Object.assign(state, f);
+    $('#cat').value = state.cat; $('#status').value = state.status;
+    refresh();
   }
-  function showList(status, cat) {
-    state.status = status; $('#status').value = status;
-    state.cat = cat; $('#cat').value = cat;
-  }
-  function refreshList() { renderTable(); paint(); }
+  function refresh() { paint(); renderTiles(); renderTable(); }
 
   function paint() {
     layer.eachLayer((l) => {
       const s = stats.get(l.feature.properties.nama);
-      l.setStyle({ fillColor: colorFor(s), fillOpacity: (state.hl ? inList(s) : inProv(s)) ? 0.9 : 0.15 });
+      l.setStyle({ fillColor: colorFor(s), fillOpacity: inFilter(s) ? 0.9 : 0.15 });
     });
   }
 
   function update() {
     compute();
-    paint();
-    renderWarn(); renderTiles(); renderLegend(); renderTable(); renderNonKK();
+    refresh();
+    renderWarn(); renderLegend(); renderNonKK();
   }
 
   function zoomProv() {
@@ -251,31 +245,33 @@
       'Daerah yang tampil "belum pernah ikut" bisa saja sebenarnya pernah ikut pada tahun-tahun tersebut.';
   }
 
+  // Tiap kotak menghitung menurut filter lain yang aktif, sehingga kategori di luar pilihan tetap bisa dibandingkan
   function renderStatusTiles() {
     const c = {}; let n = 0;
-    for (const k in STATUS) c[k] = { n: 0, low: 0 };
-    for (const s of stats.values()) if (inProv(s)) { n++; c[s.status].n++; if (s.cat <= 1) c[s.status].low++; }
+    for (const k in STATUS) c[k] = 0;
+    for (const s of stats.values()) if (inProv(s) && matchCat(s) && matchQ(s)) { n++; c[s.status]++; }
     $('#tiles').innerHTML = Object.keys(STATUS).map((k) =>
-      `<button type="button" class="tile" data-status="${k}"><div class="k"><span class="sw" style="background-color:${STATUS[k].color}"></span>${STATUS[k].label}</div>` +
-      `<div class="v">${fmt.format(c[k].n)}</div><div class="k">dari ${fmt.format(n)} daerah; ${fmt.format(c[k].low)} belum/jarang ikut</div></button>`).join('');
-    document.querySelectorAll('.tile[data-status]').forEach((t) => t.addEventListener('click', () => {
-      showList(t.dataset.status, 'all'); refreshList();
-    }));
+      `<button type="button" class="tile${state.status === k ? ' on' : ''}" data-status="${k}"><div class="k"><span class="sw" style="background-color:${STATUS[k].color}"></span>${STATUS[k].label}</div>` +
+      `<div class="v">${fmt.format(c[k])}</div><div class="k">dari ${fmt.format(n)} daerah</div></button>`).join('');
+    document.querySelectorAll('.tile[data-status]').forEach((t) => t.addEventListener('click', () =>
+      setFilter({ status: state.status === t.dataset.status ? '' : t.dataset.status })));
   }
 
   function renderTiles() {
     if (state.mode === 'status') { renderStatusTiles(); return; }
     const c = [0, 0, 0, 0, 0, 0]; let tot = 0, n = 0;
-    for (const s of stats.values()) if (inProv(s)) { c[s.cat]++; tot += s.peserta; n++; }
+    for (const s of stats.values()) {
+      if (inProv(s) && matchStatus(s) && matchQ(s)) { c[s.cat]++; n++; }
+      if (inFilter(s)) tot += s.peserta;
+    }
     const ys = [...state.years].sort();
     const per = ys.length ? (ys.length === 1 ? ys[0] : `${ys[0]}–${ys[ys.length - 1]}${ys.length !== ys[ys.length - 1] - ys[0] + 1 ? ' (sebagian)' : ''}`) : '-';
     $('#tiles').innerHTML = CAT_ORDER.map((i) => [c[i], i]).map(([v, i]) =>
-      `<button type="button" class="tile" data-cat="${i}"><div class="k"><span class="sw" style="background-color:${FREQ_COLORS[i]}"></span>${FREQ_LABELS[i]}</div>` +
+      `<button type="button" class="tile${state.cat === String(i) ? ' on' : ''}" data-cat="${i}"><div class="k"><span class="sw" style="background-color:${FREQ_COLORS[i]}"></span>${FREQ_LABELS[i]}</div>` +
       `<div class="v">${fmt.format(v)}</div><div class="k">dari ${fmt.format(n)} daerah</div></button>`).join('') +
       `<div class="tile"><div class="k">Total peserta kab/kota</div><div class="v">${fmt.format(tot)}</div><div class="k">Tahun: ${per}</div></div>`;
-    document.querySelectorAll('.tile[data-cat]').forEach((t) => t.addEventListener('click', () => {
-      showList('', t.dataset.cat); refreshList();
-    }));
+    document.querySelectorAll('.tile[data-cat]').forEach((t) => t.addEventListener('click', () =>
+      setFilter({ cat: state.cat === t.dataset.cat ? 'all' : t.dataset.cat })));
   }
 
   function renderLegend() {
@@ -294,7 +290,7 @@
   }
 
   function tableRows() {
-    const r = [...stats.values()].filter(inList);
+    const r = [...stats.values()].filter(inFilter);
     const k = state.sortK, d = state.sortAsc ? 1 : -1;
     const val = (s) => (k === 'last' ? (s.lastEver || 0) : s[k]);
     r.sort((a, b) => {
@@ -307,9 +303,10 @@
 
   function renderTable() {
     const r = tableRows();
-    const label = state.cat === 'all' ? 'Semua daerah' : state.cat === 'low' ? 'Belum pernah atau jarang ikut' : FREQ_LABELS[+state.cat];
-    const stLabel = !state.status ? '' : `PDAM ${(state.status === 'buruk' ? 'Sakit atau kurang sehat' : STATUS[state.status].label).toLowerCase()}: `;
-    $('#tbl-title').textContent = `${stLabel}${label} (${fmt.format(r.length)})`;
+    const parts = [];
+    if (state.cat !== 'all') parts.push(state.cat === 'low' ? 'Belum pernah atau jarang ikut' : FREQ_LABELS[+state.cat]);
+    if (state.status) parts.push(`PDAM ${(state.status === 'buruk' ? 'Sakit atau kurang sehat' : STATUS[state.status].label).toLowerCase()}`);
+    $('#tbl-title').textContent = `${parts.join(' · ') || 'Semua daerah'} (${fmt.format(r.length)})`;
     document.querySelectorAll('#tbl th').forEach((th) => {
       th.classList.toggle('sorted', th.dataset.k === state.sortK);
       th.classList.toggle('asc', th.dataset.k === state.sortK && state.sortAsc);
@@ -345,7 +342,7 @@
     const blob = new Blob(['\ufeff' + lines.join('\r\n')], { type: 'text/csv;charset=utf-8' });
     const a = document.createElement('a');
     a.href = URL.createObjectURL(blob);
-    a.download = `bimtek_${state.cat === 'all' ? 'semua' : state.cat === 'low' ? 'belum-jarang' : 'kategori' + state.cat}${state.status ? '_pdam-' + state.status.toLowerCase().replace(' ', '-') : ''}_${ys[0] || ''}-${ys[ys.length - 1] || ''}.csv`;
+    a.download = `bimtek_${state.cat === 'all' ? 'semua' : state.cat === 'low' ? 'belum-jarang' : 'kategori' + state.cat}${state.status ? '_pdam-' + ({ buruk: 'sakit-kurang-sehat', none: 'tidak-dinilai' }[state.status] || state.status.toLowerCase().replace(' ', '-')) : ''}_${ys[0] || ''}-${ys[ys.length - 1] || ''}.csv`;
     a.click(); URL.revokeObjectURL(a.href);
   }
 
