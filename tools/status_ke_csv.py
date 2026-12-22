@@ -15,8 +15,9 @@ KATEGORI = {'SEHAT', 'KURANG SEHAT', 'SAKIT'}
 # BUMD yang namanya tidak langsung menunjuk satu kabupaten/kota, atau yang ejaannya berbeda.
 # Kunci: potongan nama BUMD di sumber. Nilai: nama_daerah di data/daftar_daerah.csv.
 KHUSUS = {
+    # Milik pemerintah provinsi; dipetakan ke daerah yang dilayani.
     'Tirtanadi Provinsi Sumatera Utara': ['Kota Medan'],
-    'Tirta Kepri Provinsi Kepulauan Riau': ['Kota Tanjung Pinang'],
+    'Tirta Kepri Provinsi Kepulauan Riau': ['Kota Tanjung Pinang', 'Kab. Bintan'],
     'PAM JAYA': ['Kota Jakarta Pusat', 'Kota Jakarta Utara', 'Kota Jakarta Barat',
                  'Kota Jakarta Selatan', 'Kota Jakarta Timur', 'Kab. Kepulauan Seribu'],
     'Tirta Asasta Kota Depok': ['Kota Depok'],

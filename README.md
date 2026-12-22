@@ -28,9 +28,9 @@ Contoh: "Belum pernah ikut" + "Sakit" menampilkan daerah dengan PDAM sakit yang 
 Peta (daerah di luar filter diredupkan), ringkasan angka, daftar, dan unduhan CSV mengikuti filter yang sama.
 Klik judul kolom "Status PDAM" untuk mengurutkan dari nilai kinerja terendah.
 
-- Sumber: Buku Kinerja BUMD Air Minum 2024 (Kementerian PU), evaluasi BPKP tahun buku 2023, 394 BUMD. Karena satu BUMD bisa melayani beberapa daerah, hasilnya 402 daerah berstatus.
+- Sumber: Buku Kinerja BUMD Air Minum 2024 (Kementerian PU), evaluasi BPKP tahun buku 2023, 394 BUMD. Karena satu BUMD bisa melayani beberapa daerah, hasilnya 403 daerah berstatus.
 - `data/status_pdam.csv`: `provinsi, nama_daerah, nama_bumd, tahun_buku, kategori, nilai`. Data keuangan di sumber sengaja tidak disalin.
-- BUMD lintas daerah dan ejaan yang berbeda dipetakan lewat `KHUSUS` di `tools/status_ke_csv.py`. PERUMDA Tirtanadi dipetakan ke Kota Medan dan PERUMDA Tirta Kepri ke Kota Tanjung Pinang.
+- BUMD lintas daerah dan ejaan yang berbeda dipetakan lewat `KHUSUS` di `tools/status_ke_csv.py`. BUMD milik provinsi dipetakan ke daerah yang dilayani: PERUMDA Tirtanadi ke Kota Medan, PERUMDA Tirta Kepri ke Kota Tanjung Pinang dan Kab. Bintan.
 - Daerah "tidak dinilai" berarti statusnya tidak diketahui, bukan sehat.
 
 ## Catatan data
