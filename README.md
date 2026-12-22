@@ -23,7 +23,7 @@ Tanpa Python: CSV juga bisa diedit langsung. Kolomnya `provinsi, nama_daerah, ta
 
 Pilih "Status kesehatan PDAM" pada "Warnai peta menurut" untuk mewarnai peta menurut status.
 
-Filter provinsi, keikutsertaan, dan status PDAM bisa dikombinasikan, apa pun pilihan warnanya. Bawaannya "Semua".
+Filter provinsi, keikutsertaan, status PDAM, skor kinerja PDAM, dan rata-rata peserta per tahun bisa dikombinasikan, apa pun pilihan warnanya. Bawaannya "Semua".
 Contoh: "Belum pernah ikut" + "Sakit" menampilkan daerah dengan PDAM sakit yang tidak ikut pada tahun terpilih.
 Peta (daerah di luar filter diredupkan), ringkasan angka, daftar, dan unduhan CSV mengikuti filter yang sama.
 Klik judul kolom "Status PDAM" untuk mengurutkan dari nilai kinerja terendah.
@@ -36,6 +36,8 @@ Klik judul kolom "Status PDAM" untuk mengurutkan dari nilai kinerja terendah.
 ## Catatan data
 
 - "Seberapa sering ikut" = persentase tahun ikut dari tahun yang dipilih. Satu tahun dihitung satu kali walau ada beberapa angkatan.
+- "Rata-rata peserta per tahun" = total peserta dibagi jumlah tahun **terpilih** (bukan tahun ikut), dibulatkan satu desimal. Tahun tanpa peserta dihitung nol.
+- Filter skor kinerja memakai kolom `nilai` di `data/status_pdam.csv`; batas penggeser mengikuti data. Daerah tanpa skor tampil pada rentang penuh dan dikeluarkan dari hasil begitu rentang dipersempit.
 - Peserta tanpa daerah asal di rekap tidak dapat dipetakan.
 - Berkas ini publik di GitHub Pages: hanya angka agregat per daerah. Jangan menaruh nama peserta, NIP, atau email.
 - Batas wilayah: Alf-Anas/batas-administrasi-indonesia (pembaruan Juni 2023), disederhanakan. Pustaka: Leaflet, topojson-client, PapaParse (folder `vendor/`).
