@@ -57,6 +57,24 @@
         <option value="none">Tidak dinilai</option>
       </select>
     </label>
+  </div>
+  <div class="filter-row">
+    <div class="filter-group rentang" role="group" aria-labelledby="skor-label" aria-describedby="skor-hint">
+      <span class="label" id="skor-label">Skor kinerja PDAM</span>
+      <div class="range" id="skor">
+        <input type="range" id="skor-min" min="0" max="5" step="0.1" value="0" aria-label="Skor terendah">
+        <input type="range" id="skor-max" min="0" max="5" step="0.1" value="5" aria-label="Skor tertinggi">
+      </div>
+      <output id="skor-val" for="skor-min skor-max"></output>
+      <span class="hint" id="skor-hint"></span>
+    </div>
+    <div class="filter-group rentang" role="group" aria-labelledby="rata-label" aria-describedby="rata-hint">
+      <span class="label" id="rata-label">Rata-rata peserta per tahun</span>
+      <input type="number" id="rata-min" min="0" step="0.1" placeholder="min" aria-label="Rata-rata terendah">
+      <span>sampai</span>
+      <input type="number" id="rata-max" min="0" step="0.1" placeholder="maks" aria-label="Rata-rata tertinggi">
+      <span class="hint" id="rata-hint"></span>
+    </div>
     <button type="button" id="reset">Atur ulang filter</button>
   </div>
   <div class="filter-row">
@@ -92,7 +110,7 @@
         <thead><tr>
           <th data-k="nama">Daerah</th><th data-k="prov">Provinsi</th>
           <th data-k="nilai" title="Kategori dan total nilai kinerja PDAM. Makin rendah nilainya, makin buruk kinerjanya">Status PDAM</th>
-          <th data-k="freq" class="num" title="Jumlah tahun ikut">Thn ikut</th><th data-k="share" class="num" title="Persentase tahun ikut dari tahun terpilih">% thn</th><th data-k="peserta" class="num">Peserta</th>
+          <th data-k="freq" class="num" title="Jumlah tahun ikut">Thn ikut</th><th data-k="share" class="num" title="Persentase tahun ikut dari tahun terpilih">% thn</th><th data-k="peserta" class="num">Peserta</th><th data-k="rata" class="num" title="Rata-rata peserta per tahun = total peserta dibagi jumlah tahun terpilih">Rata-rata</th>
           <th data-k="last" class="num" title="Tahun terakhir ikut, dari seluruh data">Terakhir</th>
         </tr></thead>
         <tbody></tbody>
@@ -104,12 +122,14 @@
 <footer class="notes">
   <h2>Cara membaca</h2>
   <ul>
-    <li><b>Filter</b> provinsi, keikutsertaan, dan status PDAM bisa dikombinasikan, misalnya "Belum pernah ikut" dengan "Sakit". Peta (daerah di luar filter diredupkan), ringkasan angka, daftar, dan unduhan CSV mengikuti filter yang sama.</li>
+    <li><b>Filter</b> provinsi, keikutsertaan, status PDAM, skor kinerja, dan rata-rata peserta per tahun bisa dikombinasikan, misalnya "Belum pernah ikut" dengan "Sakit". Peta (daerah di luar filter diredupkan), ringkasan angka, daftar, dan unduhan CSV mengikuti filter yang sama.</li>
     <li><b>Seberapa sering ikut</b> = persentase tahun ikut dari tahun yang dipilih. Contoh: ikut di 3 dari 5 tahun terpilih = 60% (sering). Ukuran ini tetap sebanding berapa pun banyaknya tahun yang dicentang.</li>
     <li><b>Tahun ikut</b> = jumlah tahun saat daerah mengirim minimal satu peserta. Dua angkatan dalam satu tahun dihitung satu tahun.</li>
     <li><b>Peserta</b> = jumlah kehadiran. Orang yang ikut dua kali tercatat dua kali.</li>
+    <li><b>Rata-rata peserta per tahun</b> = total peserta dibagi jumlah tahun <b>terpilih</b>, bukan jumlah tahun ikut, lalu dibulatkan satu desimal. Tahun saat daerah tidak ikut dihitung nol. Contoh: 10 peserta dari satu kali ikut dalam 5 tahun terpilih = 2,0 per tahun, bukan 10. Karena pembaginya sama untuk semua daerah, urutannya sama dengan urutan total peserta.</li>
     <li><b>Tidak ada instansi air minum tercatat</b> (abu-abu) = daerah yang belum pernah ikut pada tahun terpilih dan tidak memiliki instansi air minum dalam daftar. Bisa jadi wilayah itu dilayani instansi daerah lain atau instansi regional, jadi perlu dicek sebelum dicoret dari sasaran. Daerah tanpa instansi tercatat yang tetap mengirim peserta diwarnai sesuai frekuensinya.</li>
     <li><b>Status kesehatan PDAM</b> = kategori dan nilai kinerja BUMD air minum tahun buku <span id="status-year">-</span> (evaluasi BPKP, dimuat dalam Buku Kinerja BUMD Air Minum 2024, Kementerian PU). Status menggambarkan kondisi pada tahun buku itu, bukan kondisi hari ini. BUMD yang melayani beberapa daerah memberi status yang sama untuk semua daerah layanannya.</li>
+    <li><b>Filter skor kinerja PDAM</b> memakai nilai kinerja yang sama; makin rendah nilainya, makin buruk kinerjanya. Pada rentang penuh semua daerah tampil. Begitu rentang dipersempit, daerah yang tidak dinilai dikeluarkan dari hasil karena tidak memiliki skor untuk dibandingkan.</li>
     <li><b>Tidak dinilai</b> = daerah tanpa BUMD dalam evaluasi tersebut, umumnya dilayani UPTD atau dinas. Artinya statusnya tidak diketahui, bukan sehat.</li>
     <li>Peserta dari unit Pusat dan Regional tidak dipetakan karena bukan kabupaten/kota: <span id="nonkk">-</span>.</li>
     <li>Batas wilayah: data batas administrasi 514 kab/kota (pembaruan Juni 2023) dari repositori Alf-Anas/batas-administrasi-indonesia, disederhanakan untuk web.</li>

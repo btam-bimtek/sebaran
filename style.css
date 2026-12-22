@@ -45,6 +45,22 @@ h2 { font-size: 15px; margin: 0; }
 .years label.old { border-style: dashed; color: var(--text-secondary); }
 .years input { margin: 0; }
 select, input[type=search] { font: inherit; padding: 5px 8px; border: 1px solid var(--border); border-radius: 6px; background: var(--surface-1); }
+input[type=number] { font: inherit; width: 76px; padding: 5px 8px; border: 1px solid var(--border); border-radius: 6px; background: var(--surface-1); }
+.hint { color: var(--text-secondary); font-size: 12px; flex-basis: 100%; }
+.rentang { flex: 0 1 460px; align-self: flex-start; }
+#skor-val { font-variant-numeric: tabular-nums; min-width: 56px; }
+/* Dua input range bertumpuk; hanya pegangannya yang menerima klik */
+.range { position: relative; width: 220px; height: 24px; }
+.range::before { content: ""; position: absolute; left: 8px; right: 8px; top: 10px; height: 4px; border-radius: 2px;
+  background: linear-gradient(to right, var(--border) var(--lo, 0%), var(--accent) var(--lo, 0%), var(--accent) var(--hi, 100%), var(--border) var(--hi, 100%)); }
+.range input { position: absolute; inset: 0; width: 100%; height: 24px; margin: 0; background: none; appearance: none; -webkit-appearance: none; pointer-events: none; }
+.range input::-webkit-slider-runnable-track { background: none; }
+.range input::-moz-range-track { background: none; }
+.range input::-webkit-slider-thumb { -webkit-appearance: none; pointer-events: auto; width: 16px; height: 16px; border-radius: 50%; background: var(--surface-1); border: 2px solid var(--accent); cursor: pointer; }
+.range input::-moz-range-thumb { pointer-events: auto; box-sizing: border-box; width: 16px; height: 16px; border-radius: 50%; background: var(--surface-1); border: 2px solid var(--accent); cursor: pointer; }
+.range input:focus-visible { outline: none; }
+.range input:focus-visible::-webkit-slider-thumb { box-shadow: 0 0 0 3px rgba(27, 100, 190, .35); }
+.range input:focus-visible::-moz-range-thumb { box-shadow: 0 0 0 3px rgba(27, 100, 190, .35); }
 .seg { display: inline-flex; flex-wrap: wrap; gap: 6px 12px; }
 .st { white-space: nowrap; }
 .st .sw { margin-right: 5px; vertical-align: -1px; }
@@ -58,7 +74,7 @@ select, input[type=search] { font: inherit; padding: 5px 8px; border: 1px solid 
 .tile .k { color: var(--text-secondary); font-size: 12px; display: flex; align-items: center; gap: 6px; }
 .sw { display: inline-block; width: 12px; height: 12px; border-radius: 3px; flex: none; box-shadow: inset 0 0 0 1px rgba(0,0,0,.18); }
 
-.layout { margin: 8px 24px; display: grid; grid-template-columns: minmax(0, 1fr) 590px; gap: 8px; }
+.layout { margin: 8px 24px; display: grid; grid-template-columns: minmax(0, 1fr) 650px; gap: 8px; }
 .map-wrap { position: relative; background: var(--surface-1); border: 1px solid var(--border); border-radius: 8px; overflow: hidden; }
 #map { height: 600px; background: #c9d8e4; }
 .legend { position: absolute; left: 10px; bottom: 10px; z-index: 500; background: rgba(255,255,255,.95); border: 1px solid var(--border); border-radius: 6px; padding: 8px 10px; font-size: 12px; }
