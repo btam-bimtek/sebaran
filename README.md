@@ -9,13 +9,25 @@ Halaman statis (tanpa server): `index.html` membaca berkas CSV di folder `data/`
 2. Jalankan: `pip install openpyxl` lalu `python tools/pivot_ke_csv.py rekap.xlsx`.
    Skrip menimpa `data/peserta_per_daerah.csv` dan `data/peserta_non_kabkota.csv`, dan memberi tahu bila ada nama daerah yang tidak dikenal.
 3. Bila ada instansi air minum baru, edit `data/instansi_air_minum.csv` (kolom `provinsi, nama_daerah, nama_instansi`).
-4. Commit dan push. GitHub Pages memperbarui halaman dalam beberapa menit.
+4. Bila ada data kinerja BUMD tahun baru: `python tools/status_ke_csv.py kinerja_bumd_nasional.md`.
+   Skrip menimpa `data/status_pdam.csv` dan memberi tahu bila ada BUMD yang tidak cocok dengan daftar daerah.
+5. Commit dan push. GitHub Pages memperbarui halaman dalam beberapa menit.
 
 Tanpa Python: CSV juga bisa diedit langsung. Kolomnya `provinsi, nama_daerah, tahun, jumlah_peserta`, dan nama daerah harus sama persis dengan `data/instansi_air_minum.csv`.
 
 ## Pengaturan
 
 `config.js`: `tahunAwal` (data sebelum tahun ini diabaikan), `defaultTahunTerakhir` (pilihan awal), `kelasPeserta` (kelas warna mode jumlah peserta).
+
+## Lapisan status kesehatan PDAM
+
+Pilih "Status kesehatan PDAM" pada "Warnai peta menurut", atau tekan tombol "Tampilkan PDAM sakit/kurang sehat yang belum atau jarang ikut".
+Tombol itu menyaring daftar (0–25% tahun terpilih), mengurutkannya dari nilai kinerja terendah, dan menyorot daerahnya di peta.
+
+- Sumber: Buku Kinerja BUMD Air Minum 2024 (Kementerian PU), evaluasi BPKP tahun buku 2023, 394 BUMD. Karena satu BUMD bisa melayani beberapa daerah, hasilnya 402 daerah berstatus.
+- `data/status_pdam.csv`: `provinsi, nama_daerah, nama_bumd, tahun_buku, kategori, nilai`. Data keuangan di sumber sengaja tidak disalin.
+- BUMD lintas daerah dan ejaan yang berbeda dipetakan lewat `KHUSUS` di `tools/status_ke_csv.py`. PERUMDA Tirtanadi dipetakan ke Kota Medan dan PERUMDA Tirta Kepri ke Kota Tanjung Pinang.
+- Daerah "tidak dinilai" berarti statusnya tidak diketahui, bukan sehat.
 
 ## Catatan data
 

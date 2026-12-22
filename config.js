@@ -12,6 +12,7 @@ window.PETA_CONFIG = {
     peserta: 'data/peserta_per_daerah.csv',
     nonKabKota: 'data/peserta_non_kabkota.csv',
     instansi: 'data/instansi_air_minum.csv',
+    status: 'data/status_pdam.csv',
     batas: 'data/kabkota.topo.json'
   }
 };

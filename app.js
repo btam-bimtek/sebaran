@@ -7,6 +7,13 @@
   const FREQ_COLORS = [css('--f0'), css('--f1'), css('--f2'), css('--f3'), css('--f4'), css('--f-none')];
   const FREQ_LABELS = ['Belum pernah ikut', 'Jarang (1–25% tahun)', 'Kadang (26–50% tahun)', 'Sering (51–75% tahun)',
     'Hampir selalu (76–100% tahun)', 'Tidak ada instansi air minum tercatat'];
+  // Status kesehatan PDAM, dari yang terburuk; 'none' = tidak ada BUMD yang dinilai di daerah itu
+  const STATUS = {
+    SAKIT: { label: 'Sakit', color: css('--s-sakit') },
+    'KURANG SEHAT': { label: 'Kurang sehat', color: css('--s-kurang') },
+    SEHAT: { label: 'Sehat', color: css('--s-sehat') },
+    none: { label: 'Tidak dinilai', color: css('--s-none') }
+  };
   const CAT_ORDER = [0, 5, 1, 2, 3, 4];
   const NO_INST = 5;
   const rateCat = (share) => (share <= 0 ? 0 : share <= 0.25 ? 1 : share <= 0.5 ? 2 : share <= 0.75 ? 3 : 4);
@@ -15,8 +22,8 @@
   const fmt = new Intl.NumberFormat('id-ID');
   const pct = (x) => `${Math.round(x * 100)}%`;
 
-  const state = { years: new Set(), prov: '', mode: 'freq', cat: '0', q: '', sortK: 'nama', sortAsc: true };
-  let features = [], byName = new Map(), instansi = new Map(), nonKK = [], allYears = [], minYear, maxYear, layer, map, stats = new Map();
+  const state = { years: new Set(), prov: '', mode: 'freq', cat: '0', status: '', hl: false, q: '', sortK: 'nama', sortAsc: true };
+  let features = [], byName = new Map(), instansi = new Map(), statusPdam = new Map(), nonKK = [], allYears = [], minYear, maxYear, layer, map, stats = new Map();
 
   const $ = (s) => document.querySelector(s);
 
@@ -29,11 +36,12 @@
   const norm = (s) => String(s || '').trim().replace(/\s+/g, ' ').toLowerCase();
 
   async function init() {
-    const [topo, rows, non, inst] = await Promise.all([
+    const [topo, rows, non, inst, stat] = await Promise.all([
       fetch(CFG.files.batas).then((r) => r.json()),
       parseCsv(CFG.files.peserta),
       parseCsv(CFG.files.nonKabKota).catch(() => []),
-      parseCsv(CFG.files.instansi).catch(() => null)
+      parseCsv(CFG.files.instansi).catch(() => null),
+      parseCsv(CFG.files.status).catch(() => [])
     ]);
     const obj = topo.objects[Object.keys(topo.objects)[0]];
     const gj = topojson.feature(topo, obj);
@@ -60,6 +68,14 @@
         if (v && v !== '-') instansi.get(nm).push(v);
       });
     }
+    stat.forEach((r, i) => {
+      const nm = nameIdx.get(norm(r.nama_daerah)), kat = String(r.kategori || '').trim().toUpperCase();
+      const nilai = parseFloat(String(r.nilai).replace(',', '.'));
+      if (!nm) { issues.push(`status baris ${i + 2}: daerah "${r.nama_daerah}" tidak dikenal`); return; }
+      if (!['SAKIT', 'KURANG SEHAT', 'SEHAT'].includes(kat) || isNaN(nilai)) { issues.push(`status baris ${i + 2}: kategori atau nilai tidak valid`); return; }
+      statusPdam.set(nm, { kat, nilai, bumd: r.nama_bumd, tahun: r.tahun_buku });
+    });
+    $('#status-year').textContent = [...new Set([...statusPdam.values()].map((s) => s.tahun))].sort().join(', ') || '-';
     nonKK = non.map((r) => ({ unit: r.unit, tahun: parseInt(r.tahun, 10), n: parseInt(r.jumlah_peserta, 10) || 0 }))
       .filter((r) => r.tahun >= (CFG.tahunAwal || 0));
     if (issues.length) {
@@ -108,12 +124,23 @@
     });
     $('#prov').addEventListener('change', (e) => { state.prov = e.target.value; update(); zoomProv(); });
     document.querySelectorAll('input[name=mode]').forEach((r) => r.addEventListener('change', (e) => { state.mode = e.target.value; update(); }));
-    $('#cat').addEventListener('change', (e) => { state.cat = e.target.value; renderTable(); });
-    $('#q').addEventListener('input', (e) => { state.q = norm(e.target.value); renderTable(); });
+    $('#cat').addEventListener('change', (e) => { state.cat = e.target.value; refreshList(); });
+    $('#status').addEventListener('change', (e) => { state.status = e.target.value; refreshList(); });
+    $('#hl').addEventListener('change', (e) => { state.hl = e.target.checked; paint(); });
+    $('#prio').addEventListener('click', () => {
+      showList('buruk', 'low');
+      state.mode = 'status'; document.querySelector('input[name=mode][value=status]').checked = true;
+      state.hl = true; $('#hl').checked = true;
+      state.q = ''; $('#q').value = '';
+      state.sortK = 'nilai'; state.sortAsc = true;
+      map.closePopup();
+      update(); zoomProv();
+    });
+    $('#q').addEventListener('input', (e) => { state.q = norm(e.target.value); refreshList(); });
     $('#dl').addEventListener('click', downloadCsv);
     document.querySelectorAll('#tbl th').forEach((th) => th.addEventListener('click', () => {
       const k = th.dataset.k;
-      state.sortAsc = state.sortK === k ? !state.sortAsc : (k === 'nama' || k === 'prov');
+      state.sortAsc = state.sortK === k ? !state.sortAsc : (k === 'nama' || k === 'prov' || k === 'nilai');
       state.sortK = k; renderTable();
     }));
   }
@@ -127,10 +154,11 @@
         if (n > 0 && state.years.has(y)) { freq++; pes += n; if (!last || y > last) last = y; }
       }
       let lastEver = null; for (const [y, n] of m) if (n > 0 && (!lastEver || y > lastEver)) lastEver = y;
-      const inst = instansi.get(nm), noInst = instansi.size > 0 && !(inst && inst.length);
+      const inst = instansi.get(nm), sp = statusPdam.get(nm);
+      const noInst = instansi.size > 0 && !(inst && inst.length) && !sp;
       const nY = state.years.size, share = nY ? freq / nY : 0;
       const cat = freq === 0 && noInst ? NO_INST : rateCat(share);
-      stats.set(nm, { nama: nm, prov: f.properties.prov, freq, share, cat, noInst, inst: inst || [], peserta: pes, last, lastEver });
+      stats.set(nm, { nama: nm, prov: f.properties.prov, freq, share, cat, noInst, inst: inst || [], sp, status: sp ? sp.kat : 'none', nilai: sp ? sp.nilai : null, peserta: pes, last, lastEver });
     }
   }
 
@@ -140,6 +168,7 @@
     return c;
   }
   function colorFor(s) {
+    if (state.mode === 'status') return STATUS[s.status].color;
     if (state.mode === 'freq' || s.cat === NO_INST) return FREQ_COLORS[s.cat];
     const c = pesClass(s.peserta); return c < 0 ? FREQ_COLORS[0] : PES_COLORS[c];
   }
@@ -159,9 +188,13 @@
     map.fitBounds(layer.getBounds(), { padding: [10, 10] });
   }
 
+  const fmtNilai = (n) => n.toFixed(2).replace('.', ',');
+  const statusText = (s) => (s.sp ? `${STATUS[s.status].label} (nilai ${fmtNilai(s.nilai)}, tahun buku ${escapeHtml(s.sp.tahun)})` : 'tidak dinilai');
+
   function tipHtml(s) {
     return `<b>${escapeHtml(s.nama)}</b><br>${escapeHtml(s.prov)}<br>` +
       (s.freq ? `Ikut ${s.freq} dari ${state.years.size} tahun (${pct(s.share)}) · ${fmt.format(s.peserta)} peserta` : '<b>Belum pernah ikut</b> pada tahun terpilih') +
+      `<br>Status PDAM: ${statusText(s)}` +
       (s.noInst ? '<br><i>Tidak ada instansi air minum tercatat</i>' : '');
   }
   function popHtml(nm) {
@@ -172,18 +205,35 @@
       (s.freq ? `Ikut di <b>${s.freq} dari ${state.years.size}</b> tahun terpilih (${pct(s.share)}), <b>${fmt.format(s.peserta)}</b> peserta.` : '<b>Belum pernah ikut</b> pada tahun terpilih.') +
       (rows ? `<table><tr><th>Tahun</th><th class="num">Peserta</th></tr>${rows}</table>` : '') +
       `<br>Terakhir ikut (semua tahun): ${s.lastEver || 'tidak tercatat'}` +
+      `<br>Status PDAM: <b>${statusText(s)}</b>${s.sp ? `<br>BUMD yang dinilai: ${escapeHtml(s.sp.bumd)}` : ''}` +
       `<br>Instansi air minum: ${s.inst.length ? s.inst.map(escapeHtml).join('; ') : '<i>tidak ada yang tercatat</i>'}</div>`;
   }
 
   function inProv(s) { return !state.prov || s.prov === state.prov; }
 
-  function update() {
-    compute();
+  // Daerah yang ada di daftar (tabel) menurut filter provinsi, frekuensi, status, dan pencarian
+  function inList(s) {
+    if (!inProv(s)) return false;
+    if (state.cat === 'low' ? s.cat > 1 : state.cat !== 'all' && s.cat !== +state.cat) return false;
+    if (state.status === 'buruk' ? !['SAKIT', 'KURANG SEHAT'].includes(s.status) : state.status && s.status !== state.status) return false;
+    return !state.q || norm(s.nama).includes(state.q) || norm(s.prov).includes(state.q);
+  }
+  function showList(status, cat) {
+    state.status = status; $('#status').value = status;
+    state.cat = cat; $('#cat').value = cat;
+  }
+  function refreshList() { renderTable(); paint(); }
+
+  function paint() {
     layer.eachLayer((l) => {
       const s = stats.get(l.feature.properties.nama);
-      const on = inProv(s);
-      l.setStyle({ fillColor: colorFor(s), fillOpacity: on ? 0.9 : 0.15 });
+      l.setStyle({ fillColor: colorFor(s), fillOpacity: (state.hl ? inList(s) : inProv(s)) ? 0.9 : 0.15 });
     });
+  }
+
+  function update() {
+    compute();
+    paint();
     renderWarn(); renderTiles(); renderLegend(); renderTable(); renderNonKK();
   }
 
@@ -201,7 +251,20 @@
       'Daerah yang tampil "belum pernah ikut" bisa saja sebenarnya pernah ikut pada tahun-tahun tersebut.';
   }
 
+  function renderStatusTiles() {
+    const c = {}; let n = 0;
+    for (const k in STATUS) c[k] = { n: 0, low: 0 };
+    for (const s of stats.values()) if (inProv(s)) { n++; c[s.status].n++; if (s.cat <= 1) c[s.status].low++; }
+    $('#tiles').innerHTML = Object.keys(STATUS).map((k) =>
+      `<button type="button" class="tile" data-status="${k}"><div class="k"><span class="sw" style="background-color:${STATUS[k].color}"></span>${STATUS[k].label}</div>` +
+      `<div class="v">${fmt.format(c[k].n)}</div><div class="k">dari ${fmt.format(n)} daerah; ${fmt.format(c[k].low)} belum/jarang ikut</div></button>`).join('');
+    document.querySelectorAll('.tile[data-status]').forEach((t) => t.addEventListener('click', () => {
+      showList(t.dataset.status, 'all'); refreshList();
+    }));
+  }
+
   function renderTiles() {
+    if (state.mode === 'status') { renderStatusTiles(); return; }
     const c = [0, 0, 0, 0, 0, 0]; let tot = 0, n = 0;
     for (const s of stats.values()) if (inProv(s)) { c[s.cat]++; tot += s.peserta; n++; }
     const ys = [...state.years].sort();
@@ -211,7 +274,7 @@
       `<div class="v">${fmt.format(v)}</div><div class="k">dari ${fmt.format(n)} daerah</div></button>`).join('') +
       `<div class="tile"><div class="k">Total peserta kab/kota</div><div class="v">${fmt.format(tot)}</div><div class="k">Tahun: ${per}</div></div>`;
     document.querySelectorAll('.tile[data-cat]').forEach((t) => t.addEventListener('click', () => {
-      state.cat = t.dataset.cat; $('#cat').value = state.cat; renderTable();
+      showList('', t.dataset.cat); refreshList();
     }));
   }
 
@@ -219,6 +282,8 @@
     let h;
     if (state.mode === 'freq') {
       h = '<div class="t">Seberapa sering ikut</div>' + CAT_ORDER.map((i) => `<div class="row"><span class="sw" style="background-color:${FREQ_COLORS[i]}"></span>${FREQ_LABELS[i]}</div>`).join('');
+    } else if (state.mode === 'status') {
+      h = '<div class="t">Status kesehatan PDAM</div>' + Object.values(STATUS).map((v) => `<div class="row"><span class="sw" style="background-color:${v.color}"></span>${v.label}</div>`).join('');
     } else {
       const b = CFG.kelasPeserta;
       h = '<div class="t">Jumlah peserta</div>' + `<div class="row"><span class="sw" style="background:${FREQ_COLORS[0]}"></span>0 (belum pernah ikut)</div>` +
@@ -229,12 +294,12 @@
   }
 
   function tableRows() {
-    let r = [...stats.values()].filter((s) => inProv(s) && (state.cat === 'all' || s.cat === +state.cat));
-    if (state.q) r = r.filter((s) => norm(s.nama).includes(state.q) || norm(s.prov).includes(state.q));
+    const r = [...stats.values()].filter(inList);
     const k = state.sortK, d = state.sortAsc ? 1 : -1;
     const val = (s) => (k === 'last' ? (s.lastEver || 0) : s[k]);
     r.sort((a, b) => {
       const x = val(a), y = val(b);
+      if (x === null || y === null) return (x === null) - (y === null) || a.nama.localeCompare(b.nama, 'id'); // tanpa nilai selalu di bawah
       return (typeof x === 'string' ? x.localeCompare(y, 'id') : x - y) * d || a.nama.localeCompare(b.nama, 'id');
     });
     return r;
@@ -242,16 +307,18 @@
 
   function renderTable() {
     const r = tableRows();
-    const label = state.cat === 'all' ? 'Semua daerah' : FREQ_LABELS[+state.cat];
-    $('#tbl-title').textContent = `${label} (${fmt.format(r.length)})`;
+    const label = state.cat === 'all' ? 'Semua daerah' : state.cat === 'low' ? 'Belum pernah atau jarang ikut' : FREQ_LABELS[+state.cat];
+    const stLabel = !state.status ? '' : `PDAM ${(state.status === 'buruk' ? 'Sakit atau kurang sehat' : STATUS[state.status].label).toLowerCase()}: `;
+    $('#tbl-title').textContent = `${stLabel}${label} (${fmt.format(r.length)})`;
     document.querySelectorAll('#tbl th').forEach((th) => {
       th.classList.toggle('sorted', th.dataset.k === state.sortK);
       th.classList.toggle('asc', th.dataset.k === state.sortK && state.sortAsc);
     });
     $('#tbl tbody').innerHTML = r.map((s) =>
       `<tr data-n="${escapeHtml(s.nama)}"><td>${escapeHtml(s.nama)}</td><td>${escapeHtml(s.prov)}</td>` +
+      `<td class="st"><span class="sw" style="background-color:${STATUS[s.status].color}"></span>${STATUS[s.status].label}${s.sp ? ' ' + fmtNilai(s.nilai) : ''}</td>` +
       `<td class="num">${s.freq}</td><td class="num">${pct(s.share)}</td><td class="num">${fmt.format(s.peserta)}</td><td class="num">${s.lastEver || '-'}</td></tr>`).join('') ||
-      '<tr><td colspan="6">Tidak ada daerah.</td></tr>';
+      '<tr><td colspan="7">Tidak ada daerah.</td></tr>';
     document.querySelectorAll('#tbl tbody tr[data-n]').forEach((tr) => tr.addEventListener('click', () => {
       layer.eachLayer((l) => {
         if (l.feature.properties.nama === tr.dataset.n) {
@@ -271,13 +338,14 @@
 
   function downloadCsv() {
     const ys = [...state.years].sort();
-    const head = ['nama_daerah', 'provinsi', 'tahun_ikut', 'persen_tahun_ikut', 'jumlah_peserta', 'terakhir_ikut_semua_tahun', 'instansi_air_minum'];
+    const head = ['nama_daerah', 'provinsi', 'tahun_ikut', 'persen_tahun_ikut', 'jumlah_peserta', 'terakhir_ikut_semua_tahun', 'instansi_air_minum', 'status_pdam', 'nilai_kinerja', 'tahun_buku_status'];
     const lines = [head.join(',')].concat(tableRows().map((s) =>
-      [s.nama, s.prov, s.freq, pct(s.share), s.peserta, s.lastEver || '', s.inst.join('; ')].map((v) => `"${String(v).replace(/"/g, '""')}"`).join(',')));
+      [s.nama, s.prov, s.freq, pct(s.share), s.peserta, s.lastEver || '', s.inst.join('; '),
+        s.sp ? s.status : '', s.sp ? s.nilai : '', s.sp ? s.sp.tahun : ''].map((v) => `"${String(v).replace(/"/g, '""')}"`).join(',')));
     const blob = new Blob(['\ufeff' + lines.join('\r\n')], { type: 'text/csv;charset=utf-8' });
     const a = document.createElement('a');
     a.href = URL.createObjectURL(blob);
-    a.download = `bimtek_${state.cat === 'all' ? 'semua' : 'kategori' + state.cat}_${ys[0] || ''}-${ys[ys.length - 1] || ''}.csv`;
+    a.download = `bimtek_${state.cat === 'all' ? 'semua' : state.cat === 'low' ? 'belum-jarang' : 'kategori' + state.cat}${state.status ? '_pdam-' + state.status.toLowerCase().replace(' ', '-') : ''}_${ys[0] || ''}-${ys[ys.length - 1] || ''}.csv`;
     a.click(); URL.revokeObjectURL(a.href);
   }
 

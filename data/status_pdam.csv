@@ -1,0 +1,403 @@
+provinsi,nama_daerah,nama_bumd,tahun_buku,kategori,nilai
+Aceh,Kab. Aceh Barat,PERUMDAM Tirta Meulaboh Kabupaten Aceh Barat,2023,SAKIT,1.89
+Aceh,Kab. Aceh Barat Daya,PERUMDAM Tirta Abdya Kabupaten Aceh Barat Daya,2023,KURANG SEHAT,2.68
+Aceh,Kab. Aceh Besar,PERUMDAM Tirta Mountala Kabupaten Aceh Besar,2023,SEHAT,3.43
+Aceh,Kab. Aceh Jaya,PERUMDAM Tirta Mon Mata Kabupaten Aceh Jaya,2023,KURANG SEHAT,2.70
+Aceh,Kab. Aceh Selatan,PDAM Tirta Naga Kabupaten Aceh Selatan,2023,KURANG SEHAT,2.26
+Aceh,Kab. Aceh Singkil,PDAM Tirta Singkil Kabupaten Aceh Singkil,2023,KURANG SEHAT,2.20
+Aceh,Kab. Aceh Tamiang,PERUMDAM Tirta Tamiang Kabupaten Aceh Tamiang,2023,SEHAT,2.90
+Aceh,Kab. Aceh Tengah,PDAM Tirta Tawar Kabupaten Aceh Tengah,2023,SEHAT,3.07
+Aceh,Kab. Aceh Tenggara,PDAM Tirta Agara Kabupaten Aceh Tenggara,2023,KURANG SEHAT,2.52
+Aceh,Kab. Aceh Timur,PERUMDAM Tirta Peusada Kabupaten Aceh Timur,2023,KURANG SEHAT,2.35
+Aceh,Kab. Aceh Utara,PERUMDAM Tirta Pase Kabupaten Aceh Utara,2023,SEHAT,2.84
+Aceh,Kab. Bener Meriah,PDAM Tirta Bengi Kabupaten Bener Meriah,2023,SEHAT,2.91
+Aceh,Kab. Bireuen,PDAM Tirta Krueng Peusangan Kabupaten Bireuen,2023,SEHAT,3.63
+Aceh,Kab. Gayo Lues,PERUMDAM Tirta Sejuk Kabupaten Gayo Lues,2023,SEHAT,2.89
+Aceh,Kab. Pidie,PERUMDAM Tirta Mon Krueng Baro Kabupaten Pidie,2023,KURANG SEHAT,2.73
+Aceh,Kab. Pidie Jaya,PERUMDAM Tirta Krueng Meureudu Kabupaten Pidie Jaya,2023,KURANG SEHAT,2.29
+Aceh,Kab. Simeulue,PDAM Tirta Fulawan Kabupaten Simeulue,2023,SAKIT,1.65
+Aceh,Kota Banda Aceh,PERUMDAM Tirta Daroy Kota Banda Aceh,2023,SEHAT,3.54
+Aceh,Kota Langsa,PERUMDAM Tirta Keumueneng Kota Langsa,2023,SEHAT,2.83
+Aceh,Kota Lhokseumawe,PDAM Ie Beusaree Rata Kota Lhokseumawe,2023,SAKIT,1.45
+Aceh,Kota Sabang,PERUMDA Tirta Aneuk Laot Kota Sabang,2023,SEHAT,3.13
+Bali,Kab. Badung,PERUMDAM Tirta Mangutama Kabupaten Badung,2023,SEHAT,4.21
+Bali,Kab. Bangli,PERUMDAM Tirta Danu Arta Kabupaten Bangli,2023,SEHAT,3.73
+Bali,Kab. Buleleng,PERUMDAM Tirta Hita Buleleng Kabupaten Buleleng,2023,SEHAT,4.00
+Bali,Kab. Gianyar,PERUMDAM Tirta Sanjiwani Kabupaten Gianyar,2023,SEHAT,3.86
+Bali,Kab. Jembrana,PERUMDAM Tirta Amertha Jati Kabupaten Jembrana,2023,SEHAT,3.22
+Bali,Kab. Karangasem,PERUMDA Tirta Tohlangkir Kabupaten Karangasem,2023,SEHAT,3.60
+Bali,Kab. Klungkung,PERUMDAM Panca Mahottama Kabupaten Klungkung,2023,SEHAT,3.28
+Bali,Kab. Tabanan,PERUMDAM Tirta Amertha Buana Kabupaten Tabanan,2023,SEHAT,3.86
+Bali,Kota Denpasar,PERUMDAM Tirta Sewakadarma Kota Denpasar,2023,SEHAT,4.12
+Banten,Kab. Lebak,PDAM Kabupaten Lebak,2023,SEHAT,2.84
+Banten,Kab. Pandeglang,PERUMDAM Tirta Berkah Kabupaten Pandeglang,2023,SEHAT,3.46
+Banten,Kab. Serang,PERUMDA Tirta Albantani Kabupaten Serang,2023,SEHAT,2.84
+Banten,Kab. Tangerang,PERUMDAM Tirta Kerta Raharja Kabupaten Tangerang,2023,SEHAT,4.49
+Banten,Kota Cilegon,PERUMDA Cilegon Mandiri Kota Cilegon,2023,SEHAT,3.76
+Banten,Kota Tangerang,PERUMDA Tirta Benteng Kota Tangerang,2023,SEHAT,3.41
+Bengkulu,Kab. Bengkulu Selatan,PDAM Tirta Manna Kabupaten Bengkulu Selatan,2023,SEHAT,2.86
+Bengkulu,Kab. Bengkulu Tengah,PERUMDAM Tirta Rafflesia Kabupaten Bengkulu Tengah,2023,SEHAT,3.24
+Bengkulu,Kab. Bengkulu Utara,PERUMDAM Tirta Ratu Samban Kabupaten Bengkulu Utara,2023,SEHAT,3.10
+Bengkulu,Kab. Kepahiang,PDAM Tirta Alami Kabupaten Kepahiang,2023,SAKIT,1.96
+Bengkulu,Kab. Lebong,PDAM Tirta Tebo Emas Kabupaten Lebong,2023,SAKIT,1.82
+Bengkulu,Kab. Rejang Lebong,PERUMDAM Tirta Bukit Kaba Kabupaten Rejang Lebong,2023,SEHAT,2.83
+Bengkulu,Kota Bengkulu,PERUMDA Tirta Hidayah Kota Bengkulu,2023,SEHAT,3.23
+DKI Jakarta,Kab. Kepulauan Seribu,PERUMDAM Jaya (PAM JAYA) DKI Jakarta,2023,SEHAT,3.51
+DKI Jakarta,Kota Jakarta Barat,PERUMDAM Jaya (PAM JAYA) DKI Jakarta,2023,SEHAT,3.51
+DKI Jakarta,Kota Jakarta Pusat,PERUMDAM Jaya (PAM JAYA) DKI Jakarta,2023,SEHAT,3.51
+DKI Jakarta,Kota Jakarta Selatan,PERUMDAM Jaya (PAM JAYA) DKI Jakarta,2023,SEHAT,3.51
+DKI Jakarta,Kota Jakarta Timur,PERUMDAM Jaya (PAM JAYA) DKI Jakarta,2023,SEHAT,3.51
+DKI Jakarta,Kota Jakarta Utara,PERUMDAM Jaya (PAM JAYA) DKI Jakarta,2023,SEHAT,3.51
+Daerah Istimewa Yogyakarta,Kab. Bantul,PERUMDAM Tirta Projotamansari Kabupaten Bantul,2023,SEHAT,3.87
+Daerah Istimewa Yogyakarta,Kab. Gunungkidul,PERUMDAM Tirta Handayani Kabupaten Gunung Kidul,2023,SEHAT,3.41
+Daerah Istimewa Yogyakarta,Kab. Kulon Progo,PERUMDAM Tirta Binangun Kabupaten Kulon Progo,2023,SEHAT,3.78
+Daerah Istimewa Yogyakarta,Kab. Sleman,PUDAM Tirta Sembada Kabupaten Sleman,2023,SEHAT,3.58
+Daerah Istimewa Yogyakarta,Kota Yogyakarta,PERUMDAM Tirtamarta Kota Yogyakarta,2023,SEHAT,3.45
+Gorontalo,Kab. Boalemo,PERUMDAM Tirta Boalemo Kabupaten Boalemo,2023,SEHAT,2.81
+Gorontalo,Kab. Gorontalo,PERUMDAM Tirta Limutu Kabupaten Gorontalo,2023,KURANG SEHAT,2.60
+Gorontalo,Kab. Gorontalo Utara,PERUMDAM Tirta Gerbang Emas Kabupaten Gorontalo Utara,2023,KURANG SEHAT,2.38
+Gorontalo,Kab. Pahuwato,PERUMDAM Tirta Moolango Kabupaten Pohuwato,2023,KURANG SEHAT,2.36
+Gorontalo,Kota Gorontalo,PERUMDAM Muara Tirta Kota Gorontalo,2023,SEHAT,3.08
+Jambi,Kab. Batanghari,PERUMDAM Tirta Batang Hari Kabupaten Batang Hari,2023,SEHAT,2.83
+Jambi,Kab. Bungo,PERUMDAM Pancuran Telago Kabupaten Bungo,2023,KURANG SEHAT,2.77
+Jambi,Kab. Kerinci,PERUMDAM Tirta Sakti Kabupaten Kerinci,2023,SEHAT,3.11
+Jambi,Kab. Merangin,PERUMDAM Tirta Merangin Kabupaten Merangin,2023,SEHAT,2.96
+Jambi,Kab. Muaro Jambi,PERUMDAM Tirta Muaro Jambi Kabupaten Muaro Jambi,2023,KURANG SEHAT,2.22
+Jambi,Kab. Sarolangun,PERUMDAM Tirta Sako Batuah Kabupaten Sarolangun,2023,SEHAT,2.87
+Jambi,Kab. Tanjung Jabung Barat,PERUMDAM Tirta Pengabuan Kabupaten Tanjung Jabung Barat,2023,SAKIT,1.81
+Jambi,Kab. Tebo,PERUMDAM Tirta Muaro Kabupaten Tebo,2023,SEHAT,3.13
+Jambi,Kota Jambi,PERUMDAM Tirta Mayang Kota Jambi,2023,SEHAT,3.30
+Jambi,Kota Sungai Penuh,PERUMDAM Tirta Khayangan Kota Sungai Penuh,2023,SEHAT,2.99
+Jawa Barat,Kab. Bandung,PERUMDAM Tirta Raharja Kabupaten Bandung,2023,SEHAT,4.21
+Jawa Barat,Kab. Bandung Barat,PERUMDAM Tirta Wibawa Mukti Kabupaten Bandung Barat,2023,KURANG SEHAT,2.63
+Jawa Barat,Kab. Bekasi,PERUMDA Tirta Bhagasasi Kabupaten Bekasi,2023,SEHAT,3.17
+Jawa Barat,Kab. Bogor,PERUMDAM Tirta Kahuripan Kabupaten Bogor,2023,SEHAT,4.23
+Jawa Barat,Kab. Ciamis,PERUMDAM Tirta Galuh Kabupaten Ciamis,2023,SEHAT,3.18
+Jawa Barat,Kab. Cianjur,PERUMDAM Tirta Mukti Kabupaten Cianjur,2023,SEHAT,3.62
+Jawa Barat,Kab. Cirebon,PERUMDAM Tirta Jati Kabupaten Cirebon,2023,SEHAT,3.23
+Jawa Barat,Kab. Garut,PERUMDAM Tirta Intan Kabupaten Garut,2023,SEHAT,3.48
+Jawa Barat,Kab. Indramayu,PERUMDAM Tirta Darma Ayu Kabupaten Indramayu,2023,SEHAT,3.59
+Jawa Barat,Kab. Karawang,PERUMDAM Tirta Tarum Kabupaten Karawang,2023,SEHAT,3.83
+Jawa Barat,Kab. Kuningan,PERUMDAM Tirta Kamuning Kabupaten Kuningan,2023,SEHAT,3.76
+Jawa Barat,Kab. Majalengka,PERUMDAM Tirta Bhakti Raharja Kabupaten Majalengka,2023,SEHAT,3.46
+Jawa Barat,Kab. Pangandaran,PERUMDAM Tirta Prabawa Mukti Kabupaten Pangandaran,2023,KURANG SEHAT,2.41
+Jawa Barat,Kab. Purwakarta,PERUMDAM Gapura Tirta Rahayu Kabupaten Purwakarta,2023,SEHAT,2.85
+Jawa Barat,Kab. Subang,PERUMDAM Tirta Rangga Kabupaten Subang,2023,SEHAT,3.16
+Jawa Barat,Kab. Sukabumi,PERUMDAM Tirta Jaya Mandiri Kabupaten Sukabumi,2023,SEHAT,3.78
+Jawa Barat,Kab. Sumedang,PERUMDAM Tirta Medal Kabupaten Sumedang,2023,SEHAT,3.16
+Jawa Barat,Kab. Tasikmalaya,PERUMDAM Tirta Sukapura Kabupaten Tasikmalaya,2023,SEHAT,3.57
+Jawa Barat,Kota Bandung,PERUMDA Tirtawening Kota Bandung,2023,SEHAT,3.27
+Jawa Barat,Kota Banjar,PERUMDAM Tirta Anom Kota Banjar,2023,SEHAT,2.99
+Jawa Barat,Kota Bekasi,PERUMDAM Tirta Patriot Kota Bekasi,2023,SEHAT,3.56
+Jawa Barat,Kota Bogor,PERUMDAM Tirta Pakuan Kota Bogor,2023,SEHAT,4.31
+Jawa Barat,Kota Cirebon,PERUMDAM Tirta Giri Nata Kota Cirebon,2023,SEHAT,3.53
+Jawa Barat,Kota Depok,PT. Tirta Asasta Kota Depok (Perseroda),2023,SEHAT,4.13
+Jawa Barat,Kota Sukabumi,PERUMDAM Tirta Bumi Wibawa Kota Sukabumi,2023,SEHAT,3.17
+Jawa Tengah,Kab. Banjarnegara,PERUMDAM Tirta Serayu Kabupaten Banjarnegara,2023,SEHAT,2.85
+Jawa Tengah,Kab. Banyumas,PERUMDAM Tirta Satria Kabupaten Banyumas,2023,SEHAT,3.72
+Jawa Tengah,Kab. Batang,PERUMDAM Sendang Kamulyan Kabupaten Batang,2023,SEHAT,4.02
+Jawa Tengah,Kab. Blora,PERUMDAM Tirta Amerta Kabupaten Blora,2023,SEHAT,3.23
+Jawa Tengah,Kab. Boyolali,PERUMDAM Tirta Ampera Kabupaten Boyolali,2023,SEHAT,3.40
+Jawa Tengah,Kab. Brebes,PERUMDAM Tirta Baribis Kabupaten Brebes,2023,SEHAT,3.57
+Jawa Tengah,Kab. Cilacap,PERUMDAM Tirta Wijaya Kabupaten Cilacap,2023,SEHAT,4.04
+Jawa Tengah,Kab. Demak,PERUMDAM Kabupaten Demak,2023,SEHAT,3.01
+Jawa Tengah,Kab. Grobogan,PERUMDAM Purwa Tirta Dharma Kabupaten Grobogan,2023,SEHAT,3.08
+Jawa Tengah,Kab. Jepara,PERUMDAM Tirta Jungporo Kabupaten Jepara,2023,SEHAT,2.92
+Jawa Tengah,Kab. Karanganyar,PUDAM Tirta Lawu Kabupaten Karanganyar,2023,SEHAT,3.09
+Jawa Tengah,Kab. Kebumen,PERUMDAM Tirta Bumi Sentosa Kabupaten Kebumen,2023,SEHAT,4.05
+Jawa Tengah,Kab. Kendal,PERUMDAM Tirto Panguripan Kabupaten Kendal,2023,SEHAT,3.55
+Jawa Tengah,Kab. Klaten,PERUMDAM Tirta Merapi Kabupaten Klaten,2023,SEHAT,4.21
+Jawa Tengah,Kab. Kudus,PERUMDAM Tirta Muria Kabupaten Kudus,2023,SEHAT,3.06
+Jawa Tengah,Kab. Magelang,PERUMDAM Tirta Gemilang Kabupaten Magelang,2023,SEHAT,3.84
+Jawa Tengah,Kab. Pati,PERUMDAM Tirta Bening Kabupaten Pati,2023,SEHAT,3.45
+Jawa Tengah,Kab. Pekalongan,PERUMDAM Tirta Kajen Kabupaten Pekalongan,2023,SEHAT,3.69
+Jawa Tengah,Kab. Pemalang,PERUMDAM Tirta Mulia Kabupaten Pemalang,2023,SEHAT,3.37
+Jawa Tengah,Kab. Purbalingga,PERUMDAM Tirta Perwira Kabupaten Purbalingga,2023,SEHAT,3.36
+Jawa Tengah,Kab. Purworejo,PERUMDAM Tirta Perwitasari Kabupaten Purworejo,2023,SEHAT,3.74
+Jawa Tengah,Kab. Rembang,PERUMDAM Banyumili Kabupaten Rembang,2023,SEHAT,3.36
+Jawa Tengah,Kab. Semarang,PERUMDAM Tirta Bumi Serasi Kabupaten Semarang,2023,SEHAT,3.66
+Jawa Tengah,Kab. Sragen,PERUMDAM Tirto Negoro Kabupaten Sragen,2023,SEHAT,3.71
+Jawa Tengah,Kab. Sukoharjo,PERUMDAM Tirta Makmur Kabupaten Sukoharjo,2023,SEHAT,3.37
+Jawa Tengah,Kab. Tegal,PERUMDAM Tirta Ayu Kabupaten Tegal,2023,SEHAT,4.17
+Jawa Tengah,Kab. Temanggung,PERUMDAM Tirta Agung Kabupaten Temanggung,2023,SEHAT,3.99
+Jawa Tengah,Kab. Wonogiri,PERUMDAM Giri Tirta Sari Kabupaten Wonogiri,2023,SEHAT,3.26
+Jawa Tengah,Kab. Wonosobo,PERUMDAM Tirta Aji Kabupaten Wonosobo,2023,SEHAT,3.51
+Jawa Tengah,Kota Magelang,PERUMDAM Kota Magelang,2023,SEHAT,2.97
+Jawa Tengah,Kota Pekalongan,PERUMDAM Tirtayasa Kota Pekalongan,2023,SEHAT,2.83
+Jawa Tengah,Kota Salatiga,PERUMDAM Kota Salatiga,2023,SEHAT,3.93
+Jawa Tengah,Kota Semarang,PERUMDAM Tirta Moedal Kota Semarang,2023,SEHAT,3.37
+Jawa Tengah,Kota Surakarta,PERUMDAM Kota Surakarta,2023,SEHAT,3.27
+Jawa Tengah,Kota Tegal,PERUMDAM Tirta Bahari Kota Tegal,2023,SEHAT,3.57
+Jawa Timur,Kab. Bangkalan,PERUMDA Sumber Sejahtera Kabupaten Bangkalan,2023,SEHAT,3.48
+Jawa Timur,Kab. Banyuwangi,PUDAM Kabupaten Banyuwangi,2023,SEHAT,4.39
+Jawa Timur,Kab. Blitar,PERUMDAM Tirta Penataran Kabupaten Blitar,2023,SEHAT,2.97
+Jawa Timur,Kab. Bojonegoro,PERUMDAM Tirta Buana Kabupaten Bojonegoro,2023,SEHAT,3.69
+Jawa Timur,Kab. Bondowoso,PDAM Kabupaten Bondowoso,2023,SEHAT,3.79
+Jawa Timur,Kab. Gresik,PERUMDA Giri Tirta Kabupaten Gresik,2023,KURANG SEHAT,2.55
+Jawa Timur,Kab. Jember,PERUMDAM Tirta Pandalungan Kabupaten Jember,2023,SEHAT,3.70
+Jawa Timur,Kab. Jombang,PERUMDAM Tirta Kencana Kabupaten Jombang,2023,SEHAT,3.55
+Jawa Timur,Kab. Kediri,PDAM Kabupaten Kediri,2023,SEHAT,3.30
+Jawa Timur,Kab. Lamongan,PERUMDAM Kabupaten Lamongan,2023,SEHAT,3.47
+Jawa Timur,Kab. Lumajang,PERUMDAM Tirta Mahameru Kabupaten Lumajang,2023,SEHAT,3.78
+Jawa Timur,Kab. Madiun,PERUMDAM Tirta Dharma Purabaya Kabupaten Madiun,2023,SEHAT,4.07
+Jawa Timur,Kab. Magetan,PERUMDAM Lawu Tirta Kabupaten Magetan,2023,SEHAT,4.02
+Jawa Timur,Kab. Malang,PERUMDA Tirta Kanjuruhan Kabupaten Malang,2023,SEHAT,4.31
+Jawa Timur,Kab. Mojokerto,PERUMDAM Mojopahit Kabupaten Mojokerto,2023,SEHAT,3.75
+Jawa Timur,Kab. Nganjuk,PDAM Kabupaten Nganjuk,2023,SEHAT,3.62
+Jawa Timur,Kab. Ngawi,PERUMDAM Kabupaten Ngawi,2023,SEHAT,3.32
+Jawa Timur,Kab. Pacitan,PERUMDAM Kabupaten Pacitan,2023,SEHAT,3.25
+Jawa Timur,Kab. Pamekasan,PERUMDAM Tirta Jaya Kabupaten Pamekasan,2023,KURANG SEHAT,2.51
+Jawa Timur,Kab. Pasuruan,PERUMDAM Giri Nawa Tirta Kabupaten Pasuruan,2023,SEHAT,3.70
+Jawa Timur,Kab. Ponorogo,PUDAM Tirta Katong Kabupaten Ponorogo,2023,SEHAT,3.47
+Jawa Timur,Kab. Probolinggo,PERUMDAM Tirta Argapura Kabupaten Probolinggo,2023,SEHAT,3.13
+Jawa Timur,Kab. Sampang,PERUMDAM Trunojoyo Kabupaten Sampang,2023,SEHAT,3.24
+Jawa Timur,Kab. Sidoarjo,PERUMDA Delta Tirta Kabupaten Sidoarjo,2023,SEHAT,3.22
+Jawa Timur,Kab. Situbondo,PERUMDAM Tirta Baluran Kabupaten Situbondo,2023,SEHAT,3.65
+Jawa Timur,Kab. Sumenep,PERUMDAM Sumekar Kabupaten Sumenep,2023,SEHAT,2.89
+Jawa Timur,Kab. Trenggalek,PERUMDAM Tirta Wening Kabupaten Trenggalek,2023,SEHAT,3.31
+Jawa Timur,Kab. Tuban,PERUMDAM Tirta Lestari Kabupaten Tuban,2023,SEHAT,3.60
+Jawa Timur,Kab. Tulungagung,PERUMDAM Tirta Cahya Agung Kabupaten Tulungagung,2023,SEHAT,3.04
+Jawa Timur,Kota Batu,PERUMDAM Among Tirto Kota Batu,2023,SEHAT,3.24
+Jawa Timur,Kota Blitar,PERUMDAM Tirta Patria Kota Blitar,2023,SEHAT,3.05
+Jawa Timur,Kota Kediri,PERUMDAM Tirta Dhaha Kota Kediri,2023,SEHAT,3.12
+Jawa Timur,Kota Madiun,PERUMDAM Tirta Taman Sari Kota Madiun,2023,SEHAT,3.98
+Jawa Timur,Kota Malang,PERUMDAM Tugu Tirta Kota Malang,2023,SEHAT,4.26
+Jawa Timur,Kota Mojokerto,PERUMDAM Maja Tirta Kota Mojokerto,2023,SEHAT,2.96
+Jawa Timur,Kota Pasuruan,PERUMDA Tirta Umbulan Kota Pasuruan,2023,SEHAT,3.31
+Jawa Timur,Kota Probolinggo,PERUMDAM Bayuangga Kota Probolinggo,2023,SEHAT,3.00
+Jawa Timur,Kota Surabaya,PDAM Surya Sembada Kota Surabaya,2023,SEHAT,4.04
+Kalimantan Barat,Kab. Bengkayang,PERUMDAM Tirta Bengkayang Kabupaten Bengkayang,2023,SEHAT,2.84
+Kalimantan Barat,Kab. Kapuas Hulu,PERUMDA Tirta Uncak Kapuas Kabupaten Kapuas Hulu,2023,SEHAT,2.84
+Kalimantan Barat,Kab. Ketapang,PERUMDAM Tirta Pawan Kabupaten Ketapang,2023,SEHAT,2.87
+Kalimantan Barat,Kab. Kubu Raya,PERUMDAM Tirta Raya Kabupaten Kubu Raya,2023,SEHAT,3.71
+Kalimantan Barat,Kab. Landak,PERUMDAM Tirta Landak Kabupaten Landak,2023,SEHAT,2.85
+Kalimantan Barat,Kab. Melawi,PERUMDAM Tirta Melawi Kabupaten Melawi,2023,SEHAT,3.23
+Kalimantan Barat,Kab. Mempawah,PERUMDAM Tirta Galaherang Kabupaten Mempawah,2023,KURANG SEHAT,2.46
+Kalimantan Barat,Kab. Sambas,PERUMDAM Tirta Muare Ulakan Kabupaten Sambas,2023,SEHAT,2.94
+Kalimantan Barat,Kab. Sanggau,PERUMDAM Tirta Pancur Aji Kabupaten Sanggau,2023,SEHAT,2.94
+Kalimantan Barat,Kab. Sekadau,PERUMDA Sirin Meragun Kabupaten Sekadau,2023,SEHAT,3.15
+Kalimantan Barat,Kab. Sintang,PERUMDAM Tirta Senentang Kabupaten Sintang,2023,SEHAT,3.46
+Kalimantan Barat,Kota Pontianak,PERUMDAM Tirta Khatulistiwa Kota Pontianak,2023,SEHAT,3.82
+Kalimantan Barat,Kota Singkawang,PERUMDAM Gunung Poteng Kota Singkawang,2023,SEHAT,3.09
+Kalimantan Selatan,Kab. Balangan,PT. Air Minum Sanggam Balangan (Perseroda) Kabupaten Balangan,2023,SEHAT,3.30
+Kalimantan Selatan,Kab. Banjar,PT. Air Minum Intan Banjar (Perseroda) Kabupaten Banjar & Kota Banjar,2023,SEHAT,3.36
+Kalimantan Selatan,Kab. Barito Kuala,PDAM Kabupaten Barito Kuala,2023,SEHAT,2.98
+Kalimantan Selatan,Kab. Hulu Sungai Selatan,PT. Tirta Amandit (Perseroda) Kabupaten Hulu Sungai Selatan,2023,SEHAT,3.45
+Kalimantan Selatan,Kab. Hulu Sungai Tengah,PT. Air Minum Murakata Lestari (Perseroda) Kabupaten Hulu Sungai Tengah,2023,SEHAT,3.17
+Kalimantan Selatan,Kab. Hulu Sungai Utara,PDAM Hulu Sungai Utara Kabupaten Hulu Sungai Utara,2023,SEHAT,3.36
+Kalimantan Selatan,Kab. Kotabaru,PDAM Kotabaru Kabupaten Kotabaru,2023,SEHAT,3.15
+Kalimantan Selatan,Kab. Tabalong,PT. Air Minum Tabalong Bersinar (Perseroda) Kabupaten Tabalong,2023,SEHAT,3.66
+Kalimantan Selatan,Kab. Tanah Bumbu,PT. Air Minum Bersujud (Perseroda) Kabupaten Tanah Bumbu,2023,SEHAT,3.16
+Kalimantan Selatan,Kab. Tanah Laut,PT. Air Minum Berkah Banua (Perseroda) Kabupaten Tanah Laut,2023,SEHAT,3.42
+Kalimantan Selatan,Kab. Tapin,PT Bastari Maju Tapin (Perseroda) Kabupaten Tapin,2023,SEHAT,3.45
+Kalimantan Selatan,Kota Banjarbaru,PT. Air Minum Intan Banjar (Perseroda) Kabupaten Banjar & Kota Banjar,2023,SEHAT,3.36
+Kalimantan Selatan,Kota Banjarmasin,PT. Air Minum Bandarmasih (Perseroda) Kota Banjarmasin,2023,SEHAT,3.94
+Kalimantan Tengah,Kab. Barito Selatan,PERUMDAM Tirta Barito Kabupaten Barito Selatan,2023,KURANG SEHAT,2.38
+Kalimantan Tengah,Kab. Barito Timur,PERUMDAM Tirta Janang Kabupaten Barito Timur,2023,KURANG SEHAT,2.40
+Kalimantan Tengah,Kab. Barito Utara,PDAM Kabupaten Barito Utara,2023,SEHAT,2.87
+Kalimantan Tengah,Kab. Gunung Mas,PDAM Kabupaten Gunung Mas,2023,KURANG SEHAT,2.52
+Kalimantan Tengah,Kab. Kapuas,PERUMDAM Tirta Pambelom Kabupaten Kapuas,2023,SAKIT,1.98
+Kalimantan Tengah,Kab. Katingan,PDAM Kabupaten Katingan,2023,KURANG SEHAT,2.29
+Kalimantan Tengah,Kab. Kotawaringin Barat,PERUMDAM Tirta Arut Kabupaten Kotawaringin Barat,2023,SEHAT,3.08
+Kalimantan Tengah,Kab. Kotawaringin Timur,PERUMDAM Tirta Mentaya Kabupaten Kotawaringin Timur,2023,SEHAT,2.96
+Kalimantan Tengah,Kab. Lamandau,PERUMDAM Tirta Lamandau Kabupaten Lamandau,2023,SEHAT,3.09
+Kalimantan Tengah,Kab. Murung Raya,PERUMDA Danum Pomolum Kabupaten Murung Raya,2023,KURANG SEHAT,2.67
+Kalimantan Tengah,Kab. Pulang Pisau,PERUMDAM Danum Barasih Kabupaten Pulang Pisau,2023,KURANG SEHAT,2.66
+Kalimantan Tengah,Kab. Seruyan,PERUMDAM Tirta Seruyan Kabupaten Seruyan,2023,SEHAT,2.85
+Kalimantan Tengah,Kab. Sukamara,PERUMDAM Tirta Sukma Kabupaten Sukamara,2023,SEHAT,2.87
+Kalimantan Tengah,Kota Palangkaraya,PERUMDAM Palangka Raya Kota Palangka Raya,2023,KURANG SEHAT,2.61
+Kalimantan Timur,Kab. Berau,PERUMDAM Batiwakkal Kabupaten Berau,2023,SEHAT,3.95
+Kalimantan Timur,Kab. Kutai Barat,PERUMDAM Tirta Sendawar Kabupaten Kutai Barat,2023,SEHAT,2.83
+Kalimantan Timur,Kab. Kutai Kartanegara,PERUMDA Tirta Mahakam Kabupaten Kutai Kartanegara,2023,SEHAT,2.90
+Kalimantan Timur,Kab. Kutai Timur,PERUMDAM Tirta Tuah Benua Kabupaten Kutai Timur,2023,SEHAT,3.89
+Kalimantan Timur,Kab. Paser,PERUMDAM Tirta Kandilo Kabupaten Paser,2023,SEHAT,3.46
+Kalimantan Timur,Kab. Penajam Paser Utara,PERUMDAM Danum Taka Kabupaten Penajam Paser Utara,2023,SEHAT,3.44
+Kalimantan Timur,Kota Balikpapan,PERUMDA Tirta Manuntung Kota Balikpapan,2023,SEHAT,3.58
+Kalimantan Timur,Kota Bontang,PERUMDAM Tirta Taman Kota Bontang,2023,SEHAT,3.69
+Kalimantan Timur,Kota Samarinda,PERUMDAM Tirta Kencana Kota Samarinda,2023,SEHAT,3.77
+Kalimantan Utara,Kab. Bulungan,PERUMDAM Danum Benuanta Kabupaten Bulungan,2023,SEHAT,3.25
+Kalimantan Utara,Kab. Malinau,PERUMDAM Apa’ Mening Kabupaten Malinau,2023,SEHAT,3.73
+Kalimantan Utara,Kab. Nunukan,PERUMDAM Tirta Taka Kabupaten Nunukan,2023,SEHAT,3.93
+Kalimantan Utara,Kab. Tana Tidung,PERUMDAM Tirta Sungoi Sesayap Kabupaten Tana Tidung,2023,KURANG SEHAT,2.67
+Kalimantan Utara,Kota Tarakan,PERUMDAM Tirta Alam Kota Tarakan,2023,SEHAT,3.47
+Kepulauan Bangka Belitung,Kab. Bangka,PERUMDA Tirta Bangka Kabupaten Bangka,2023,SEHAT,3.31
+Kepulauan Bangka Belitung,Kab. Bangka Barat,PERUMDAM AM Tirta Sejiran Setason Kabupaten Bangka Barat,2023,SEHAT,3.61
+Kepulauan Bangka Belitung,Kab. Bangka Tengah,PERUMDAM Tirta Bangka Tengah Kabupaten Bangka Tengah,2023,SEHAT,3.30
+Kepulauan Bangka Belitung,Kab. Belitung,PERUMDAM AM Tirta Batu Mentas Kabupaten Belitung,2023,SEHAT,2.93
+Kepulauan Bangka Belitung,Kab. Belitung Timur,PERUMDAM Pelangi Timur Kabupaten Belitung Timur,2023,SEHAT,3.25
+Kepulauan Bangka Belitung,Kota Pangkal Pinang,PERUMDAM Tirta Pinang Kota Pangkalpinang,2023,KURANG SEHAT,2.73
+Kepulauan Riau,Kab. Karimun,PERUMDA Tirta Mulia Karimun Kabupaten Karimun,2023,SEHAT,2.94
+Kepulauan Riau,Kab. Lingga,PERUMDA AM Tirta Lingga Kabupaten Lingga,2023,SEHAT,3.16
+Kepulauan Riau,Kab. Natuna,PERUMDA AM Tirta Nusa Kabupaten Natuna,2023,KURANG SEHAT,2.39
+Kepulauan Riau,Kota Tanjung Pinang,PERUMDA Tirta Kepri Provinsi Kepulauan Riau,2023,SEHAT,2.85
+Lampung,Kab. Lampung Barat,PERUMDA Limau Kunci Kabupaten Lampung Barat,2023,KURANG SEHAT,2.59
+Lampung,Kab. Lampung Selatan,PERUMDA Tirta Jasa Kabupaten Lampung Selatan,2023,KURANG SEHAT,2.67
+Lampung,Kab. Lampung Timur,PERUMDAM Way Guruh Kabupaten Lampung Timur,2023,SEHAT,2.87
+Lampung,Kab. Pesawaran,PERUMDA Pesawaran Kabupaten Pesawaran,2023,SEHAT,2.89
+Lampung,Kab. Pringsewu,PDAM Way Sekampung Kabupaten Pringsewu,2023,SEHAT,3.06
+Lampung,Kab. Tanggamus,PDAM Way Agung Kabupaten Tanggamus,2023,KURANG SEHAT,2.54
+Lampung,Kab. Tulang Bawang,PDAM Way Tulang Bawang Kabupaten Tulang Bawang,2023,SAKIT,1.23
+Lampung,Kota Bandar Lampung,PERUMDAM Way Rilau Kota Bandar Lampung,2023,KURANG SEHAT,2.44
+Maluku,Kab. Buru,PERUMDAM Azwa Bupolo Kabupaten Buru,2023,KURANG SEHAT,2.23
+Maluku,Kab. Kepulauan Aru,PDAM Gwar Gwamar Kabupaten Kepulauan Aru,2023,KURANG SEHAT,2.25
+Maluku,Kab. Maluku Barat Daya,Perumdam Tirta Kalwedo Kabupaten Maluku Barat Daya,2023,SEHAT,2.82
+Maluku,Kab. Maluku Tengah,PERUMDAM Tirta Nusa Ina Kabupaten Maluku Tengah,2023,SEHAT,2.83
+Maluku,Kab. Maluku Tenggara,PERUMDAM Tirta Evav Sejahtera Kabupaten Maluku Tenggara,2023,SAKIT,2.10
+Maluku,Kab. Maluku Tenggara Barat,PDAM Kabupaten Kepulauan Tanimbar,2023,SAKIT,1.88
+Maluku,Kota Ambon,PERUMDAM Tirta Yapono Kota Ambon,2023,KURANG SEHAT,2.46
+Maluku,Kota Tual,PERUMDAM Maren Kota Tual,2023,SEHAT,2.84
+Maluku Utara,Kab. Halmahera Barat,PDAM Kabupaten Halmahera Barat,2023,KURANG SEHAT,2.57
+Maluku Utara,Kab. Halmahera Selatan,PDAM Kabupaten Halmahera Selatan,2023,SEHAT,2.97
+Maluku Utara,Kab. Halmahera Tengah,PERUMDAM Kabupaten Halmahera Tengah,2023,KURANG SEHAT,2.27
+Maluku Utara,Kab. Halmahera Utara,PDAM Kabupaten Halmahera Utara,2023,KURANG SEHAT,2.30
+Maluku Utara,Kab. Kepulauan Sula,PDAM Kabupaten Kepulauan Sula,2023,KURANG SEHAT,2.33
+Maluku Utara,Kab. Pulau Morotai,PDAM Kabupaten Pulau Morotai,2023,SAKIT,2.14
+Maluku Utara,Kota Ternate,PERUMDA Ake Gaale Kota Ternate,2023,KURANG SEHAT,2.52
+Maluku Utara,Kota Tidore Kepulauan,PERUMDAM Ake Mayora Kota Tidore Kepulauan,2023,KURANG SEHAT,2.31
+Nusa Tenggara Barat,Kab. Bima,PDAM Kabupaten Bima,2023,SAKIT,1.68
+Nusa Tenggara Barat,Kab. Dompu,PERUMDAM Tirta Rora Kabupaten Dompu,2023,SAKIT,2.01
+Nusa Tenggara Barat,Kab. Lombok Barat,PT Air Minum Giri Menang (Perseroda) Kabupaten Lombok Barat dan Kota Mataram,2023,SEHAT,4.06
+Nusa Tenggara Barat,Kab. Lombok Tengah,PERUMDAM Tirta Ardhia Rinjani Kabupaten Lombok Tengah,2023,SEHAT,2.91
+Nusa Tenggara Barat,Kab. Lombok Timur,PDAM Kabupaten Lombok Timur,2023,SEHAT,2.85
+Nusa Tenggara Barat,Kab. Lombok Utara,PERUMDAM Amerta Dayan Gunung Kabupaten Lombok Utara,2023,SEHAT,2.83
+Nusa Tenggara Barat,Kab. Sumbawa,PERUMDAM Batulanteh Kabupaten Sumbawa,2023,KURANG SEHAT,2.62
+Nusa Tenggara Barat,Kab. Sumbawa Barat,PERUMDAM Bintang Bano Kabupaten Sumbawa Barat,2023,KURANG SEHAT,2.37
+Nusa Tenggara Barat,Kota Mataram,PT Air Minum Giri Menang (Perseroda) Kabupaten Lombok Barat dan Kota Mataram,2023,SEHAT,4.06
+Nusa Tenggara Timur,Kab. Alor,PERUMDAM Nusa Kenari Kabupaten Alor,2023,KURANG SEHAT,2.31
+Nusa Tenggara Timur,Kab. Belu,PDAM Kabupaten Belu,2023,SEHAT,2.91
+Nusa Tenggara Timur,Kab. Ende,PERUMDAM Tirta Kelimutu Kabupaten Ende,2023,KURANG SEHAT,2.40
+Nusa Tenggara Timur,Kab. Flores Timur,PERUMDAM Ina Gelekat Kabupaten Flores Timur,2023,SEHAT,3.07
+Nusa Tenggara Timur,Kab. Kupang,PERUMDAM Kabupaten Kupang,2023,SEHAT,3.00
+Nusa Tenggara Timur,Kab. Lembata,PDAM Kabupaten Lembata,2023,SEHAT,2.83
+Nusa Tenggara Timur,Kab. Manggarai,PERUMDAM Tirta Komodo Kabupaten Manggarai,2023,SEHAT,3.28
+Nusa Tenggara Timur,Kab. Manggarai Barat,PERUMDAM Wae Mbeliling Kabupaten Manggarai Barat,2023,SEHAT,2.98
+Nusa Tenggara Timur,Kab. Ngada,PERUMDAM Kabupaten Ngada,2023,SEHAT,2.89
+Nusa Tenggara Timur,Kab. Rote Ndao,PDAM Kabupaten Rote Ndao,2023,KURANG SEHAT,2.62
+Nusa Tenggara Timur,Kab. Sikka,PERUMDAM Wair Pu'an Kabupaten Sikka,2023,KURANG SEHAT,2.65
+Nusa Tenggara Timur,Kab. Sumba Timur,PERUMDAM Matawai Amahu Kabupaten Sumba Timur,2023,SEHAT,3.19
+Nusa Tenggara Timur,Kab. Timor Tengah Selatan,PERUMDAM Kabupaten Timor Tengah Selatan,2023,KURANG SEHAT,2.29
+Nusa Tenggara Timur,Kab. Timor Tengah Utara,PERUMDAM Tirta Cendana Kabupaten Timor Tengah Utara,2023,SEHAT,3.13
+Nusa Tenggara Timur,Kota Kupang,PERUMDAM Kota Kupang,2023,SEHAT,2.86
+Papua,Kab. Jayapura,PT. Air Minum Jayapura Robongholo Nanwani (Perseroda) Kabupaten Jayapura dan Kota Jayapura,2023,SEHAT,3.01
+Papua,Kab. Kepulauan Yapen,PDAM Kabupaten Kepulauan Yapen,2023,SEHAT,3.15
+Papua,Kota Jayapura,PT. Air Minum Jayapura Robongholo Nanwani (Perseroda) Kabupaten Jayapura dan Kota Jayapura,2023,SEHAT,3.01
+Papua Barat,Kab. Fak Fak,PERUMDAM Tirta Pala Kabupaten Fakfak,2023,KURANG SEHAT,2.61
+Papua Barat,Kab. Manokwari,PERUMDAM Minyei Arfak Kabupaten Manokwari,2023,KURANG SEHAT,2.31
+Papua Selatan,Kab. Merauke,PERUMDAM Jereukom Kabupaten Merauke,2023,KURANG SEHAT,2.66
+Papua Tengah,Kab. Nabire,PDAM Tirta Adrian Kabupaten Nabire,2023,SAKIT,2.16
+Riau,Kab. Bengkalis,PERUMDAM Tirta Terubuk Kabupaten Bengkalis,2023,SEHAT,2.81
+Riau,Kab. Indragiri Hilir,PERUMDAM Tirta Indragiri Kabupaten Indragiri Hilir,2023,KURANG SEHAT,2.24
+Riau,Kab. Indragiri Hulu,PERUMDAM Tirta Indra Kabupaten Indragiri Hulu,2023,SEHAT,2.84
+Riau,Kab. Kampar,PERUMDAM Tirta Kampar Kabupaten Kampar,2023,SEHAT,3.12
+Riau,Kota Dumai,PERUMDAM Tirta Dumai Bersemai Kota Dumai,2023,KURANG SEHAT,2.46
+Riau,Kota Pekanbaru,PERUMDAM Tirta Siak Kota Pekanbaru,2023,SAKIT,1.79
+Sulawesi Barat,Kab. Majene,PERUMDAM Tirta Mandar Kabupaten Majene,2023,KURANG SEHAT,2.55
+Sulawesi Barat,Kab. Mamasa,PDAM Kabupaten Mamasa,2023,SAKIT,1.53
+Sulawesi Barat,Kab. Mamuju,PDAM Tirta Manakarra Kabupaten Mamuju,2023,SEHAT,3.58
+Sulawesi Barat,Kab. Polewali Mandar,PERUMDAM Wai Tipalayo Kabupaten Polewali Mandar,2023,SEHAT,2.85
+Sulawesi Selatan,Kab. Bantaeng,PERUMDAM Tirta Eremerasa Kabupaten Bantaeng,2023,KURANG SEHAT,2.45
+Sulawesi Selatan,Kab. Barru,PERUMDAM Tirta Waesai Kabupaten Barru,2023,KURANG SEHAT,2.71
+Sulawesi Selatan,Kab. Bone,PERUMDAM Wae Manurung Kabupaten Bone,2023,KURANG SEHAT,2.52
+Sulawesi Selatan,Kab. Bulukumba,PDAM Kabupaten Bulukumba,2023,SAKIT,1.58
+Sulawesi Selatan,Kab. Enrekang,PERUMDAM TIRTA MASSENREMPULU Kabupaten Enrekang,2023,SEHAT,2.89
+Sulawesi Selatan,Kab. Gowa,PERUMDAM Tirta Jeneberang Kabupaten Gowa,2023,SEHAT,3.52
+Sulawesi Selatan,Kab. Jeneponto,PDAM Kabupaten Jeneponto,2023,KURANG SEHAT,2.35
+Sulawesi Selatan,Kab. Kepulauan Selayar,PERUMDAM Tirta Tanadong Kabupaten Kepulauan Selayar,2023,SAKIT,1.96
+Sulawesi Selatan,Kab. Luwu,PERUMDAM Tirta Latimojong Kabupaten Luwu,2023,KURANG SEHAT,2.66
+Sulawesi Selatan,Kab. Luwu Timur,PERUMDAM Waemami Kabupaten Luwu Timur,2023,SEHAT,2.97
+Sulawesi Selatan,Kab. Luwu Utara,PERUMDA Tirta Bukae Kabupaten Luwu Utara,2023,SEHAT,3.46
+Sulawesi Selatan,Kab. Maros,PERUMDAM Tirta Bantimurung Kabupaten Maros,2023,SEHAT,3.20
+Sulawesi Selatan,Kab. Pangkajene Dan Kepulauan,PERUMDAM Je’ne Tagari Kabupaten Pangkajene dan Kepulauan,2023,SAKIT,1.89
+Sulawesi Selatan,Kab. Sidenreng Rappang,PDAM Tirta Nene Mallomo Kabupaten Sidenreng Rappang,2023,KURANG SEHAT,2.48
+Sulawesi Selatan,Kab. Sinjai,PERUMDAM Tirta Sinjai Bersatu Kabupaten Sinjai,2023,SEHAT,2.83
+Sulawesi Selatan,Kab. Soppeng,PERUMDAM Tirta Ompo Kabupaten Soppeng,2023,SAKIT,1.52
+Sulawesi Selatan,Kab. Takalar,PERUMDAM Tirta Panrannuangku Kabupaten Takalar,2023,SEHAT,2.87
+Sulawesi Selatan,Kab. Tana Toraja,PERUMDAM Tirta Buisun Kabupaten Tana Toraja,2023,KURANG SEHAT,2.60
+Sulawesi Selatan,Kab. Toraja Utara,PERUMDAM Kabupaten Toraja Utara,2023,SEHAT,3.01
+Sulawesi Selatan,Kab. Wajo,PERUMDAM Tirta Danau Tempe Kabupaten Wajo,2023,KURANG SEHAT,2.62
+Sulawesi Selatan,Kota Makassar,PERUMDAM Kota Makassar,2023,SEHAT,3.18
+Sulawesi Selatan,Kota Palopo,PERUMDA Tirta Mangkaluku Kota Palopo,2023,SEHAT,3.91
+Sulawesi Selatan,Kota Pare Pare,PERUMDAM Tirta Karajae Kota Parepare,2023,SEHAT,3.10
+Sulawesi Tengah,Kab. Banggai,PERUMDAM Kabupaten Banggai,2023,KURANG SEHAT,2.30
+Sulawesi Tengah,Kab. Banggai Kepulauan,PDAM Paisu Molino Kepulauan Kabupaten Banggai Kepulauan,2023,KURANG SEHAT,2.57
+Sulawesi Tengah,Kab. Banggai Laut,PERUMDAM Paisu Moute Kabupaten Banggai laut,2023,KURANG SEHAT,2.64
+Sulawesi Tengah,Kab. Buol,PERUMDAM Motanang Kabupaten Buol,2023,KURANG SEHAT,2.24
+Sulawesi Tengah,Kab. Donggala,PERUMDAM Uwe Lino Kabupaten Donggala,2023,SEHAT,2.86
+Sulawesi Tengah,Kab. Morowali,PDAM Kabupaten Morowali,2023,KURANG SEHAT,2.71
+Sulawesi Tengah,Kab. Poso,PDAM Kabupaten Poso,2023,SEHAT,2.85
+Sulawesi Tengah,Kab. Tojo Una Una,PDAM Ue’ Tanah Kabupaten Tojo Una-Una,2023,KURANG SEHAT,2.54
+Sulawesi Tengah,Kab. Toli Toli,PDAM Ogo Malane Kabupaten Tolitoli,2023,SEHAT,2.85
+Sulawesi Tengah,Kota Palu,PERUMDAM AVO Kota Palu,2023,KURANG SEHAT,2.46
+Sulawesi Tenggara,Kab. Bombana,PERUMDAM Tirta Moico Kabupaten Bombana,2023,KURANG SEHAT,2.72
+Sulawesi Tenggara,Kab. Buton,PERUMDAM Tirta Takawa Kabupaten Buton,2023,SEHAT,2.83
+Sulawesi Tenggara,Kab. Buton Selatan,PERUMDAM Tirta Lamaindo Kabupaten Buton Selatan,2023,KURANG SEHAT,2.29
+Sulawesi Tenggara,Kab. Buton Tengah,PERUMDA Oeno Lia Kabupaten Buton Tengah,2023,SAKIT,1.82
+Sulawesi Tenggara,Kab. Kolaka,PERUMDAM Tirta Sorume Kabupaten Kolaka,2023,SAKIT,1.79
+Sulawesi Tenggara,Kab. Kolaka Timur,PERUMDAM Tirta Simbune Kabupaten Kolaka Timur,2023,KURANG SEHAT,2.25
+Sulawesi Tenggara,Kab. Kolaka Utara,PERUMDAM Tirta Tampanama Kabupaten Kolaka Utara,2023,KURANG SEHAT,2.50
+Sulawesi Tenggara,Kab. Konawe,PDAM Kabupaten Konawe,2023,SAKIT,1.60
+Sulawesi Tenggara,Kab. Konawe Selatan,PERUMDAM Mata Iwoi Kabupaten Konawe Selatan,2023,SAKIT,1.60
+Sulawesi Tenggara,Kab. Muna,PERUMDAM Tirta Sugi Laende Kabupaten Muna,2023,KURANG SEHAT,2.29
+Sulawesi Tenggara,Kab. Wakatobi,PERUMDAM Tirta Wakatobi Kabupaten Wakatobi,2023,SEHAT,3.04
+Sulawesi Tenggara,Kota Bau Bau,PDAM Tirta Semerbak Kota Baubau,2023,KURANG SEHAT,2.37
+Sulawesi Tenggara,Kota Kendari,PERUMDAM Tirta Anoa Kota Kendari,2023,SAKIT,1.57
+Sulawesi Utara,Kab. Bolaang Mongondow,PDAM Kabupaten Bolaang Mongondow,2023,SEHAT,2.87
+Sulawesi Utara,Kab. Kepulauan Sangihe,PUDAM Ake’u Banua Kabupaten Kepulauan Sangihe,2023,SAKIT,2.06
+Sulawesi Utara,Kab. Kepulauan Siau Tagulandang Biaro,PDAM Kabupaten Kepulauan Siau Tagulandang Biaro,2023,SAKIT,2.16
+Sulawesi Utara,Kab. Kepulauan Talaud,PDAM Kabupaten Kepulauan Talaud,2023,KURANG SEHAT,2.40
+Sulawesi Utara,Kab. Minahasa,PDAM Kabupaten Minahasa,2023,SAKIT,1.87
+Sulawesi Utara,Kab. Minahasa Selatan,PDAM Kabupaten Minahasa Selatan,2023,SAKIT,1.84
+Sulawesi Utara,Kab. Minahasa Tenggara,PDAM Kabupaten Minahasa Tenggara,2023,KURANG SEHAT,2.55
+Sulawesi Utara,Kab. Minahasa Utara,PDAM Kabupaten Minahasa Utara,2023,KURANG SEHAT,2.21
+Sulawesi Utara,Kota Bitung,PERUMDAM Duasudara Kota Bitung,2023,SEHAT,2.91
+Sulawesi Utara,Kota Manado,PERUMDAM Wanua Wenang Kota Manado,2023,SEHAT,3.10
+Sulawesi Utara,Kota Tomohon,PDAM Kota Tomohon,2023,KURANG SEHAT,2.36
+Sumatera Barat,Kab. Agam,PDAM Tirta Antokan Kabupaten Agam,2023,KURANG SEHAT,2.62
+Sumatera Barat,Kab. Lima Puluh Kota,PERUMDAM Tirta Luak Nan Bungsu Kabupaten Lima Puluh Kota,2023,KURANG SEHAT,2.64
+Sumatera Barat,Kab. Padang Pariaman,PERUMDAM Tirta Anai Kabupaten Padang Pariaman,2023,KURANG SEHAT,2.24
+Sumatera Barat,Kab. Pasaman,PERUMDAM Tirta Saiyo Kabupaten Pasaman,2023,SEHAT,3.05
+Sumatera Barat,Kab. Pasaman Barat,PERUMDAM Tirta Gemilang Kabupaten Pasaman Barat,2023,SAKIT,2.02
+Sumatera Barat,Kab. Pesisir Selatan,PERUMDAM Tirta Langkisau Kabupaten Pesisir Selatan,2023,SEHAT,2.84
+Sumatera Barat,Kab. Sijunjung,PERUMDAM Tirta Sanjung Buana Kabupaten Sijunjung,2023,SEHAT,3.12
+Sumatera Barat,Kab. Solok,PDAM Tirta Dharma Kabupaten Solok,2023,KURANG SEHAT,2.57
+Sumatera Barat,Kab. Solok Selatan,PERUMDAM Tirta Saribu Sungai Kabupaten Solok Selatan,2023,SEHAT,2.96
+Sumatera Barat,Kab. Tanah Datar,PERUMDAM Tirta Alami Kabupaten Tanah Datar,2023,SEHAT,3.12
+Sumatera Barat,Kota Bukittinggi,PERUMDAM Tirta Jam Gadang Kota Bukittinggi,2023,SEHAT,2.91
+Sumatera Barat,Kota Padang,PERUMDAM Kota Padang,2023,SEHAT,3.45
+Sumatera Barat,Kota Padang Panjang,PERUMDAM Tirta Serambi Kota Padang Panjang,2023,SEHAT,3.60
+Sumatera Barat,Kota Payakumbuh,PERUMDAM Tirta Sago Kota Payakumbuh,2023,SEHAT,3.24
+Sumatera Barat,Kota Sawahlunto,PERUMDAM Kota Sawahlunto,2023,KURANG SEHAT,2.61
+Sumatera Barat,Kota Solok,PERUMDAM Pincuran Gadang Kota Solok,2023,SEHAT,2.97
+Sumatera Selatan,Kab. Banyuasin,PDAM Tirta Betuah Kabupaten Banyuasin,2023,KURANG SEHAT,2.20
+Sumatera Selatan,Kab. Empat Lawang,PERUMDAM Tirta Seguring Betung Kabupaten Empat Lawang,2023,SAKIT,2.05
+Sumatera Selatan,Kab. Lahat,PERUMDAM Tirta Lematang Kabupaten Lahat,2023,SEHAT,2.86
+Sumatera Selatan,Kab. Muara Enim,PDAM Lematang Enim Kabupaten Muara Enim,2023,SAKIT,2.19
+Sumatera Selatan,Kab. Musi Banyuasin,PERUMDA AM Tirta Randik Kabupaten Musi Banyuasin,2023,SEHAT,2.91
+Sumatera Selatan,Kab. Ogan Ilir,PERUMDAM Tirta Ogan Kabupaten Ogan Ilir,2023,SAKIT,2.11
+Sumatera Selatan,Kab. Ogan Komering Ilir,PERUMDAM Tirta Agung Kabupaten Ogan Komering Ilir,2023,SAKIT,2.11
+Sumatera Selatan,Kab. Ogan Komering Ulu,PERUMDAM Tirta Raja Kabupaten Ogan Komering Ulu,2023,KURANG SEHAT,2.23
+Sumatera Selatan,Kab. Ogan Komering Ulu Selatan,PDAM Tirta Saka Selabung Kabupaten Ogan Komering Ulu Selatan,2023,KURANG SEHAT,2.71
+Sumatera Selatan,Kab. Ogan Komering Ulu Timur,PERUMDAM Way Komering Kabupaten Ogan Komering Ulu Timur,2023,SAKIT,1.53
+Sumatera Selatan,Kab. Penukal Abab Lematang Ilir,PERUMDAM Tirta PALI Anugerah Kabupaten Penukal Abab Lematang Ilir,2023,SAKIT,1.69
+Sumatera Selatan,Kota Lubuk Linggau,PDAM Tirta Bukit Sulap Kota Lubuklinggau,2023,SAKIT,1.87
+Sumatera Selatan,Kota Palembang,PERUMDA Tirta Musi Kota Palembang,2023,SEHAT,4.22
+Sumatera Selatan,Kota Prabumulih,PDAM Tirta Prabujaya Kota Prabumulih,2023,SAKIT,1.83
+Sumatera Utara,Kab. Asahan,PERUMDA Tirta Silaupiasa Kabupaten Asahan,2023,KURANG SEHAT,2.52
+Sumatera Utara,Kab. Batu Bara,PERUMDAM Tirta Tanjung Kabupaten Batu Bara,2023,KURANG SEHAT,2.24
+Sumatera Utara,Kab. Dairi,PERUMDAM Lae Nciho Kabupaten Dairi,2023,SEHAT,2.81
+Sumatera Utara,Kab. Deli Serdang,PERUMDAM Tirta Deli Kabupaten Deli Serdang,2023,KURANG SEHAT,2.49
+Sumatera Utara,Kab. Karo,PERUMDAM Tirta Malem Kabupaten Karo,2023,SAKIT,1.80
+Sumatera Utara,Kab. Labuhanbatu,PERUMDAM Tirta Bina Kabupaten Labuhanbatu,2023,KURANG SEHAT,2.68
+Sumatera Utara,Kab. Langkat,PDAM Tirta Wampu Kabupaten Langkat,2023,KURANG SEHAT,2.80
+Sumatera Utara,Kab. Mandailing Natal,PDAM Tirta Madina Kabupaten Mandailing Natal,2023,SEHAT,2.94
+Sumatera Utara,Kab. Nias,PERUMDAM Tirta Umbu Kabupaten Nias,2023,SEHAT,3.09
+Sumatera Utara,Kab. Simalungun,PDAM Tirta Lihou Kabupaten Simalungun,2023,KURANG SEHAT,2.53
+Sumatera Utara,Kab. Tapanuli Tengah,PDAM Mual Nauli Kabupaten Tapanuli Tengah,2023,SEHAT,2.82
+Sumatera Utara,Kab. Tapanuli Utara,PERUMDA Mual Na Tio Kabupaten Tapanuli Utara,2023,SEHAT,3.03
+Sumatera Utara,Kota Binjai,PDAM Tirta Sari Kota Binjai,2023,KURANG SEHAT,2.27
+Sumatera Utara,Kota Medan,PERUMDA Tirtanadi Provinsi Sumatera Utara,2023,SEHAT,3.77
+Sumatera Utara,Kota Padangsidimpuan,PDAM Tirta Ayumi Kota Padangsidimpuan,2023,KURANG SEHAT,2.31
+Sumatera Utara,Kota Pematangsiantar,PERUMDA Tirta Uli Kota Pematangsiantar,2023,SEHAT,3.96
+Sumatera Utara,Kota Sibolga,PERUMDAM Tirta Nauli Kota Sibolga,2023,SEHAT,3.54
+Sumatera Utara,Kota Tanjung Balai,PDAM Tirta Kualo Kota Tanjungbalai,2023,SAKIT,2.16
+Sumatera Utara,Kota Tebing Tinggi,PERUMDAM Tirta Bulian Kota Tebing Tinggi,2023,KURANG SEHAT,2.59

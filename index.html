@@ -38,8 +38,13 @@
       <div class="seg" role="radiogroup">
         <label><input type="radio" name="mode" value="freq" checked> Seberapa sering ikut</label>
         <label><input type="radio" name="mode" value="peserta"> Jumlah peserta</label>
+        <label><input type="radio" name="mode" value="status"> Status kesehatan PDAM</label>
       </div>
     </div>
+    <label class="filter-group"><input type="checkbox" id="hl"> Sorot hanya daerah yang ada di daftar</label>
+  </div>
+  <div class="filter-row">
+    <button type="button" id="prio" class="prio">Tampilkan PDAM sakit/kurang sehat yang belum atau jarang ikut</button>
   </div>
   <p id="warn" class="warn" hidden></p>
 </section>
@@ -56,13 +61,22 @@
       <h2 id="tbl-title">Daftar daerah</h2>
       <div class="side-tools">
         <select id="cat">
-          <option value="0">Belum pernah ikut</option>
+          <option value="low">Belum pernah atau jarang (0–25% tahun)</option>
+          <option value="0" selected>Belum pernah ikut</option>
           <option value="5">Tidak ada instansi air minum tercatat</option>
           <option value="1">Jarang (1–25% tahun)</option>
           <option value="2">Kadang (26–50% tahun)</option>
           <option value="3">Sering (51–75% tahun)</option>
           <option value="4">Hampir selalu (76–100% tahun)</option>
           <option value="all">Semua daerah</option>
+        </select>
+        <select id="status" aria-label="Status kesehatan PDAM">
+          <option value="">Semua status PDAM</option>
+          <option value="buruk">Sakit atau kurang sehat</option>
+          <option value="SAKIT">Sakit</option>
+          <option value="KURANG SEHAT">Kurang sehat</option>
+          <option value="SEHAT">Sehat</option>
+          <option value="none">Tidak dinilai</option>
         </select>
         <input id="q" type="search" placeholder="Cari daerah…">
         <button type="button" id="dl">Unduh CSV</button>
@@ -72,6 +86,7 @@
       <table id="tbl">
         <thead><tr>
           <th data-k="nama">Daerah</th><th data-k="prov">Provinsi</th>
+          <th data-k="nilai" title="Kategori dan total nilai kinerja PDAM. Makin rendah nilainya, makin buruk kinerjanya">Status PDAM</th>
           <th data-k="freq" class="num" title="Jumlah tahun ikut">Thn ikut</th><th data-k="share" class="num" title="Persentase tahun ikut dari tahun terpilih">% thn</th><th data-k="peserta" class="num">Peserta</th>
           <th data-k="last" class="num" title="Tahun terakhir ikut, dari seluruh data">Terakhir</th>
         </tr></thead>
@@ -88,6 +103,8 @@
     <li><b>Tahun ikut</b> = jumlah tahun saat daerah mengirim minimal satu peserta. Dua angkatan dalam satu tahun dihitung satu tahun.</li>
     <li><b>Peserta</b> = jumlah kehadiran. Orang yang ikut dua kali tercatat dua kali.</li>
     <li><b>Tidak ada instansi air minum tercatat</b> (abu-abu) = daerah yang belum pernah ikut pada tahun terpilih dan tidak memiliki instansi air minum dalam daftar. Bisa jadi wilayah itu dilayani instansi daerah lain atau instansi regional, jadi perlu dicek sebelum dicoret dari sasaran. Daerah tanpa instansi tercatat yang tetap mengirim peserta diwarnai sesuai frekuensinya.</li>
+    <li><b>Status kesehatan PDAM</b> = kategori dan nilai kinerja BUMD air minum tahun buku <span id="status-year">-</span> (evaluasi BPKP, dimuat dalam Buku Kinerja BUMD Air Minum 2024, Kementerian PU). Status menggambarkan kondisi pada tahun buku itu, bukan kondisi hari ini. BUMD yang melayani beberapa daerah memberi status yang sama untuk semua daerah layanannya.</li>
+    <li><b>Tidak dinilai</b> = daerah tanpa BUMD dalam evaluasi tersebut, umumnya dilayani UPTD atau dinas. Artinya statusnya tidak diketahui, bukan sehat.</li>
     <li>Peserta dari unit Pusat dan Regional tidak dipetakan karena bukan kabupaten/kota: <span id="nonkk">-</span>.</li>
     <li>Batas wilayah: data batas administrasi 514 kab/kota (pembaruan Juni 2023) dari repositori Alf-Anas/batas-administrasi-indonesia, disederhanakan untuk web.</li>
   </ul>
